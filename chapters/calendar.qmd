@@ -235,9 +235,9 @@ and the [study guide](study-guide.qmd)'s outcomes about them are optional too.
 [metrics]: https://morrison-lab.github.io/lds/chapters/metrics.html
 [ethics]: https://morrison-lab.github.io/lds/chapters/ethics.html
 [syl]: syllabus.qmd
-[ns1]: https://morrison-lab.github.io/lds/chapters/midterm1-note-sheet.html
-[ns2]: https://morrison-lab.github.io/lds/chapters/midterm2-note-sheet.html
-[ns3]: https://morrison-lab.github.io/lds/chapters/midterm3-note-sheet.html
+[ns1]: midterm1-note-sheet.qmd
+[ns2]: midterm2-note-sheet.qmd
+[ns3]: midterm3-note-sheet.qmd
 [spl]: https://morrison-lab.github.io/lds/chapters/splines.html
 [gam]: https://morrison-lab.github.io/lds/chapters/additive-models.html
 [mvn]: https://morrison-lab.github.io/pds/distributions.html#def-mvn
