@@ -27,4 +27,12 @@ exclude = [
   "https://127.0.0.1.*",
   # quarto.org is a trusted site but may be unreachable from CI runners
   "https://quarto.org/.*",
+  # Morrison-Lab/lds is a private repository, so its pages and issues 404 to
+  # an anonymous checker; the lds notes site itself is public and stays checked.
+  "https://github.com/Morrison-Lab/lds(/.*)?$",
+  # These sites answer automated requests with 403 or 401 while serving
+  # readers (checked 2026-12-13 on data571#2 to #6).
+  "https://www.acm.org/code-of-ethics",
+  "https://www.wwu.edu/dean-students",
+  "https://facultyweb.cs.wwu.edu/~hutchib2/.*",
 ]
