@@ -23,9 +23,9 @@ project:
     - "!latex-macros/"
 
 website:
-  title: "Quarto Website Template"
-  site-url: https://morrison-lab.github.io/qwt/
-  description: "A template for creating websites with Quarto"
+  title: "DATA 571 Course Logistics"
+  site-url: https://morrison-lab.github.io/data571/
+  description: "Course logistics for DATA 571, Machine Learning, at Western Washington University"
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
@@ -40,7 +40,7 @@ website:
   # Ctrl/Cmd-F (find in page) and Ctrl/Cmd-S (save). Keep only "/".
   search:
     keyboard-shortcut: ["/"]
-  repo-url: https://github.com/Morrison-Lab/qwt
+  repo-url: https://github.com/Morrison-Lab/data571
   repo-actions: [edit, issue, source]
   navbar:
     left:
@@ -56,7 +56,7 @@ website:
             href: chapters/theorem-examples.qmd
     right:
       - icon: github
-        href: https://github.com/Morrison-Lab/qwt
+        href: https://github.com/Morrison-Lab/data571
         aria-label: GitHub
 
   # The sidebar sets the previous/next page links, so keep it in the same
