@@ -90,7 +90,7 @@ Contact information
 :::
 
 All other course correspondence goes through Canvas;
-see [Communication](#communication).
+see the [Communication](#communication) section.
 
 ## Course Description {.unnumbered}
 
@@ -109,8 +109,8 @@ Ethical issues in machine learning.
 > But what a wizard spends his life at is finding out the names of things, <!-- check-avoided-words: allow -->
 > and finding out how to find out the names of things. <!-- check-avoided-words: allow -->
 >
-> --- Ged, in Ursula K.&nbsp;Le Guin, *The Tombs of Atuan*
-> [@leguin1971tombs, chapter 9, "The Ring of Erreth-Akbe"]
+> --- Ged, in *The Tombs of Atuan* by
+> @leguin1971tombs [chapter 9, "The Ring of Erreth-Akbe"]
 
 Knowing the vocabulary well is central to studying [machine learning](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-machine-learning).
 Each technical term in this course has a precise definition,
@@ -157,7 +157,8 @@ many with free recorded lectures or notes.
 ## Materials {.unnumbered}
 
 I will distribute handouts, homework, and lab materials on Canvas.
-The slides version of each chapter leaves some content out, to keep the slides uncluttered;
+The slides version of each chapter leaves some content out,
+to keep the slides uncluttered;
 that content is in the slides' speaker notes,
 which open in the speaker view
 when you press the S key
@@ -183,10 +184,10 @@ Do not redistribute any content (including, but not limited to, lecture videos, 
 ## Software {.unnumbered}
 
 You may complete assignments in Python, R, Julia, or MATLAB/Octave.
-Other languages are negotiable.
+Ask me before using another language.
 One of the course outcomes is implementing standard algorithms yourself,
 so expect to write core methods from scratch
-before reaching for libraries such as scikit-learn (Python).
+before using libraries such as scikit-learn (Python).
 For any software that comes pre-installed in the department labs (e.g. Python),
 please use the default installed version.
 
@@ -222,7 +223,7 @@ You can work with them just like an open art studio or lab space,
 where you get work done with feedback along the way.
 Drop into the Studio on the second level of Haggard Hall or use their online chat to:
 
-- stay focused and get things done;
+- stay focused and finish your work;
 - discuss ideas with someone;
 - share something you're making;
 - ask for tips any time you have difficulty.
@@ -290,7 +291,8 @@ the class forum or say that everything goes through Canvas, then unescape and un
 If something in the course materials seems wrong, ask.
 The course materials include the notes, handouts, assignments,
 and anything I say or show in class, including my slides.
-I will make mistakes, and so will the other authors of the materials.
+I will make mistakes,
+and so will the other authors of the materials.
 
 Do not assume that you are the confused one when the material might be wrong.
 [Richard Feynman](https://en.wikipedia.org/wiki/Richard_Feynman) told a room of science teachers that
@@ -316,7 +318,8 @@ Furthermore, cognitive science shows that "the less effort it takes to learn som
 This course is intentionally challenging for the right reasons,
 backed by a growth mindset:
 talent and mathematical ability can be developed through focused effort,
-challenges expand your abilities, and mistakes are essential opportunities to grow.
+challenges expand your abilities,
+and mistakes are essential opportunities to grow.
 Research confirms that an instructor's growth-mindset beliefs predict student achievement and motivation
 even after accounting for other faculty characteristics [@canning2019mindset].
 
@@ -328,15 +331,16 @@ including ABCD cards, collaborative pop quizzes, and "flipped" video lectures.
 
 On the first day of class, I will give each student an ABCD card,
 which you will use to vote on answers to questions in class.
-They work like electronic clickers, but they are free and need no batteries.
+They work like electronic clickers,
+but they are free and need no batteries.
 I use them because they allow both you and me to quickly assess how well you understand the material,
 so that I can adjust what I emphasize in class
 and you can adjust what you study out of class to improve learning outcomes.
 Please bring this card to class each day.
 If you lose your card at any point during the quarter,
-you need to print a new, landscape-mode color copy (PDF: **TBD**).
+you need to print a new color copy, sideways on the page (PDF: **TBD**).
 There are also apps for this purpose you can download;
-just make sure you use one with the same color scheme as our physical cards.
+make sure to use one with the same color scheme as our physical cards.
 
 ### Video Lectures {.unnumbered}
 
@@ -350,7 +354,8 @@ and to immediately exercise the knowledge you obtained.
 There will not be any "re-lecture" of the content;
 class will proceed with the assumption that everyone has already watched the lecture.
 The video lectures are posted on [Brian Hutchinson's video lecture site](https://facultyweb.cs.wwu.edu/~hutchib2/video_lectures/data371/) [@hutchinson_wwu_ml_videos].
-The site requires a login, which enrolled students find in the course's Canvas site.
+The site requires a login,
+which enrolled students find in the course's Canvas site.
 
 ## Health Precautions {.unnumbered}
 
@@ -376,7 +381,7 @@ In an interview on the *5 Minute Mentor* podcast, [Leslie Lamport](https://en.wi
 > As someone said, "Writing is nature's way of showing you how fuzzy your thinking is."
 > If you think you understand something, and don't write down your ideas, you only think you're thinking.
 >
-> --- Leslie Lamport [@lamport2019think]
+> --- @lamport2019think
 
 ## Start-of-Quarter Survey {.unnumbered}
 
@@ -409,7 +414,7 @@ Course grades are letter grades, based on:
 | Five homework assignments (5% each)          | 25%                                      |
 | Five homework self-grades (1% each)          | 5%                                       |
 | Three midterm exams (10%, 30%, 30%)          | 70%                                      |
-| Final exam (optional)                        | replaces the midterm average, if higher  |
+| Final exam, if you choose to take it         | replaces the midterm average, if higher  |
 
 : The weight of each category in the course grade. {#tbl-grade-weights}
 
@@ -419,9 +424,9 @@ by the standard scale:
 | Cumulative score  | Letter grade |
 |:------------------|:-------------|
 | $90\% \le x$      | A range      |
-| $80\% \le x < 90\%$ | B range    |
-| $70\% \le x < 80\%$ | C range    |
-| $60\% \le x < 70\%$ | D range    |
+| $x \in [80\%, 90\%)$ | B range  |
+| $x \in [70\%, 80\%)$ | C range  |
+| $x \in [60\%, 70\%)$ | D range  |
 | $x < 60\%$        | F            |
 
 : The letter grade for each cumulative score. {#tbl-grade-scale}
@@ -465,7 +470,7 @@ but we would be grateful for explicit notification when you decide not to self-g
 which might enable us to provide feedback sooner.
 
 All questions and objections to grading must be submitted in writing,
-as a private Canvas message to both me and the grader (see [Communication](#communication)).
+as a private Canvas message to both me and the grader (see the [Communication](#communication) section).
 
 ### Exams {.unnumbered}
 
@@ -551,29 +556,34 @@ Also, a correct program does not produce unintended side effects.
 The most effective way to ensure that your program is correct is to test, test, test.
 Test each component as you introduce it;
 once you are confident that a component works, you can use it in other routines.
-Try to break your program in testing, and if you succeed, locate the bug and fix it.
-The better you test your program, the more likely it is to be correct,
-and the more likely it is to be correct, the more likely you'll earn a good score.
+Try to break your program in testing,
+and if you succeed, locate the bug and fix it.
+The better you test your program,
+the more likely it is to be correct,
+and the more likely it is to be correct,
+the more likely you'll earn a good score.
 Most of your grade will depend on the correctness of your code.
 
 **Clarity.**
-The easier it is to read and maintain your code, the easier it is to locate and remove bugs.
+Code that reads clearly and is simple to maintain
+makes bugs simpler to locate and remove.
 Your program should be:
 
 - well organized;
 - appropriately commented;
-- easy to maintain.
+- maintainable.
 
 To have a well-organized program, design your program thoughtfully and modularly.
 Think before you code: writing code without a plan leads to hard-to-read code.
 If you write code without a plan and it works but is hard to read,
 check it into your version control repository and try to make it easier to read.
 If your cleaning introduces bugs, you can always revert to the original version.
-If you have two separate code blocks doing essentially the same thing,
+If you have two separate code blocks doing essentially the same computation,
 try to create one subroutine and call it from both places
 (copying and pasting code is a sign of a problem).
 The psc notes' [R Code Style](https://morrison-lab.github.io/psc/chapters/coding-style.html) chapter
-gives the lab's conventions for R, and many of its principles apply in any language.
+gives the lab's conventions for R,
+and many of its principles apply in any language.
 The less code you have to maintain, the fewer chances to introduce bugs
 (and the less code to change when you find a bug).
 As for comments, please follow these simple guidelines proposed by Emeritus Professor Osborne:
@@ -586,7 +596,8 @@ As for comments, please follow these simple guidelines proposed by Emeritus Prof
 - Occasionally in tricky pieces of code, a comment to the right explains what the code does.
 - For each major variable, a comment explains its purpose.
 - Don't over-comment.
-  Brief is best, but not so brief as to be cryptic.
+  Brief is best,
+  but not so brief as to be cryptic.
 
 **Efficiency.**
 Your programs should be asymptotically efficient.
@@ -625,7 +636,7 @@ and rewrite the homework rule in the Collaboration and AI Tools section below to
 - **Exams:** in-class exams are solo.
   Work alone, without help from anyone else and without AI tools or other devices;
   the only aids allowed are the provided note sheet and a calculator,
-  as described under [Exams](#exams).
+  as described in the [Exams](#exams) section.
 
 You are responsible for the correctness of any work you submit,
 including any part an AI tool helped you write.
