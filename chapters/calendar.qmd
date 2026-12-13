@@ -9,7 +9,7 @@ format:
 
 # Notes on the dates
 
-The topics and dates of future lectures may change.
+Lecture topics and dates may change.
 
 Fall quarter runs from Wednesday, September 23 to Friday, December 11, 2026.
 Class meets on Mondays, Tuesdays, Wednesdays and Fridays.
@@ -74,6 +74,8 @@ and Midterm 3 has one on Monday, November 30.
 The final's review session will be held during finals week, at a time TBD.
 
 :::
+
+# Schedule
 
 ::: {.ruled-rows}
 
@@ -247,9 +249,9 @@ and the [study guide](study-guide.qmd)'s outcomes about them are optional too.
 [np]: https://morrison-lab.github.io/lds/chapters/non-parametric-models.html
 [ethics]: https://morrison-lab.github.io/lds/chapters/ethics.html
 [syl]: syllabus.qmd
-[ns1]: midterm1-note-sheet.qmd
-[ns2]: midterm2-note-sheet.qmd
-[ns3]: midterm3-note-sheet.qmd
+[ns1]: https://morrison-lab.github.io/lds/chapters/midterm1-note-sheet.html
+[ns2]: https://morrison-lab.github.io/lds/chapters/midterm2-note-sheet.html
+[ns3]: https://morrison-lab.github.io/lds/chapters/midterm3-note-sheet.html
 [spl]: https://morrison-lab.github.io/lds/chapters/splines.html
 [gam]: https://morrison-lab.github.io/lds/chapters/additive-models.html
 [mvn]: https://morrison-lab.github.io/pds/distributions.html#def-mvn
