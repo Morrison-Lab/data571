@@ -7,7 +7,8 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 `data571` is the course logistics site for DATA 571, Machine Learning, at Western Washington University:
 the syllabus, calendar, study guide and midterm note sheets, published at <https://morrison-lab.github.io/data571/>.
 The lecture notes and labs are in `Morrison-Lab/lds`, and these pages link to them by URL or as `@lds:<id>`.
-Course logistics live here, never in lds (Ezra's pick "Split them out", 2026-12-13; [lds#4000](https://github.com/Morrison-Lab/lds/issues/4000)).
+Course logistics live here, never in lds.
+Ezra picked "Split them out" on 2026-12-13 ([lds#4000](https://github.com/Morrison-Lab/lds/issues/4000)).
 The repository was made from the `Morrison-Lab/qwt` template, so the layout below is qwt's.
 
 Authoritative style guides:
