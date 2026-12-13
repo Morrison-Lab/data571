@@ -48,8 +48,12 @@ website:
         href: index.qmd
       - text: "Course Logistics"
         menu:
+          - text: "Calendar"
+            href: chapters/calendar.qmd
           - text: "Syllabus"
             href: chapters/syllabus.qmd
+          - text: "Study Guide"
+            href: chapters/study-guide.qmd
       - text: "Lecture Notes"
         href: https://morrison-lab.github.io/lds/
     right:
@@ -75,7 +79,9 @@ website:
         href: index.qmd
       - section: "Course Logistics"
         contents:
+          - chapters/calendar.qmd
           - chapters/syllabus.qmd
+          - chapters/study-guide.qmd
 
 callouty-theorem:
   thm:

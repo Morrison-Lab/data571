@@ -14,4 +14,6 @@ at [Western Washington University](https://www.wwu.edu/)
 by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
 - The [syllabus](chapters/syllabus.qmd) gives the course policies and grading.
+- The [calendar](chapters/calendar.qmd) gives the day-by-day plan of lectures, labs and due dates.
+- The [study guide](chapters/study-guide.qmd) gives what to be able to do for each exam, and ideas for projects.
 - The lecture notes, labs included, are on the [Machine Learning notes site](https://morrison-lab.github.io/lds/).
