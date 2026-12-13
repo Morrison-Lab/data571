@@ -1,5 +1,5 @@
 ---
-title: "Quarto Website Template"
+title: "DATA 571 Course Logistics"
 format:
   html: default
   revealjs:
@@ -12,7 +12,7 @@ format:
 
 # Welcome {.unnumbered}
 
-This is a Quarto website template that you can use to create your own website.
+Here are the course logistics for DATA 571, Machine Learning.
 
 The notes are available in multiple formats:
 
