@@ -70,8 +70,6 @@ So are the regularization lab and the ML experimentation lecture.
 
 # Schedule
 
-::: {.ruled-rows}
-
 +------------------------+----------------------------+----------------------------+----------------------------+----------------------+----------------------------+
 |                        | Monday                     | Tuesday                    | Wednesday                  | Thursday             | Friday                     |
 +:=======================+:===========================+:===========================+:===========================+:=====================+:===========================+
@@ -170,8 +168,6 @@ So are the regularization lab and the ML experimentation lecture.
 : The class, assignment and exam dates for each week of the term. {#tbl-term-calendar}
 
 [finals-slot]: https://registrar.wwu.edu/calendars/finals#:~:text=Friday%0A8%3A00%20%2D%2010%3A00%20AM
-
-:::
 
 # Optional reading
 
