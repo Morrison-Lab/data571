@@ -1,0 +1,89 @@
+| | |
+| --- | --- |
+| [Generative classifier](https://morrison-lab.github.io/lds/chapters/generative-classifiers.html#def-generative-classifier) prediction | $\argmax_k \pi_k f_k(\vx)$ |
+| Class prior | $\pi_k$ |
+| Class density | $f_k(\vx)$ |
+| [Class posterior](https://morrison-lab.github.io/lds/chapters/generative-classifiers.html#thm-bayes-rule-classifier) | $\Prf{\Outvar = k \given \vx} = \frac{\pi_k f_k(\vx)}{\sumto{l}{K} \pi_l f_l(\vx)}$ |
+| [Normal density](https://morrison-lab.github.io/pds/random-variables.html#def-normal) of one feature | $f(x) = \frac{1}{\sqrt{2 \pi \sigma^2}} \expf{-\frac{(x - \mu)^2}{2 \sigma^2}}$ |
+| [LDA](https://morrison-lab.github.io/lds/chapters/discriminant-analysis.html#def-lda) model | $\vx \given \Outvar = k \sim \ndist{\vm_k, \Sigma}$ |
+| [Linear discriminant function](https://morrison-lab.github.io/lds/chapters/discriminant-analysis.html#def-lda-discriminant-function) | $\delta_k(\vx) = \tp{\vx} \inv{\Sigma} \vm_k - \frac12 \tp{\vm_k} \inv{\Sigma} \vm_k + \ln \pi_k$ |
+| [QDA](https://morrison-lab.github.io/lds/chapters/quadratic-discriminant-analysis.html#def-qda) model | $\vx \given \Outvar = k \sim \ndist{\vm_k, \Sigma_k}$ |
+| [Quadratic discriminant function](https://morrison-lab.github.io/lds/chapters/quadratic-discriminant-analysis.html#def-qda-discriminant-function) | $\delta_k(\vx) = -\frac12 \ln \abs{\Sigma_k} - \frac12 \tp{(\vx - \vm_k)} \inv{\Sigma_k} (\vx - \vm_k) + \ln \pi_k$ |
+| Discriminant prediction | $\argmax_k \delta_k(\vx)$ |
+| [Two-class LDA posterior](https://morrison-lab.github.io/lds/chapters/discriminant-analysis.html#thm-lda-log-odds) | $\Prf{\Outvar = 1 \given \vx} = \sigmoidf{\coef{0} + \dprod{\vcoef}{\vx}}$ |
+| Its slope vector | $\vcoef = \inv{\Sigma}(\vm_1 - \vm_0)$ |
+| Its intercept | $\coef{0} = \ln \frac{\pi_1}{\pi_0} - \frac12 \tp{(\vm_1 + \vm_0)} \vcoef$ |
+| [Logistic function](https://morrison-lab.github.io/mcs/functions.html#def-logistic-function) | $\sigmoidf{z} = \frac{1}{1 + \e{-z}}$ |
+| Probability to [log odds](https://morrison-lab.github.io/pds/probability-basics.html#def-log-odds) | $\prob \underset{\xleftarrow[\odds / (1 + \odds)]{}}{\xrightarrow{\prob / (1 - \prob)}} \odds \underset{\xleftarrow[\e{\logodds}]{}}{\xrightarrow{\ln \odds}} \logodds$ |
+| Estimated prior | $\hat\pi_k = n_k / n$ |
+| Estimated class mean | $\hat{\vm}_k = \frac{1}{n_k} \sum_{i : y_i = k} \vx_i$ |
+| Estimated shared covariance | $\hSigma = \frac{1}{n - K} \sumkK \sum_{i : y_i = k} (\vx_i - \hat{\vm}_k) \tp{(\vx_i - \hat{\vm}_k)}$ |
+
+: Discriminant analysis. {#tbl-m3-discriminant-analysis tbl-colwidths="[38,62]"}
+
+```{=latex}
+\needspace{6\baselineskip}
+```
+
+| | |
+| --- | --- |
+| [Mean squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse) | $\frac1n \sumin (y_i - \hat y_i)^2$ |
+| [$K$-fold cross-validation estimate](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-cv-estimate) | $\frac1K \sum_{k=1}^{K} \text{error}_k$ |
+| Error of one fit | $\text{error}_k = \text{error on fold } k \text{ of the fit to the other } K - 1 \text{ folds}$ |
+| Training points per fit | $\frac{K - 1}{K} n$ |
+| [Leave-one-out cross-validation](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-leave-one-out-cross-validation) | $K = n$ |
+
+: Model selection. {#tbl-m3-model-selection tbl-colwidths="[38,62]"}
+
+```{=latex}
+\needspace{6\baselineskip}
+```
+
+| | |
+| --- | --- |
+| [Ridge regression](https://morrison-lab.github.io/lds/chapters/regularization.html#ridge-regression) objective | $\norm{\design \vcoef - \vy}^2 + \regpar \norm{\vcoef}^2$ |
+| Ridge minimizer | $\vcoef_{\text{ridge}} = \inv{\stprod{\design} + \regpar \idmat} \tprod{\design}{\vy}$ |
+| [Lasso](https://morrison-lab.github.io/lds/chapters/regularization.html#sec-lasso) objective | $\norm{\design \vcoef - \vy}^2 + \regpar \norm{\vcoef}_1$ |
+| Lasso penalty norm | $\norm{\vcoef}_1 = \sum_j \abs{\coef{j}}$ |
+| [Soft-thresholding operator](https://morrison-lab.github.io/lds/chapters/regularization.html#def-soft-threshold) | $S_\tau(z) = \sign(z) \maxf{\abs{z} - \tau, 0}$ |
+| Inverse of a 2-by-2 matrix | $\inv{\sbmat{a & b \\ c & d}} = \frac{1}{a d - b c} \sbmat{d & -b \\ -c & a}$ |
+
+: Regularization. {#tbl-m3-regularization tbl-colwidths="[38,62]"}
+
+<!-- Ridge and the lasso with orthonormal features were not lectured in Fall 2026, so their rows are an outtake. -->
+<!-- {{</* include outtakes/_midterm3-note-sheet-orthonormal.qmd */>}} -->
+
+<!-- Hard-margin SVMs are optional reading in Fall 2026 (lds#2642), so their table is an outtake. -->
+<!-- {{</* include outtakes/_midterm3-note-sheet-svms.qmd */>}} -->
+
+```{=latex}
+\needspace{6\baselineskip}
+```
+
+| | |
+| --- | --- |
+| Arguments of the logarithm | $a, b > 0$ |
+| Log of one | $\ln 1 = 0$ |
+| Exponential of zero | $\e{0} = 1$ |
+| Log of an exponential | $\lnf{\e{s}} = s$ |
+| Exponential of a log | $\e{\ln a} = a$ |
+| Log of a reciprocal | $\lnf{1 / a} = -\ln a$ |
+| Exponential of a negative | $\e{-s} = 1 / \e{s}$ |
+| Log of a product | $\lnf{a b} = \ln a + \ln b$ |
+| Log of a quotient | $\lnf{a / b} = \ln a - \ln b$ |
+| Log of a power | $\lnf{a^k} = k \ln a$ |
+| Exponential of a sum | $\e{s + t} = \e{s} \e{t}$ |
+| Exponential of a difference | $\e{s - t} = \e{s} / \e{t}$ |
+| Power of an exponential | $\paren{\e{s}}^k = \e{k s}$ |
+
+: Logarithms and exponentials. {#tbl-m3-log-rules tbl-colwidths="[38,62]"}
+
+```{=latex}
+\vspace{-4pt}
+```
+
+| | $\euler$ | $\e{-1}$ | $\e{-2}$ | $\ln 2$ | $\ln 3$ | $\ln 4$ | $\ln 5$ | $\ln 10$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Value | $2.718$ | $0.368$ | $0.135$ | $0.693$ | $1.099$ | $1.386$ | $1.609$ | $2.303$ |
+
+: Decimal values of exponentials and logarithms. {#tbl-m3-log-values}

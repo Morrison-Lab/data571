@@ -1,0 +1,133 @@
+---
+title: "Midterm 2 note sheet"
+date: ""
+format:
+  html:
+    output-file: midterm2-note-sheet.html
+  pdf:
+    output-file: midterm2-note-sheet.pdf
+    fontsize: 7pt
+    links-as-notes: false
+    geometry:
+      - top=0.25in
+      - bottom=0.25in
+      - left=0.5in
+      - right=0.5in
+    include-in-header:
+      text: |
+        \renewcommand{\arraystretch}{0.8}
+        \setlength{\parskip}{0pt}
+        \setlength{\LTpre}{0pt}
+        \setlength{\LTpost}{4pt}
+        \setlength{\LTleft}{0pt}
+        \setlength{\LTright}{0pt}
+        \pagestyle{empty}
+        \usepackage{needspace}
+        \usepackage{titling}
+        \setlength{\droptitle}{-5em}
+        \posttitle{\par\end{center}\vspace{-4em}}
+        \usepackage{etoolbox}
+        \AtBeginEnvironment{longtable}{\setlength{\abovedisplayskip}{0pt}}
+        \usepackage{caption}
+        \captionsetup[table]{font=bf,skip=0pt,position=top}
+---
+
+::: {.content-visible when-format="html"}
+[Download the PDF](midterm2-note-sheet.pdf)
+:::
+
+| | |
+| --- | --- |
+| [Confusion matrix](https://morrison-lab.github.io/lds/chapters/metrics.html#def-confusion-matrix) rows: the true class | $Y$ |
+| Confusion matrix columns: the predicted class | $\hat Y$ |
+| True positives | $T_p$ |
+| False positives | $F_p$ |
+| False negatives | $F_n$ |
+| True negatives | $T_n$ |
+| Total | $N = T_p + F_p + F_n + T_n$ |
+| [Accuracy](https://morrison-lab.github.io/lds/chapters/first-model.html#def-accuracy) | $\Est{\mathrm{Acc}} = (T_p + T_n)/N$ |
+| [Precision](https://morrison-lab.github.io/lds/chapters/metrics.html#def-precision) | $\est{P} = \frac{T_p}{T_p + F_p}$ |
+| [Recall](https://morrison-lab.github.io/lds/chapters/metrics.html#def-recall) | $\est{R} = \frac{T_p}{T_p + F_n}$ |
+| [Specificity](https://morrison-lab.github.io/lds/chapters/metrics.html#def-specificity) | $\Est{\mathrm{TNR}} = \frac{T_n}{F_p + T_n}$ |
+| [False positive rate](https://morrison-lab.github.io/lds/chapters/metrics.html#def-false-positive-rate) | $\Est{\mathrm{FPR}} = \frac{F_p}{F_p + T_n}$ |
+| [$F_1$ score](https://morrison-lab.github.io/lds/chapters/metrics.html#def-f1-score) | $\Est{F_1} = \frac{2 \est{P} \est{R}}{\est{P} + \est{R}}$ |
+
+: Performance metrics. {#tbl-m2-performance-metrics tbl-colwidths="[42,58]"}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+| | |
+| --- | --- |
+| [Logistic function](https://morrison-lab.github.io/mcs/functions.html#def-logistic-function) | $\sigmoidf{z} = \frac{1}{1 + \e{-z}}$ |
+| Value at zero | $\sigmoidf{0} = \frac{1}{2}$ |
+| [Symmetry](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#prp-sigmoid-symmetry) | $\sigmoidf{-z} = 1 - \sigmoidf{z}$ |
+| [Derivative](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#prp-sigmoid-derivative) | $\sigmoid'\paren{z} = \sigmoidf{z}\paren{1 - \sigmoidf{z}}$ |
+| [Logistic regression model](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) | $\Prf{\Outvar = 1 \given \vx} = \sigmoidf{\dprod{\vcoef}{\vx}}$ |
+| [Odds](https://morrison-lab.github.io/pds/probability-basics.html#def-odds) | $\odds = \prob / (1 - \prob)$ |
+| [Log odds](https://morrison-lab.github.io/pds/probability-basics.html#def-log-odds) (logit) | $\logodds = \ln \dfrac{\prob}{1 - \prob}$ |
+| Probability to [log odds](https://morrison-lab.github.io/pds/probability-basics.html#def-log-odds) | $\prob \underset{\xleftarrow[\odds / (1 + \odds)]{}}{\xrightarrow{\prob / (1 - \prob)}} \odds \underset{\xleftarrow[\e{\logodds}]{}}{\xrightarrow{\ln \odds}} \logodds$ |
+| Logistic regression model, log-odds form | $\logodds = \dprod{\vcoef}{\vx}$ |
+| [Odds multiplier](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#thm-odds-multiplier) of $\coef{j}$ | $\e{\coef{j}}$ |
+| [Threshold](https://morrison-lab.github.io/lds/chapters/metrics.html#def-threshold) rule | $\modmemf{\vx} = \indicp{\Prf{\Outvar = 1 \given \vx} > \thresh}$ |
+| [Decision boundary](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#thm-decision-boundary-hyperplane) at a threshold | $\dprod{\vcoef}{\vx} = \ln \frac{\thresh}{1 - \thresh}$ |
+| [Probability of one Bernoulli outcome](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#lem-bernoulli-pmf) | $\Prf{\Outvar = y \given \vx} = \prob^{y} \paren{1 - \prob}^{1 - y}$ |
+| [Log loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-log-loss) | $\lossf{y, \prob} = -y \ln \prob - (1 - y) \ln (1 - \prob)$ |
+| Total log loss | $C(\vcoef) = \sumin \lossf{y_i, \prob_i}$ |
+| [Gradient of the total log loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#thm-logistic-gradient) | $\grad C(\vcoef) = \sumin (\prob_i - y_i)\, \vx_i$ |
+| [Hessian of the total log loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#thm-logistic-hessian) | $\grad^2 C(\vcoef) = \sumin \prob_i (1 - \prob_i)\, \vx_i \tp{\vx_i}$ |
+| [Newton update](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#thm-logistic-newton-update) | $\vcoef_{t} = \vcoef_{t-1} - \inv{\grad^2 C(\vcoef_{t-1})} \grad C(\vcoef_{t-1})$ |
+
+: Logistic regression. {#tbl-m2-logistic-regression tbl-colwidths="[42,58]"}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+| | |
+| --- | --- |
+| Power rule | $\dif{w^k}{w} = k w^{k-1}$ |
+| [Gradient](https://morrison-lab.github.io/lds/chapters/linear-regression-derivation.html#def-gradient) | $\grad C(\vcoef) = \tp{\sb{\derivf{C}{\coef{1}}, \ldots, \derivf{C}{\coef{p}}}}$ |
+| [Step size](https://morrison-lab.github.io/lds/chapters/gradient-descent.html#def-learning-rate) | $h > 0$ |
+| [Gradient descent](https://morrison-lab.github.io/mds/optimization-gradient-descent.html#def-gradient-descent) update | $\vcoef_{t} = \vcoef_{t-1} - h \grad C(\vcoef_{t-1})$ |
+
+: Gradient descent. {#tbl-m2-gradient-descent tbl-colwidths="[42,58]"}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+| | |
+| --- | --- |
+| Arguments of the logarithm | $a, b > 0$ |
+| Log of one | $\ln 1 = 0$ |
+| Exponential of zero | $\e{0} = 1$ |
+| Log of an exponential | $\lnf{\e{s}} = s$ |
+| Exponential of a log | $\e{\ln a} = a$ |
+| Log of a reciprocal | $\lnf{1 / a} = -\ln a$ |
+| Exponential of a negative | $\e{-s} = 1 / \e{s}$ |
+| Log of a product | $\lnf{a b} = \ln a + \ln b$ |
+| Log of a quotient | $\lnf{a / b} = \ln a - \ln b$ |
+| Log of a power | $\lnf{a^k} = k \ln a$ |
+| Exponential of a sum | $\e{s + t} = \e{s} \e{t}$ |
+| Exponential of a difference | $\e{s - t} = \e{s} / \e{t}$ |
+| Power of an exponential | $\paren{\e{s}}^k = \e{k s}$ |
+
+: Logarithms and exponentials. {#tbl-m2-log-rules tbl-colwidths="[42,58]"}
+
+```{=latex}
+\vspace{-4pt}
+```
+
+| | $\euler$ | $\e{-1}$ | $\ln 2$ | $\ln 3$ | $\ln 4$ | $\ln 5$ | $\ln 10$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Value | $2.718$ | $0.368$ | $0.693$ | $1.099$ | $1.386$ | $1.609$ | $2.303$ |
+
+: Decimal values of exponentials and logarithms. {#tbl-m2-log-values}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+{{< include _subfiles/midterm1-note-sheet/_body.qmd >}}

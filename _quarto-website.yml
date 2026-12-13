@@ -54,6 +54,14 @@ website:
             href: chapters/syllabus.qmd
           - text: "Study Guide"
             href: chapters/study-guide.qmd
+      - text: "Note Sheets"
+        menu:
+          - text: "Midterm 1 note sheet"
+            href: chapters/midterm1-note-sheet.qmd
+          - text: "Midterm 2 note sheet"
+            href: chapters/midterm2-note-sheet.qmd
+          - text: "Midterm 3 note sheet"
+            href: chapters/midterm3-note-sheet.qmd
       - text: "Lecture Notes"
         href: https://morrison-lab.github.io/lds/
     right:
@@ -82,6 +90,11 @@ website:
           - chapters/calendar.qmd
           - chapters/syllabus.qmd
           - chapters/study-guide.qmd
+      - section: "Note Sheets"
+        contents:
+          - chapters/midterm1-note-sheet.qmd
+          - chapters/midterm2-note-sheet.qmd
+          - chapters/midterm3-note-sheet.qmd
 
 callouty-theorem:
   thm:
