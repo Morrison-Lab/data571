@@ -492,7 +492,8 @@ at least two weeks before that exam is given.
 - Each midterm lasts 50 minutes.
   Midterms 1 and 2 have 50 raw points each, <!-- check-term-links: allow: exam point totals, not the defined term -->
   and Midterm 3 has 36.
-  Your midterm grade is your raw score as a percentage of 50 for Midterms 1 and 2, or of 36 for Midterm 3,
+  Your midterm grade is your raw score as a percentage of 50 for Midterms 1 and 2,
+  or of 36 for Midterm 3,
   and the weights below apply to those percentages. <!-- check-term-links: allow -->
 - I will provide a standardized note sheet for each exam.
 - A scientific or graphing calculator is required for the exams.
@@ -520,7 +521,8 @@ doing so will not affect your course grade.
 
 The course calendar always has the current deadlines.
 I accept no late work,
-except where the calendar gives a no-penalty window, as it does for Homework 1.
+except where the calendar gives a no-penalty window,
+as it does for Homework 1.
 If you miss a deadline or exam due to a medical emergency,
 please contact me as soon as possible to discuss arrangements.
 If you already know that you cannot attend an exam at its scheduled time,
@@ -554,10 +556,12 @@ The grader and I will grade your programs on three criteria, in this order:
 A correct program always produces the correct output for a given input.
 Also, a correct program does not produce unintended side effects.
 The most effective way to ensure that your program is correct is to test, test, test.
-Test each component as you introduce it;
-once you are confident that a component works, you can use it in other routines.
+Test each component as you introduce it.
+Once you are confident that a component works,
+you can use it in other routines.
 Try to break your program in testing,
-and if you succeed, locate the bug and fix it.
+and if you succeed,
+locate the bug and fix it.
 The better you test your program,
 the more likely it is to be correct,
 and the more likely it is to be correct,
@@ -573,24 +577,32 @@ Your program should be:
 - appropriately commented;
 - maintainable.
 
-To have a well-organized program, design your program thoughtfully and modularly.
-Think before you code: writing code without a plan leads to hard-to-read code.
-If you write code without a plan and it works but is hard to read,
-check it into your version control repository and try to make it easier to read.
-If your cleaning introduces bugs, you can always revert to the original version.
+To have a well-organized program,
+design your program thoughtfully and modularly.
+Think before you code:
+writing code without a plan leads to hard-to-read code.
+If you write code without a plan
+and it works
+but is hard to read,
+check it into your version control repository
+and try to make it easier to read.
+If your cleaning introduces bugs,
+you can always revert to the original version.
 If you have two separate code blocks doing essentially the same computation,
 try to create one subroutine and call it from both places
 (copying and pasting code is a sign of a problem).
 The psc notes' [R Code Style](https://morrison-lab.github.io/psc/chapters/coding-style.html) chapter
 gives the lab's conventions for R,
 and many of its principles apply in any language.
-The less code you have to maintain, the fewer chances to introduce bugs
+The less code you have to maintain,
+the fewer chances to introduce bugs
 (and the less code to change when you find a bug).
 As for comments, please follow these simple guidelines proposed by Emeritus Professor Osborne:
 
 - A comment at the top of the program states the program's purpose, the author, and date.
 - Each subprocedure is accompanied by a comment that states its purpose,
-  describes pre- and post-conditions, and mentions any exceptions raised.
+  describes pre- and post-conditions,
+  and mentions any exceptions raised.
 - Within a procedure, precede code sections by a comment that says what the section does.
   Such a comment is usually one line long.
 - Occasionally in tricky pieces of code, a comment to the right explains what the code does.
