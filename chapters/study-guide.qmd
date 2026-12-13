@@ -14,7 +14,7 @@ They cover many of the major points,
 but they *are not guaranteed to be exhaustive*.
 
 Each module lists its outcomes,
-followed by things you should be able to do to check your understanding.
+followed by tasks you should be able to do to check your understanding.
 The modules are numbered and ordered as the course's Canvas modules are,
 and cover what the [calendar](calendar.qmd)'s lectures cover.
 Outcomes about topics that the calendar lists as [optional reading](calendar.qmd#optional-reading) are optional too,
@@ -95,7 +95,7 @@ See [Linear Regression](https://morrison-lab.github.io/lds/chapters/linear-regre
 ## To check your understanding, you should be able to... {.unnumbered}
 
 - [Explain what it means for a function to be convex,](https://morrison-lab.github.io/mds/optimization-convexity.html#cor-convex-stationary)
-  and the implications this has for optimization
+  and what convexity implies for optimization
 - State the equation for $h(x)$ for [linear regression](https://morrison-lab.github.io/lds/chapters/linear-regression.html),
   and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
 - [State the equation for sample mean squared error (sMSE),](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse)
@@ -545,7 +545,7 @@ The `Auto` file has fewer rows than the UCI original,
 which also lists the cars with a missing horsepower; the ISLP copy drops them.
 The `Optdigits` file is the UCI test set, with the digit label in its last column.
 
-To go beyond these, search the official repositories of data sets:
+To find data sets beyond these ones, search the official repositories of data sets:
 
 - [Kaggle Datasets](https://www.kaggle.com/datasets) hosts data sets from many fields, with competitions on some.
 - The [UCI Machine Learning Repository](https://archive.ics.uci.edu/) holds classic benchmark data sets, each with its own citation.
