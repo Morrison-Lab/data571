@@ -9,6 +9,8 @@ resources:
   - data/project-datasets.csv
 ---
 
+{{< include ../latex-macros/macros.qmd >}}
+
 Below are specific criteria you can use to focus your studying.
 They cover many of the major points,
 but they *are not guaranteed to be exhaustive*.
