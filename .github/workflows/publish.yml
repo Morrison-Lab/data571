@@ -24,13 +24,13 @@ jobs:
     with:
       setup-r: true
       # downlit and xml2 are for `code-link: true`; without them every page warns.
+      # dplyr and readr build the study guide's data table.
       r-packages: |
         any::knitr
         any::rmarkdown
         any::tibble
         any::downlit
         any::xml2
-        # The study guide's data table reads its CSV files with dplyr and readr.
         any::dplyr
         any::readr
       tinytex: true

@@ -38,13 +38,13 @@ jobs:
       # Non-renv repo: install the packages the pages' chunks load.
       use-renv: false
       # downlit and xml2 are for `code-link: true`; without them every page warns.
+      # dplyr and readr build the study guide's data table.
       r-packages: |
         any::knitr
         any::rmarkdown
         any::tibble
         any::downlit
         any::xml2
-        # The study guide's data table reads its CSV files with dplyr and readr.
         any::dplyr
         any::readr
       # This repo has a DESCRIPTION for lintr and tooling, but pages do not
