@@ -46,6 +46,10 @@ website:
     left:
       - text: "Home"
         href: index.qmd
+      - text: "Course Logistics"
+        menu:
+          - text: "Syllabus"
+            href: chapters/syllabus.qmd
       - text: "Lecture Notes"
         href: https://morrison-lab.github.io/lds/
     right:
@@ -69,6 +73,9 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
+      - section: "Course Logistics"
+        contents:
+          - chapters/syllabus.qmd
 
 callouty-theorem:
   thm:

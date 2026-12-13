@@ -1,3 +1,7 @@
 [default.extend-words]
 # Quarto theorem crossref prefix (#thm-, @thm-), as in Morrison-Lab/lds's _typos.toml.
 thm = "thm"
+# False positive rate, in the note sheets, as in Morrison-Lab/lds's _typos.toml.
+fpr = "fpr"
+# Link label for generalized additive models in the calendar.
+gam = "gam"
