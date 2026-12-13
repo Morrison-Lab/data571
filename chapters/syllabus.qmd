@@ -11,7 +11,7 @@ format:
 ---
 
 ::: callout-note
-This is the Fall 2026 syllabus.
+You are reading the Fall 2026 syllabus.
 Items marked **TBD** (to be determined) have not been set yet.
 The syllabus is subject to change;
 I will announce in class any change made after the first day of class.
@@ -245,7 +245,7 @@ Please set Canvas to notify you of them right away,
 so you do not miss important information:
 
 1. Open [this course's notification settings](https://wwu.instructure.com/courses/1906010?view=notifications) in Canvas.
-2. In the **Announcement** row, click the icon in the **Email** column
+2. In the "Announcement" row, click the icon in the **Email** column
    and choose **Notify immediately**,
    shown as a bell.
    A bell with a line through it means that notification is off.
@@ -253,11 +253,13 @@ so you do not miss important information:
 3. The other rows, such as **Due Date**, work the same way,
    so turn on any others you want to hear about.
 
-In this example, **Announcement** is set to **Notify immediately**:
+In this example, "Announcement" is set to **Notify immediately**:
 
 ::: {#fig-canvas-notifications fig-pos="H"}
 
-![](../images/screenshots/canvas-notifications.png){.figure-plate width="60%" fig-alt="Canvas course notification settings table with rows for Due Date, Grading Policies, Course Content, Files and Announcement. Due Date and Grading Policies show a calendar icon, Course Content and Files show a bell with a line through it, and Announcement shows a green bell."}
+![](../images/screenshots/canvas-notifications.png){.figure-plate width="60%"
+fig-alt="Canvas course notification settings table with rows for Due Date, Grading Policies, Course Content, Files and Announcement.
+Due Date and Grading Policies show a calendar icon, Course Content and Files show a bell with a line through it, and Announcement shows a green bell."}
 
 The Canvas notification settings for this course.
 Announcement notifies immediately.
@@ -308,7 +310,7 @@ As [Brian Hutchinson](https://cs.wwu.edu/hutchib2) highlights
 from wearable-sensor studies of electrodermal activity [@poh2010wearable]
 and his lecture presentation [@hutchinson2024data471],
 traditional passive lectures produce low sympathetic nervous system arousal and attention---comparable to watching television and sleeping.
-Active problem-solving, formative assessment, and peer discussion elevate engagement and learning.
+Active problem-solving, formative assessment, and peer discussion raise engagement and learning.
 
 Furthermore, cognitive science shows that "the less effort it takes to learn something, the less durable that learning is" [@brown2014makeitstick].
 This course is intentionally challenging for the right reasons,
@@ -580,7 +582,7 @@ As for comments, please follow these simple guidelines proposed by Emeritus Prof
 - Each subprocedure is accompanied by a comment that states its purpose,
   describes pre- and post-conditions, and mentions any exceptions raised.
 - Within a procedure, precede code sections by a comment that says what the section does.
-  This is usually one line long.
+  Such a comment is usually one line long.
 - Occasionally in tricky pieces of code, a comment to the right explains what the code does.
 - For each major variable, a comment explains its purpose.
 - Don't over-comment.
@@ -591,15 +593,16 @@ Your programs should be asymptotically efficient.
 In practice, you would use highly optimized machine learning or linear algebra libraries,
 but our goal here is educational:
 I want you to understand the individual operations in our machine learning algorithms.
-This probably means your code will have a higher constant than it could have; this is okay.
+Your code will probably have a higher constant than it could have,
+and a higher constant is okay.
 
 ## Academic Honesty {.unnumbered}
 
-As a future professional, your integrity is crucial.
+As a future professional, your integrity matters.
 It is your responsibility to read and be familiar with the university's academic dishonesty policy,
 found in Appendix D of the Western Washington University Course Catalog.
 The rules for collaboration and AI tools on homework and exams are in the
-[Collaboration and AI Tools](https://morrison-lab.github.io/lds/chapters/syllabus.html#ai-policy) section.
+[Collaboration and AI Tools](#ai-policy) section.
 
 Cheating on an exam will result in failing the course (grade of F),
 and I will file documentation of the incident with the university.
