@@ -36,6 +36,8 @@ format:
 [Download the PDF](midterm2-note-sheet.pdf)
 :::
 
+{{< include ../latex-macros/macros.qmd >}}
+
 | | |
 | --- | --- |
 | [Confusion matrix](https://morrison-lab.github.io/lds/chapters/metrics.html#def-confusion-matrix) rows: the true class | $Y$ |
