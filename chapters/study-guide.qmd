@@ -512,7 +512,9 @@ projects <- readr::read_csv("data/project-datasets.csv", show_col_types = FALSE)
 
 # The data files live on the lecture notes site, which publishes a copy of each,
 # so rendering this page needs that site to be up.
-lds_data <- file.path("https://morrison-lab.github.io/lds", "chapters", "data", "")
+lds_data <- file.path(
+  "https://morrison-lab.github.io/lds", "chapters", "data", ""
+)
 
 # Count rows and columns from each file,
 # so the table cannot drift from the data.
