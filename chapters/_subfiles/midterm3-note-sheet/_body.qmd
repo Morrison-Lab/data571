@@ -12,7 +12,7 @@
 | Discriminant prediction | $\argmax_k \delta_k(\vx)$ |
 | [Two-class LDA posterior](https://morrison-lab.github.io/lds/chapters/discriminant-analysis.html#thm-lda-log-odds) | $\Prf{\Outvar = 1 \given \vx} = \sigmoidf{\coef{0} + \dprod{\vcoef}{\vx}}$ |
 | Its slope vector | $\vcoef = \inv{\Sigma}(\vm_1 - \vm_0)$ |
-| Its intercept | $\coef{0} = \ln \frac{\pi_1}{\pi_0} - \frac12 \tp{(\vm_1 + \vm_0)} \vcoef$ |
+| Its intercept term | $\coef{0} = \ln \frac{\pi_1}{\pi_0} - \frac12 \tp{(\vm_1 + \vm_0)} \vcoef$ |
 | [Logistic function](https://morrison-lab.github.io/mcs/functions.html#def-logistic-function) | $\sigmoidf{z} = \frac{1}{1 + \e{-z}}$ |
 | Probability to [log odds](https://morrison-lab.github.io/pds/probability-basics.html#def-log-odds) | $\prob \underset{\xleftarrow[\odds / (1 + \odds)]{}}{\xrightarrow{\prob / (1 - \prob)}} \odds \underset{\xleftarrow[\e{\logodds}]{}}{\xrightarrow{\ln \odds}} \logodds$ |
 | Estimated prior | $\hat\pi_k = n_k / n$ |

@@ -39,7 +39,7 @@
 
 | | |
 | --- | --- |
-| [Intercept trick](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#thm-augmented-vector-affine) | $\vfeatmap(\vx) = \tp{\sb{1, x_1, \ldots, x_{\inputdim}}}$ |
+| [Intercept-term trick](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#thm-augmented-vector-affine) | $\vfeatmap(\vx) = \tp{\sb{1, x_1, \ldots, x_{\inputdim}}}$ |
 | Predictor matrix | $\mx = \tp{\sb{\vx_1, \ldots, \vx_n}} \in \reals^{n \times \inputdim}$ |
 | Design function | $\design(\mx) = \tp{\sb{\vfeatmap(\vx_1), \ldots, \vfeatmap(\vx_n)}}$ |
 | [Design matrix](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-design-matrix) | $\design = \design(\mx)$ |
