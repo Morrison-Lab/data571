@@ -30,6 +30,9 @@ jobs:
         any::tibble
         any::downlit
         any::xml2
+        # The study guide's data table reads its CSV files with dplyr and readr.
+        any::dplyr
+        any::readr
       tinytex: true
       # One bare `quarto render` of every declared format, as before.
       formats: ''
