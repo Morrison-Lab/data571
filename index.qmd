@@ -7,7 +7,7 @@ format:
 
 # Welcome {.unnumbered}
 
-This website holds the course logistics for
+Here are the course logistics for
 [DATA 571](https://catalog.wwu.edu/preview_course_nopop.php?catoid=23&coid=166998), Machine Learning,
 as taught in Fall Quarter 2026
 at [Western Washington University](https://www.wwu.edu/)
