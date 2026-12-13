@@ -13,4 +13,5 @@ as taught in Fall Quarter 2026
 at [Western Washington University](https://www.wwu.edu/)
 by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
-The lecture notes, labs included, are on the [Machine Learning notes site](https://morrison-lab.github.io/lds/).
+- The [syllabus](chapters/syllabus.qmd) gives the course policies and grading.
+- The lecture notes, labs included, are on the [Machine Learning notes site](https://morrison-lab.github.io/lds/).
