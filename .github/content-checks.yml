@@ -13,6 +13,10 @@ checks:
   # so term links would misreport them; it stays off until the bundle can
   # load another site's terms (gha#2440).
   check-term-links: false
+  # Exercise background reads the #def- titles of the scanned files; this site
+  # has none (its definitions are in lds), so the check prints a notice that
+  # it reports nothing, and the annotation gate fails on notices.
+  check-exercise-background: false
   check-avoided-words: false
   check-citation-authors: false
   check-def-commentary: false
