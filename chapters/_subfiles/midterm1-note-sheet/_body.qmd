@@ -1,0 +1,95 @@
+| | |
+| --- | --- |
+| Outcome | $\Outvar = \truemeanf{x} + \noise$ |
+| [Noise variance](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-noise) | $\Var{\noise} = \varpar$ |
+| [Prediction error](https://morrison-lab.github.io/sds/prediction.html#def-prediction-error) | $\prederr = \devof{\predval}{\Outvar}$ |
+| [Bias](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-bias) | $\bias{\predval} = \E{\prederr}$ |
+| Deviation of the prediction | $\popdevf{\predval} = \predval - \Epredval$ |
+| [Variance](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-variance) | $\Var{\predval} = \E{\sqf{\popdevf{\predval}}}$ |
+| Expected squared error | $\ESE{x} = \E{\sqf{\prederr}}$ |
+| [Expected squared error decomposition](https://morrison-lab.github.io/lds/chapters/big-ideas.html#thm-bias-variance-decomposition) | $\ESE{x} = \sqf{\bias{\predval}} + \Var{\predval} + \varpar$ |
+| [Empirical risk](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-empirical-risk) | $\empriskf{\modmem; \dataset} = \avgin \lossf{y_i, \modmemf{\vx_i}}$ |
+| [Training error](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-training-error) | $\empriskf{\modmem; \trainset}$ |
+| [Test error](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-test-error) | $\empriskf{\modmem; \testset}$ |
+| [Cross-validation estimate](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-cross-validation), equal-size-fold case | $\hR_{k\text{-fold}} = \frac{1}{k} \sum_{j=1}^{k} \MSEt_j$ |
+
+: Generalization. {#tbl-m1-generalization tbl-colwidths="[42,58]"}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+| | |
+| --- | --- |
+| [Risk](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-risk) | $R(\vcoef) = \E{(\dprod{\vcoef}{\vfeatmap(\vx)} - y)^2}$ |
+| [Sample MSE](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse) | $\sMSE{\vcoef} = \frac{1}{n} \sumin (\dprod{\vcoef}{\vfeatmap(\vx_i)} - y_i)^2$ |
+| Sample MSE, matrix form | $\sMSE{\vcoef} = \frac{1}{n} \norm{\design \vcoef - \vy}_2^2$ |
+| [Gradient of the sample MSE](https://morrison-lab.github.io/lds/chapters/linear-regression-derivation.html#thm-least-squares-gradient) | $\grad \sMSE{\vcoef} = \frac{2}{n} \tp{\design} (\design \vcoef - \vy)$ |
+| [Normal equations](https://morrison-lab.github.io/lds/chapters/linear-regression-derivation.html#thm-normal-equations) | $\stprod{\design} \hvcoef = \tprod{\design}{\vy}$ |
+| Unique solution condition | $\detf{\stprod{\design}} \neq 0$ |
+| Solution | $\hvcoef = (\stprod{\design})^{-1} \tprod{\design}{\vy}$ |
+| Fitted values | $\est{\vy} = \design \hvcoef$ |
+| [Residual vector](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-residual) | $\vresid = \vy - \est{\vy}$ |
+
+: Linear regression. {#tbl-m1-linear-regression tbl-colwidths="[42,58]"}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+| | |
+| --- | --- |
+| [Intercept-term trick](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#thm-augmented-vector-affine) | $\vfeatmap(\vx) = \tp{\sb{1, x_1, \ldots, x_{\inputdim}}}$ |
+| Predictor matrix | $\mx = \tp{\sb{\vx_1, \ldots, \vx_n}} \in \reals^{n \times \inputdim}$ |
+| Design function | $\design(\mx) = \tp{\sb{\vfeatmap(\vx_1), \ldots, \vfeatmap(\vx_n)}}$ |
+| [Design matrix](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-design-matrix) | $\design = \design(\mx)$ |
+| Design matrix shape | $\design \in \reals^{n \times p^*}$ |
+| Coefficient vector shape | $\vcoef \in \reals^{p^*}$ |
+| Predictions | $\est{\vy} = \design \vcoef$ |
+
+: Design matrix. {#tbl-m1-design-matrix tbl-colwidths="[42,58]"}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+| | |
+| --- | --- |
+| [Feature map](https://morrison-lab.github.io/lds/chapters/feature-expansion.html#def-feature-expansion) | $\vfeatmap : \reals^{\inputdim} \to \reals^{p^*}$ |
+| [Linear model in the features](https://morrison-lab.github.io/lds/chapters/linear-functions.html#def-linear-model) | $\modmemf{\vx} = \dprod{\vcoef}{\vfeatmap(\vx)}$ |
+| Monomial | $m(\vx) = \prod_{j=1}^{\inputdim} x_j^{a_j}$ |
+| Monomial degree bound | $\sum_{j=1}^{\inputdim} a_j \le d$ |
+
+: Feature expansion. {#tbl-m1-feature-expansion tbl-colwidths="[42,58]"}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+| | |
+| --- | --- |
+| [Linear form](https://morrison-lab.github.io/mds/vector-calculus.html#cor-deriv-lincom-tp) | $\deriv{\vcoef} \dprod{\vecf{c}}{\vcoef} = \vecf{c}$ |
+| [Squared norm](https://morrison-lab.github.io/mds/vector-calculus.html#cor-deriv-normsq) | $\deriv{\vcoef} \dprod{\vcoef}{\vcoef} = 2 \vcoef$ |
+| [Matrix-vector product](https://morrison-lab.github.io/mds/vector-calculus.html#thm-deriv-matrix-vector), constant $\matr{A}$ | $\deriv{\vcoef} (\matr{A} \vv) = (\deriv{\vcoef} \vv) \tp{\matr{A}}$ |
+| Special case $\vv = \vcoef$ | $\deriv{\vcoef} (\matr{A} \vcoef) = \tp{\matr{A}}$ |
+| Next rule needs $\matr{S}$ symmetric | $\matr{S} = \tp{\matr{S}}$ |
+| [Quadratic form](https://morrison-lab.github.io/mds/vector-calculus.html#cor-quadratic-form-symmetric) | $\deriv{\vcoef} \qform{\matr{S}}{\vcoef} = 2 \matr{S} \vcoef$ |
+
+: Vector calculus. {#tbl-m1-vector-calculus tbl-colwidths="[42,58]"}
+
+```{=latex}
+\needspace{3\baselineskip}
+```
+
+| | |
+| --- | --- |
+| Matrix product shape | $(a \times b)(b \times c) \to a \times c$ |
+| [Transpose](https://morrison-lab.github.io/mds/linear-algebra-vectors.html#def-transpose) shape | $a \times b \to b \times a$ |
+| [Dot product](https://morrison-lab.github.io/mds/linear-algebra-vectors.html#def-dot-product) | $\dprod{\vx}{\vy} = \sumin x_i y_i$ |
+| [Sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) | $\smean{y} = \frac{1}{n} \sumin y_i$ |
+| Sum rule | $\dif{}{w} \sumin u_i = \sumin \dif{u_i}{w}$ |
+| [Chain rule](https://morrison-lab.github.io/mds/calculus-derivatives.html#thm-chain-rule) | $\dif{h(u)}{w} = \dif{h(u)}{u} \, \dif{u}{w}$ |
+| Minimum: [first derivative is zero](https://morrison-lab.github.io/mds/optimization-critical-points.html#thm-fermat) | $\derivf{\hR}{w} = 0$ |
+| Minimum: second derivative is positive | $\dderivf{\hR}{w} > 0$ |
+
+: Shapes and calculus. {#tbl-m1-shapes-and-calculus tbl-colwidths="[42,58]"}

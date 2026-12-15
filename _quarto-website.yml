@@ -23,9 +23,9 @@ project:
     - "!latex-macros/"
 
 website:
-  title: "Quarto Website Template"
-  site-url: https://morrison-lab.github.io/qwt/
-  description: "A template for creating websites with Quarto"
+  title: "DATA 571 Course Logistics"
+  site-url: https://morrison-lab.github.io/data571/
+  description: "Course logistics for DATA 571, Machine Learning, at Western Washington University"
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
@@ -40,23 +40,33 @@ website:
   # Ctrl/Cmd-F (find in page) and Ctrl/Cmd-S (save). Keep only "/".
   search:
     keyboard-shortcut: ["/"]
-  repo-url: https://github.com/Morrison-Lab/qwt
+  repo-url: https://github.com/Morrison-Lab/data571
   repo-actions: [edit, issue, source]
   navbar:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Chapters"
+      - text: "Course Logistics"
         menu:
-          - text: "Chapter 1: Introduction"
-            href: chapters/chapter1.qmd
-          - text: "Chapter 2: Advanced Topics"
-            href: chapters/chapter2.qmd
-          - text: "Theorem Examples"
-            href: chapters/theorem-examples.qmd
+          - text: "Calendar"
+            href: chapters/calendar.qmd
+          - text: "Syllabus"
+            href: chapters/syllabus.qmd
+          - text: "Study Guide"
+            href: chapters/study-guide.qmd
+      - text: "Note Sheets"
+        menu:
+          - text: "Midterm 1 note sheet"
+            href: chapters/midterm1-note-sheet.qmd
+          - text: "Midterm 2 note sheet"
+            href: chapters/midterm2-note-sheet.qmd
+          - text: "Midterm 3 note sheet"
+            href: chapters/midterm3-note-sheet.qmd
+      - text: "Lecture Notes"
+        href: https://morrison-lab.github.io/lds/
     right:
       - icon: github
-        href: https://github.com/Morrison-Lab/qwt
+        href: https://github.com/Morrison-Lab/data571
         aria-label: GitHub
 
   # The sidebar sets the previous/next page links, so keep it in the same
@@ -75,11 +85,16 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "Chapters"
+      - section: "Course Logistics"
         contents:
-          - chapters/chapter1.qmd
-          - chapters/chapter2.qmd
-          - chapters/theorem-examples.qmd
+          - chapters/calendar.qmd
+          - chapters/syllabus.qmd
+          - chapters/study-guide.qmd
+      - section: "Note Sheets"
+        contents:
+          - chapters/midterm1-note-sheet.qmd
+          - chapters/midterm2-note-sheet.qmd
+          - chapters/midterm3-note-sheet.qmd
 
 callouty-theorem:
   thm:

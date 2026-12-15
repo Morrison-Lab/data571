@@ -1,0 +1,41 @@
+---
+title: "Midterm 3 note sheet"
+date: ""
+format:
+  html:
+    output-file: midterm3-note-sheet.html
+  pdf:
+    output-file: midterm3-note-sheet.pdf
+    fontsize: 7pt
+    links-as-notes: false
+    geometry:
+      - top=0.25in
+      - bottom=0.25in
+      - left=0.5in
+      - right=0.5in
+    include-in-header:
+      text: |
+        \renewcommand{\arraystretch}{1.0}
+        \setlength{\parskip}{0pt}
+        \setlength{\LTpre}{0pt}
+        \setlength{\LTpost}{6pt}
+        \setlength{\LTleft}{0pt}
+        \setlength{\LTright}{0pt}
+        \pagestyle{empty}
+        \usepackage{needspace}
+        \usepackage{titling}
+        \setlength{\droptitle}{-5em}
+        \posttitle{\par\end{center}\vspace{-4em}}
+        \usepackage{etoolbox}
+        \AtBeginEnvironment{longtable}{\setlength{\abovedisplayskip}{0pt}}
+        \usepackage{caption}
+        \captionsetup[table]{font=bf,skip=0pt,position=top}
+---
+
+::: {.content-visible when-format="html"}
+[Download the PDF](midterm3-note-sheet.pdf)
+:::
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/midterm3-note-sheet/_body.qmd >}}
