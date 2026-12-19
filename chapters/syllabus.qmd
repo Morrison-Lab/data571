@@ -26,7 +26,7 @@ Western Washington University's [tribal lands statement](https://www.wwu.edu/tri
 
 > I would like to begin by acknowledging that we gather today on the ancestral homelands of the Coast Salish Peoples,
 > who have lived in the Salish Sea basin, throughout the San Juan Islands and the North Cascades watershed, from time immemorial.
-> Please join me in expressing our deepest respect and gratitude for our Indigenous neighbors, the Lummi Nation and Nooksack Tribe,
+> Please join me in expressing our deepest respect and gratitude for our Indigenous neighbors, the Lummi Nation and Nooksack Tribe, <!-- check-serial-comma: allow: verbatim quote of WWU's statement -->
 > for their enduring care and protection of our shared lands and waterways.
 
 ## Course Information {.unnumbered}
