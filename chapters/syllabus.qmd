@@ -744,7 +744,7 @@ Please read [Syllabi\@WWU](https://syllabi.wwu.edu/) for additional, important p
 
 # Tribal Lands Statement {.unnumbered #tribal-lands}
 
-I close this syllabus by acknowledging that our class gathers in Bellingham,
+As you study here, please keep in mind that our class gathers in Bellingham, <!-- check-term-links: allow: class means the students, not a classification label -->
 on the ancestral homelands of the Coast Salish Peoples,
 who have lived in the Salish Sea basin, throughout the San Juan Islands and the North Cascades watershed, from time immemorial.
 We express our deepest respect and gratitude to the Lummi Nation and the Nooksack Tribe,
