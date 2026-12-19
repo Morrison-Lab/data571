@@ -747,7 +747,8 @@ Please read [Syllabi\@WWU](https://syllabi.wwu.edu/) for additional, important p
 I close this syllabus by acknowledging that our class gathers in Bellingham,
 on the ancestral homelands of the Coast Salish Peoples,
 who have lived in the Salish Sea basin, throughout the San Juan Islands and the North Cascades watershed, from time immemorial.
-We express our deepest respect and gratitude to our Indigenous neighbors, the Lummi Nation and the Nooksack Tribe,
+We express our deepest respect and gratitude to the Lummi Nation and the Nooksack Tribe,
+our Indigenous neighbors,
 for their enduring care and protection of our shared lands and waterways.
 
 This statement follows Western Washington University's [tribal lands statement](https://www.wwu.edu/tribal-lands-statement) for Bellingham.
