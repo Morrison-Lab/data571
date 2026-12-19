@@ -744,14 +744,13 @@ Please read [Syllabi\@WWU](https://syllabi.wwu.edu/) for additional, important p
 
 # Tribal Lands Statement {.unnumbered #tribal-lands}
 
-This course meets in Bellingham.
-I close this syllabus with Western Washington University's [tribal lands statement](https://www.wwu.edu/tribal-lands-statement) for Bellingham,
-with "begin" changed to "close" to fit its place at the end:
+I close this syllabus by acknowledging that our class gathers in Bellingham,
+on the ancestral homelands of the Coast Salish Peoples,
+who have lived in the Salish Sea basin, throughout the San Juan Islands and the North Cascades watershed, from time immemorial.
+We express our deepest respect and gratitude to our Indigenous neighbors, the Lummi Nation and the Nooksack Tribe,
+for their enduring care and protection of our shared lands and waterways.
 
-> I would like to close by acknowledging that we gather today on the ancestral homelands of the Coast Salish Peoples,
-> who have lived in the Salish Sea basin, throughout the San Juan Islands and the North Cascades watershed, from time immemorial.
-> Please join me in expressing our deepest respect and gratitude for our Indigenous neighbors, the Lummi Nation and Nooksack Tribe, <!-- check-serial-comma: allow: verbatim quote of WWU's statement -->
-> for their enduring care and protection of our shared lands and waterways.
+This statement follows Western Washington University's [tribal lands statement](https://www.wwu.edu/tribal-lands-statement) for Bellingham.
 
 # References {#references .unnumbered}
 
