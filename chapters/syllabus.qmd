@@ -19,6 +19,16 @@ I will announce in class any change made after the first day of class.
 
 # About the course {.unnumbered}
 
+## Tribal Lands Statement {.unnumbered #tribal-lands}
+
+This course meets in Bellingham.
+Western Washington University's [tribal lands statement](https://www.wwu.edu/tribal-lands-statement) for Bellingham reads:
+
+> I would like to begin by acknowledging that we gather today on the ancestral homelands of the Coast Salish Peoples,
+> who have lived in the Salish Sea basin, throughout the San Juan Islands and the North Cascades watershed, from time immemorial.
+> Please join me in expressing our deepest respect and gratitude for our Indigenous neighbors, the Lummi Nation and Nooksack Tribe, <!-- check-serial-comma: allow: verbatim quote of WWU's statement -->
+> for their enduring care and protection of our shared lands and waterways.
+
 ## Course Information {.unnumbered}
 
 @tbl-course-information lists the course's basic facts.
