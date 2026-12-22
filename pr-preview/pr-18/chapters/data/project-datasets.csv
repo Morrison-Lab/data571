@@ -1,0 +1,9 @@
+file,dataset,source,idea
+auto.csv,Auto,"UCI Auto MPG [@quinlan1993auto], from the StatLib library; this copy is the one in the ISLP and ISLR2 packages [@james2023introduction]",Predict a car's fuel economy (`mpg`) from its engine and weight.
+boston.csv,Boston,"Harrison and Rubinfeld's study of housing values in Boston suburbs [@harrison1978hedonic]; the copy in ISLP and ISLR2 [@james2023introduction]",Predict a suburb's median home value (`medv`) and ask which predictors matter.
+carseats.csv,Carseats,"A simulated data set of child car seat sales, from the ISLR2 package [@james2023introduction]",Predict sales (`Sales`) at each store.
+hitters.csv,Hitters,"Major League Baseball statistics from the 1986 and 1987 seasons, from the ISLR2 package [@james2023introduction]",Predict a player's salary (`Salary`) from many correlated statistics.
+smarket.csv,Smarket,"Daily returns of the S&P 500 stock index, from the ISLR2 package [@james2023introduction]",Predict whether the market goes up or down (`Direction`) from the previous days' returns.
+spambase.csv,Spambase,"UCI Spambase [@hopkins1999spambase]",Classify an email as spam or not from word and character frequencies (`Class`).
+wcgs.csv,WCGS,"The Western Collaborative Group Study of coronary heart disease [@rosenman1975coronary]","Predict coronary heart disease (`chd`) from age, body mass index, blood pressure and behavior pattern."
+optdigits-test.csv,Optdigits,"UCI Optical Recognition of Handwritten Digits [@alpaydin1998optdigits]; this file is its test set",Classify a handwritten digit from an 8 by 8 grid of pixel counts.
