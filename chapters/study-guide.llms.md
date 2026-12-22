@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:26:40 (PST)
+Last modified: 2026-12-22 14:50:21 (PST)
 
 Below are specific criteria you can use to focus your studying. They cover many of the major points, but they *are not guaranteed to be exhaustive*.
 
@@ -65,7 +65,7 @@ See [Linear Regression](https://morrison-lab.github.io/lds/chapters/linear-regre
 ## To check your understanding, you should be able to…
 
 - [Explain what it means for a function to be convex,](https://morrison-lab.github.io/mds/optimization-convexity.html#cor-convex-stationary) and what convexity implies for optimization
-- State the equation for $h(x)$ for [linear regression](https://morrison-lab.github.io/lds/chapters/linear-regression.html), and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
+- State the equation for ${m\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}\right)\mathclose{}}$ for [linear regression](https://morrison-lab.github.io/lds/chapters/linear-regression.html), and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
 - [State the equation for sample mean squared error (sMSE),](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse) and reason about its properties
 - [Give the dimensions of the design matrix](https://morrison-lab.github.io/lds/chapters/linear-regression.html#setting-up-the-design-matrix) $\mathbf{D}$, the coefficient vector $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}}$, and the products ${\mathbf{D}}^{\top} \mathbf{D}$ and ${\mathbf{D}}^{\top} \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{y}}\vphantom{y}}$, from the number of examples and the number of features
 - [State the normal equations](https://morrison-lab.github.io/lds/chapters/linear-regression-derivation.html#the-normal-equations), and use them to reason about the residuals of a least squares fit
@@ -77,7 +77,7 @@ See the page [A First Model, End to End](https://morrison-lab.github.io/lds/chap
 
 ## Outcomes
 
-- An understanding of the overall machine learning framework, and [the prediction function](https://morrison-lab.github.io/lds/chapters/big-ideas.html#sec-anatomy) $h(x)$ in particular
+- An understanding of the overall machine learning framework, and [the prediction function](https://morrison-lab.github.io/lds/chapters/big-ideas.html#sec-anatomy) ${m\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}\right)\mathclose{}}$ in particular
 - An understanding of [loss, risk and empirical risk](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-risk)
 - A basic understanding of the [kinds of machine learning problem](https://morrison-lab.github.io/lds/chapters/learning-problems.html#sec-kinds-of-problem) (e.g. clustering, classification, regression, ranking, sequence labeling, structured prediction, etc.)
 - A basic understanding of [input features and feature vectors](https://morrison-lab.github.io/lds/chapters/learning-problems.html#sec-features), [including “one-hot” representations](https://morrison-lab.github.io/lds/chapters/learning-problems.html#def-one-hot-encoding) and [normalization techniques](https://morrison-lab.github.io/lds/chapters/learning-problems.html#feature-scaling)
@@ -119,7 +119,7 @@ See the [Logistic Regression](https://morrison-lab.github.io/lds/chapters/logist
 - [Sketch the decision boundary and decision regions](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#where-the-boundary-is) for a logistic regression classifier
 - Reason about the relative probabilities a logistic regression model would assign to different points
 - [Explain the gradient descent algorithm,](https://morrison-lab.github.io/lds/chapters/gradient-descent.html#the-algorithm) including what role the gradients play, for training a linear model
-- State the equation for $h(x)$ for logistic regression, and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
+- State the equation for ${m\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}\right)\mathclose{}}$ for logistic regression, and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
 - [State the equation for cross entropy loss,](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood) and reason about its properties
 - Analyze and anticipate the shape and properties of a [multivariate Gaussian distribution](https://morrison-lab.github.io/pds/distributions.html#def-mvn) as a function of its [mean vector](https://morrison-lab.github.io/pds/expectation.html#def-expectation-matrix) and [covariance matrix](https://morrison-lab.github.io/pds/variance-covariance.html#def-cov-vec-x)
 - [Estimate the class priors](https://morrison-lab.github.io/lds/chapters/discriminant-analysis.html#the-lda-classifier) $\hat{\pi}_k$, the class mean vectors $\hat{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\mu}}\vphantom{\mu}}}_k$ and the shared covariance matrix $\hat{\Sigma}$ of an LDA model from a small training set
@@ -132,7 +132,7 @@ See the [Logistic Regression](https://morrison-lab.github.io/lds/chapters/logist
 The calendar lists [more than two classes](../chapters/calendar.llms.md#optional-reading) as optional reading, apart from the softmax function, which the [neural network](https://morrison-lab.github.io/lds/chapters/neural-nets.html#def-fully-connected) lectures use and which this module requires above.
 
 - Explain how the probabilities given by a [multinomial logistic regression model](https://morrison-lab.github.io/lds/chapters/multiclass-logistic-regression.html#sec-multiclass) relate to the model parameters
-- State the equation for $h(x)$ for multinomial [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression), and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
+- State the equation for ${m\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}\right)\mathclose{}}$ for multinomial [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression), and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
 
 # M5: Performance Metrics
 
