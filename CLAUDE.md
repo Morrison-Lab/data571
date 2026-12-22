@@ -24,6 +24,9 @@ Authoritative style guides:
   normal site build
 - `_quarto.yml`, `_quarto-website.yml` --- Quarto project + website config
 - `_extensions/` --- vendored Quarto extensions (including `code-language-labels`, which labels each code block with its language in HTML and revealjs output; vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels))
+- `tools/check_canvas_calendar.py` --- fails when `chapters/calendar.qmd` and `tools/canvas-calendar-events.json` (the events file teaching-tools' `canvas/sync_calendar.py` reads) disagree on midterm, review, and no-class dates (its readers are in `tools/canvas_calendar/`);
+  `.github/workflows/check-canvas-calendar.yml` runs it and its self-test on any PR or push that touches either file (moved from lds with the calendar, data571#8).
+  Change both files together
 - `tools/install-extensions.py` --- `pre-render` step that fetches `coatless-quarto/custom-callout` at a pinned commit into `_extensions/`;
   that extension publishes no license, so it is not vendored, and the formats list its filters by path
 - `latex-macros/` --- git submodule for shortcode/macro definitions (see `.gitmodules`)

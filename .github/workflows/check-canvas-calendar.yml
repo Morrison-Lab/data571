@@ -1,0 +1,38 @@
+# Fails when the calendar page and the Canvas events file disagree on the
+# dates of the midterms, the midterm reviews and the no-class days.
+# Moved here from Morrison-Lab/lds with the calendar (lds#4000, data571#8).
+name: Check Canvas calendar
+
+on:
+  pull_request:
+    paths:
+      - chapters/calendar.qmd
+      - tools/canvas-calendar-events.json
+      - tools/check_canvas_calendar.py
+      - tools/tests/test_check_canvas_calendar.py
+      - .github/workflows/check-canvas-calendar.yml
+  push:
+    branches: [main]
+    paths:
+      - chapters/calendar.qmd
+      - tools/canvas-calendar-events.json
+      - tools/check_canvas_calendar.py
+      - tools/tests/test_check_canvas_calendar.py
+      - .github/workflows/check-canvas-calendar.yml
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Self-test the checker
+        run: python3 -u tools/tests/test_check_canvas_calendar.py
+
+      - name: Compare the calendar with the Canvas events file
+        run: python3 -u tools/check_canvas_calendar.py

@@ -1,0 +1,138 @@
+{
+  "_comment": [
+    "Canvas calendar events for DATA 571, Fall 2026, read by Morrison-Lab/teaching-tools canvas/sync_calendar.py (dry run first).",
+    "Source of the dates: chapters/calendar.qmd and the syllabus; tools/check_canvas_calendar.py fails when they disagree.",
+    "Homework deadlines are not here: Canvas shows its own assignments on the calendar.",
+    "Dates before 2026-10-28 are left out, since a past event helps no one."
+  ],
+  "url": "https://wwu.instructure.com",
+  "course_id": 1906010,
+  "timezone": "America/Los_Angeles",
+  "events": [
+    {
+      "key": "class",
+      "title": "DATA 571 class",
+      "time": "12:00-13:00",
+      "location": "Kaiser Borsari Hall 311",
+      "description": "<p>See the <a href=\"https://morrison-lab.github.io/data571/chapters/calendar.html\">course calendar</a> for the topic.</p>",
+      "repeat": {
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Fri"
+        ],
+        "from": "2026-10-28",
+        "to": "2026-12-04",
+        "except": [
+          "2026-10-28",
+          "2026-10-30",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-13",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-02"
+        ]
+      }
+    },
+    {
+      "key": "midterm-1-review",
+      "title": "Midterm 1 review",
+      "date": "2026-10-28",
+      "time": "12:00-13:00",
+      "location": "Kaiser Borsari Hall 311"
+    },
+    {
+      "key": "midterm-1",
+      "title": "Midterm 1 (in class)",
+      "date": "2026-10-30",
+      "time": "12:00-13:00",
+      "location": "Kaiser Borsari Hall 311",
+      "description": "<p>Covers linear regression and generalization.</p>"
+    },
+    {
+      "key": "midterm-2-review",
+      "title": "Midterm 2 review",
+      "date": "2026-11-10",
+      "time": "12:00-13:00",
+      "location": "Kaiser Borsari Hall 311"
+    },
+    {
+      "key": "midterm-2",
+      "title": "Midterm 2 (in class)",
+      "date": "2026-11-13",
+      "time": "12:00-13:00",
+      "location": "Kaiser Borsari Hall 311",
+      "description": "<p>Covers gradient descent, logistic regression and performance metrics.</p>"
+    },
+    {
+      "key": "midterm-3-review",
+      "title": "Midterm 3 review",
+      "date": "2026-11-30",
+      "time": "12:00-13:00",
+      "location": "Kaiser Borsari Hall 311"
+    },
+    {
+      "key": "midterm-3",
+      "title": "Midterm 3 (in class)",
+      "date": "2026-12-02",
+      "time": "12:00-13:00",
+      "location": "Kaiser Borsari Hall 311",
+      "description": "<p>Covers discriminant analysis, model selection and regularization.</p>"
+    },
+    {
+      "key": "final",
+      "title": "Optional final exam",
+      "date": "2026-12-11",
+      "time": "08:00-10:00",
+      "description": "<p>See the <a href=\"https://registrar.wwu.edu/calendars/finals\">WWU finals schedule</a>. Room to be announced.</p>"
+    },
+    {
+      "key": "no-class-veterans-day",
+      "title": "No class: Veterans Day",
+      "date": "2026-11-11"
+    },
+    {
+      "key": "no-class-canceled-nov-24",
+      "title": "No class: canceled",
+      "date": "2026-11-24"
+    },
+    {
+      "key": "no-class-thanksgiving",
+      "title": "No class: Thanksgiving",
+      "repeat": {
+        "weekdays": [
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "from": "2026-11-25",
+        "to": "2026-11-27"
+      }
+    },
+    {
+      "key": "office-hours",
+      "title": "Office hours (Ezra Morrison)",
+      "time": "16:00-17:00",
+      "location": "CF 463",
+      "description": "<p>In my office unless otherwise noted.</p>",
+      "repeat": {
+        "weekdays": [
+          "Mon",
+          "Wed",
+          "Thu"
+        ],
+        "from": "2026-10-28",
+        "to": "2026-12-04",
+        "except": [
+          "2026-11-11",
+          "2026-11-25",
+          "2026-11-26"
+        ]
+      }
+    }
+  ]
+}
