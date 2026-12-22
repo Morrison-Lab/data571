@@ -21,6 +21,8 @@ def run(events):
 class CheckCanvasCalendarTest(unittest.TestCase):
     def test_real_files_agree(self):
         result = run(EVENTS)
+        # The count guards the parser: update it when a midterm, review or
+        # no-class day is added to or removed from both files.
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("11 dated entries agree", result.stdout)
 

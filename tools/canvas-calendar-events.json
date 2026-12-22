@@ -14,7 +14,7 @@
       "title": "DATA 571 class",
       "time": "12:00-13:00",
       "location": "Kaiser Borsari Hall 311",
-      "description": "<p>See the <a href=\"https://morrison-lab.github.io/lds/chapters/calendar.html\">course calendar</a> for the topic.</p>",
+      "description": "<p>See the <a href=\"https://morrison-lab.github.io/data571/chapters/calendar.html\">course calendar</a> for the topic.</p>",
       "repeat": {
         "weekdays": [
           "Mon",
