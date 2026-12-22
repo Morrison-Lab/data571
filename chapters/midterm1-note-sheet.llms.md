@@ -14,9 +14,9 @@ Code
 | [Variance](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-variance) | ${\operatorname{Var}\mathopen{}\left(\hat{y}\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[{\mathopen{}\left({\mathbb{d}\mathopen{}\left(\hat{y}\right)\mathclose{}}\right)\mathclose{}}^{2}\right]\mathclose{}}$ |
 | Expected squared error | ${\operatorname{ESE}\mathopen{}\left(x\right)\mathclose{}} = {\mathbb{E}\mathopen{}\left[{\mathopen{}\left({{\mathbb{e}\mathopen{}\left(\hat{y}\right)\mathclose{}}}\right)\mathclose{}}^{2}\right]\mathclose{}}$ |
 | [Expected squared error decomposition](https://morrison-lab.github.io/lds/chapters/big-ideas.html#thm-bias-variance-decomposition) | ${\operatorname{ESE}\mathopen{}\left(x\right)\mathclose{}} = {\mathopen{}\left({\operatorname{Bias}\mathopen{}\left(\hat{y}\right)\mathclose{}}\right)\mathclose{}}^{2} + {\operatorname{Var}\mathopen{}\left(\hat{y}\right)\mathclose{}} + \sigma^2$ |
-| [Empirical risk](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-empirical-risk) | ${\hat{R}\mathopen{}\left(h; \mathcal{D}\right)\mathclose{}} = \frac{1}{n}\sum_{i=1}^n{L\mathopen{}\left(y_i, {h\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_i\right)\mathclose{}}\right)\mathclose{}}$ |
-| [Training error](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-training-error) | ${\hat{R}\mathopen{}\left(h; \mathcal{T}\right)\mathclose{}}$ |
-| [Test error](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-test-error) | ${\hat{R}\mathopen{}\left(h; \mathcal{D}_{\text{test}}\right)\mathclose{}}$ |
+| [Empirical risk](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-empirical-risk) | ${\hat{R}\mathopen{}\left(m; \mathcal{D}\right)\mathclose{}} = \frac{1}{n}\sum_{i=1}^n{L\mathopen{}\left(y_i, {m\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_i\right)\mathclose{}}\right)\mathclose{}}$ |
+| [Training error](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-training-error) | ${\hat{R}\mathopen{}\left(m; \mathcal{T}\right)\mathclose{}}$ |
+| [Test error](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-test-error) | ${\hat{R}\mathopen{}\left(m; \mathcal{D}_{\text{test}}\right)\mathclose{}}$ |
 | [Cross-validation estimate](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-cross-validation), equal-size-fold case | $\hat{R}_{k\text{-fold}} = \frac{1}{k} \sum_{j=1}^{k} \operatorname{MSE}_j$ |
 
 Table 1: Generalization.
@@ -50,7 +50,7 @@ Table 3: Design matrix.
 |  |  |
 |----|----|
 | [Feature map](https://morrison-lab.github.io/lds/chapters/feature-expansion.html#def-feature-expansion) | $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}: \mathbb{R}^{p} \to \mathbb{R}^{p^*}$ |
-| [Linear model in the features](https://morrison-lab.github.io/lds/chapters/linear-functions.html#def-linear-model) | ${h\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}\right)\mathclose{}} = \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}} \cdot \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}})$ |
+| [Linear model in the features](https://morrison-lab.github.io/lds/chapters/linear-functions.html#def-linear-model) | ${m\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}\right)\mathclose{}} = \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}} \cdot \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}})$ |
 | Monomial | $m(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}) = \prod_{j=1}^{p} x_j^{a_j}$ |
 | Monomial degree bound | $\sum_{j=1}^{p} a_j \le d$ |
 
