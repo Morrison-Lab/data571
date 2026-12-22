@@ -98,7 +98,7 @@ See [Linear Regression](https://morrison-lab.github.io/lds/chapters/linear-regre
 
 - [Explain what it means for a function to be convex,](https://morrison-lab.github.io/mds/optimization-convexity.html#cor-convex-stationary)
   and what convexity implies for optimization
-- State the equation for $h(x)$ for [linear regression](https://morrison-lab.github.io/lds/chapters/linear-regression.html),
+- State the equation for $\modmemf{\vx}$ for [linear regression](https://morrison-lab.github.io/lds/chapters/linear-regression.html),
   and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
 - [State the equation for sample mean squared error (sMSE),](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse)
   and reason about its properties
@@ -124,7 +124,7 @@ and [Kinds of Learning Problems and Features](https://morrison-lab.github.io/lds
 ## Outcomes {.unnumbered}
 
 - An understanding of the overall machine learning framework,
-  and [the prediction function $h(x)$](https://morrison-lab.github.io/lds/chapters/big-ideas.html#sec-anatomy) in particular
+  and [the prediction function $\modmemf{\vx}$](https://morrison-lab.github.io/lds/chapters/big-ideas.html#sec-anatomy) in particular
 - An understanding of [loss, risk and empirical risk](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-risk)
 - A basic understanding of the [kinds of machine learning problem](https://morrison-lab.github.io/lds/chapters/learning-problems.html#sec-kinds-of-problem)
   (e.g. clustering, classification, regression, ranking,
@@ -192,7 +192,7 @@ and the [Discriminant Analysis](https://morrison-lab.github.io/lds/chapters/disc
 - [Explain the gradient descent algorithm,](https://morrison-lab.github.io/lds/chapters/gradient-descent.html#the-algorithm)
   including what role the gradients play,
   for training a linear model
-- State the equation for $h(x)$ for logistic regression,
+- State the equation for $\modmemf{\vx}$ for logistic regression,
   and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
 - [State the equation for cross entropy loss,](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood)
   and reason about its properties
@@ -218,7 +218,7 @@ and which this module requires above.
 
 - Explain how the probabilities given by a [multinomial logistic regression model](https://morrison-lab.github.io/lds/chapters/multiclass-logistic-regression.html#sec-multiclass)
   relate to the model parameters
-- State the equation for $h(x)$ for multinomial [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression),
+- State the equation for $\modmemf{\vx}$ for multinomial [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression),
   and identify and count its [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [parameters](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-parameter)
 
 # M5: Performance Metrics {.unnumbered}
