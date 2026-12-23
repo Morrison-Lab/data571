@@ -1,0 +1,1118 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DATA 571 Course Logistics",
+    "section": "",
+    "text": "Welcome\nHere are the course logistics for DATA 571, Machine Learning, as taught in Fall Quarter 2026 at Western Washington University by Douglas Ezra Morrison.\n\nThe syllabus gives the course policies and grading.\nThe calendar gives the day-by-day plan of lectures, labs and due dates.\nThe study guide gives what to be able to do for each exam, and ideas for projects.\nThe Note Sheets menu links the note sheet allowed in each midterm.\nThe lecture notes, labs included, are on the Machine Learning notes site.\n\n\n\n\n\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html",
+    "href": "chapters/study-guide.html",
+    "title": "Study Guide",
+    "section": "",
+    "text": "Below are specific criteria you can use to focus your studying. They cover many of the major points, but they are not guaranteed to be exhaustive.\nEach module lists its outcomes, followed by tasks you should be able to do to check your understanding. The modules are numbered and ordered as the course’s Canvas modules are, and cover what the calendar’s lectures cover. Outcomes about topics that the calendar lists as optional reading are optional too, and the last group of modules, on optional reading, is entirely optional.\nWhere the notes have a matching chapter, a link under the module heading points to it.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes",
+    "href": "chapters/study-guide.html#outcomes",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nA basic understanding of gradients\nAn understanding of linear functions and inner products\nA basic understanding of hyperplanes and half spaces\n\nA basic understanding of joint, marginal and conditional probabilities\n\nA basic understanding of the law of total probability, the chain rule of probability, and Bayes’ rule\n\nA basic understanding of independent and conditionally independent variables",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\nCompute simple gradients\nIdentify the shapes of gradients\nReason about the relative inner products between pairs of vectors\n\nDetermine if two probability expressions are greater, less than, or equal\nDemonstrate the equivalence of two probability expressions\nRelate the dimension of a hyperplane to that of the two half-spaces it divides \\(\\mathbb{R}^p\\) into \n\nDemonstrate the use of the law of total probability, the chain rule of probability, and Bayes’ rule",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-1",
+    "href": "chapters/study-guide.html#outcomes-1",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nAn understanding of what machine learning is, and of learning from experience \\(E\\) at tasks \\(T\\) as measured by \\(P\\)\n\nAn understanding of why some tasks call for learning rules from data rather than writing them by hand\n\nA basic understanding of how machine learning relates to artificial intelligence and deep learning and to statistics\n\nAn understanding of the difference between prediction and inference\n\nAn understanding of the parts of a learning problem: training data, a learning algorithm, training and the model it produces\nA basic understanding of structured and unstructured data",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-1",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-1",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\nName the experience \\(E\\), task \\(T\\) and performance measure \\(P\\) of a learning problem from its description.\nExplain when learning a rule from data is a better choice than writing it by hand.\nClassify a question about data as prediction or inference.\nDescribe one example’s features as a feature vector.\n\nCompute the sample mean squared error (sMSE) of a fitted model on a few examples by hand.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-2",
+    "href": "chapters/study-guide.html#outcomes-2",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nAn understanding of the regression problem",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-2",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-2",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\n\nExplain what it means for a function to be convex, and what convexity implies for optimization\nState the equation for \\({m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}}\\) for linear regression, and identify and count its model parameters\n\n\nState the equation for sample mean squared error (sMSE), and reason about its properties\n\nGive the dimensions of the design matrix \\(\\mathbf{D}\\), the coefficient vector \\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\), and the products \\({\\mathbf{D}}^{\\top} \\mathbf{D}\\) and \\({\\mathbf{D}}^{\\top} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\),  from the number of examples and the number of features \n\n\nState the normal equations, and use them to reason about the residuals of a least squares fit \n\n\nCompute the slope \\(\\hat{\\beta}_{x}\\) and the intercept term \\(\\hat{\\beta}_{0}\\) of a simple linear regression from the sample means, variance and covariance of a data set,  then use the fitted line to predict an output and compute a residual",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-3",
+    "href": "chapters/study-guide.html#outcomes-3",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nAn understanding of the overall machine learning framework, and the prediction function \\({m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}}\\) in particular\nAn understanding of loss, risk and empirical risk\n\nA basic understanding of the kinds of machine learning problem (e.g. clustering, classification, regression, ranking, sequence labeling, structured prediction, etc.)\nA basic understanding of input features and feature vectors, including “one-hot” representations and normalization techniques\n\nAn understanding of the issues of overfitting, underfitting, generalization, regularization, estimation bias and variance, and residual variance\n\nA basic understanding of training scenarios: supervised, unsupervised and semi-supervised\n\nA basic understanding of the distinction between probabilistic and non-probabilistic models, and between generative and discriminative ones\n\nAn understanding of the role of training, validation and test sets",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-3",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-3",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\nPredict which of two models is more likely to overfit or underfit.\nDefine key characteristics (e.g. supervised, probabilistic).\nIdentify key characteristics from a problem description.\nExplain the role of the train, validation and test sets.\n\nCompare the expected empirical risk vs true risk for two models.\nRepresent categorical variables as one-hot vectors.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-4",
+    "href": "chapters/study-guide.html#outcomes-4",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nAn understanding of the classification problem\nA basic understanding of decision boundaries and decision regions\n\nAn understanding of the logistic sigmoid\n\nAn understanding of maximum likelihood estimation and of the cross entropy loss it gives logistic regression\n\nAn understanding of Newton’s method and of when the coefficients diverge\n\nAn understanding of gradients and how they relate to optimization\nAn understanding of the softmax function\nAn understanding of multivariate Gaussian distributions, which discriminant analysis uses\nAn understanding of generative classifiers, class priors and the Bayes classifier\n\nAn understanding of linear discriminant analysis (LDA) and quadratic discriminant analysis (QDA), and of how their assumptions about the class covariance matrices differ",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-4",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-4",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\n\nShow how the softmax function transforms vectors (know the definition, but also show qualitatively how different vectors are transformed by the softmax function)\n\nShow how the shape of the logistic regression model changes depending on the parameters\n\nSketch the decision boundary and decision regions for a logistic regression classifier\nReason about the relative probabilities a logistic regression model would assign to different points\n\nExplain the gradient descent algorithm, including what role the gradients play, for training a linear model\nState the equation for \\({m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}}\\) for logistic regression, and identify and count its model parameters\n\n\nState the equation for cross entropy loss, and reason about its properties\nAnalyze and anticipate the shape and properties of a multivariate Gaussian distribution as a function of its mean vector and covariance matrix\n\n\nEstimate the class priors \\(\\hat{\\pi}_k\\), the class mean vectors \\(\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}}_k\\) and the shared covariance matrix \\(\\hat{\\Sigma}\\) of an LDA model from a small training set \n\n\nCompute the linear discriminant function of each class at a point, and classify the point with it\n\nDescribe how changing a class prior, a class mean or the shared covariance matrix moves the boundary between two classes, where the LDA log-odds equal zero \n\n\nExplain why QDA decision boundaries are quadric surfaces,  and count the free parameters of LDA and QDA",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#optional-more-than-two-classes",
+    "href": "chapters/study-guide.html#optional-more-than-two-classes",
+    "title": "Study Guide",
+    "section": "Optional: more than two classes",
+    "text": "Optional: more than two classes\nThe calendar lists more than two classes as optional reading, apart from the softmax function, which the neural network lectures use and which this module requires above.\n\nExplain how the probabilities given by a multinomial logistic regression model relate to the model parameters\nState the equation for \\({m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}}\\) for multinomial logistic regression, and identify and count its model parameters",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-5",
+    "href": "chapters/study-guide.html#outcomes-5",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nAn understanding of common performance metrics for classification, detection and regression",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-5",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-5",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\n\nIdentify metrics with certain properties (e.g. differentiability)\nIdentify metrics for certain tasks (e.g. detection)\n\nCompute and explain confusion matrices (multiclass and binary)\nCreate binary detection confusion matrices from multiclass confusion matrices\nDescribe how the metrics typically relate to each other (e.g. monotonic, inversely proportional)\nAnticipate the effects of changing the detection threshold on true and false positives and negatives\nAnticipate the effects of increasing or decreasing true and false positives and negatives when keeping all other values constant\nIdentify the circumstances and model behaviors that lead to high or low performance under the various metrics\nCompute metrics numerically in simple cases",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-6",
+    "href": "chapters/study-guide.html#outcomes-6",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nAn understanding of why we regularize\n\nAn understanding of ridge regression and the lasso\n\nAn understanding of hyperparameters and why training risk cannot choose the model",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-6",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-6",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\nExplain how a regularization penalty trades training risk against model complexity.\nCompare the effects of the ridge and lasso penalties on a model’s coefficients.\nExplain how to tune a hyperparameter by cross-validation.\n\nFor \\(k\\)-fold cross-validation on \\(n\\) examples, count the models fitted for each candidate hyperparameter value,  and the training and held-out examples in each fold.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-7",
+    "href": "chapters/study-guide.html#outcomes-7",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nA thorough understanding of optimal hyperplanes\n\nAn understanding of the concept of margin\n\nA basic understanding of the primal and dual forms of support vector machine (SVM) training\nAn understanding of soft-margin classifiers\n\nAn understanding of kernels and how they allow non-linear classification",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-7",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-7",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\n\nDefine the concept of the margin of a hyperplane, and explain why we might want to maximize it.\nVisually identify the margin of a hyperplane, and sketch the hyperplane with maximum margin.\nIdentify when adding or removing training data points will change the optimal SVM hyperplane.\nDefine and visually identify support vectors.\nGiven some information about a problem, explain whether a support vector machine is a good fit for it.\n\nDescribe what slack variables are and why they are needed.\nExplain the relationship between slack variables and the margin.\nVisually identify the slack variable values given points, a hyperplane and its margin.\nDescribe how the hyper-parameter \\(C\\) (in \\(C\\)-SVM) relates to the margin.\n\nExplain what a kernel is, and how the “kernel trick” allows SVMs to do non-linear classification.\n\nMathematically define the polynomial kernel and the Gaussian radial basis function kernel.  Explain how the hyper-parameter for the polynomial kernel will affect the bias and variance.\nReason about kernels as notions of similarity between points, and compare similarities under different kernels.\nExplain how, when and why you might use the parametric or non-parametric versions of SVMs.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#optional-multiclass-svms-and-the-ν-svm",
+    "href": "chapters/study-guide.html#optional-multiclass-svms-and-the-ν-svm",
+    "title": "Study Guide",
+    "section": "Optional: multiclass SVMs and the ν-SVM",
+    "text": "Optional: multiclass SVMs and the ν-SVM\nThe calendar lists multiclass SVMs and the \\(\\nu\\)-SVM as optional reading.\n\nAn understanding of the common ways to perform multiclass classification with SVMs\n\nExplain how one-vs-one and one-vs-rest accomplish multiclass classification, and what the pros and cons of those two techniques are.\nDescribe how \\(\\nu\\) (in \\(\\nu\\)-SVM) relates to the margin and the number of support vectors.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-8",
+    "href": "chapters/study-guide.html#outcomes-8",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nA basic understanding of polynomial feature transformation (and its limitations)\nAn understanding of how neural networks relate to logistic regression\n\nAn understanding of neural network architecture (layers, weights, diagrams, hyper-parameters, etc.)\nA thorough understanding of how neural networks can compute basic logical operations\n\nA basic understanding of the theoretical representational power of neural networks\nA basic understanding of neural network training (back propagation and stochastic gradients)\nAn understanding of the activation and loss functions appropriate for classification and regression\nA basic understanding of the effect of minibatch size on stochastic gradient descent (SGD)",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-8",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-8",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\nList the three major approaches to doing non-linear classification, give an example classifier that works with each strategy, and list one pro and one con for each strategy.\nSketch to illustrate how explicit basis expansion followed by linear classification can yield non-linear classification in the original input space.\n\nDefine the neural network model as an equation relating the input to output.\nExplain how a neural network can be interpreted as a learned feature transformation followed by a linear model.\nExplain what aspects of a neural network might differ when the network is being used for classification vs regression.\nList some of the common non-linear activation functions and describe their properties.\nExplain what a “bottleneck” layer is and when it might be used.\n\nDesign logistic nodes to implement specific logical functions, and be able to identify when a logical function can or cannot be implemented with a linear model.\n\nDescribe the representational power of neural networks: what functions can they approximate?\nExplain why deep models may be superior to shallow ones for certain problems.\n\nExplain what “backpropagation” is and how it is used to train a neural network.\nExplain why deep models may be more difficult to train than shallow ones.\nExplain how the behavior of stochastic gradient descent might change as you vary the minibatch size.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-9",
+    "href": "chapters/study-guide.html#outcomes-9",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nAn understanding of the ML experimentation terminology we have adopted in class\nA basic understanding of data concepts such as benchmarks and synthetic data\n\nAn understanding of the issues related to splitting data into train, validation and test sets\n\nAn understanding of considerations for normalizing data, including cyclical encodings\nAn understanding of the role of baselines, common baseline strategies, and considerations for selecting baselines\nA basic understanding of hyperparameter search strategies\n\nAn understanding of the training loop, including order of operations and early stopping\nA basic understanding of results and analyses, including ablation studies",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-10",
+    "href": "chapters/study-guide.html#outcomes-10",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nAn understanding of the clustering problem\nAn understanding of unsupervised learning\nA thorough understanding of the \\(k\\)-means algorithm",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-9",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-9",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\nAnalyze and anticipate the clustering behavior of the \\(k\\)-means algorithm.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#optional-hierarchical-agglomerative-clustering-fitting-multivariate-gaussians-and-mixture-models",
+    "href": "chapters/study-guide.html#optional-hierarchical-agglomerative-clustering-fitting-multivariate-gaussians-and-mixture-models",
+    "title": "Study Guide",
+    "section": "Optional: hierarchical (agglomerative) clustering, fitting multivariate Gaussians and mixture models",
+    "text": "Optional: hierarchical (agglomerative) clustering, fitting multivariate Gaussians and mixture models\nApart from the clustering overview and \\(k\\)-means, the calendar lists the unsupervised learning material as optional reading. The multivariate Gaussian distribution itself is required, and M4 lists it.\n\nAn understanding of agglomerative clustering\n\nA basic understanding of mixture models\n\nAn understanding of Gaussian mixture models (GMMs)\n\nAnalyze and anticipate the clustering behavior of agglomerative clustering with different cluster distance metrics (single link, complete link, etc.).\nIdentify, define, and describe the role and properties of the various parameters in a GMM.\nCompare Mahalanobis distances between points, and explain how that relates to multivariate Gaussian distributions.\nExplain the objective and closed-form solution to the maximum likelihood estimation problem.\nIdentify cases where mixture models would be better suited to density estimation than single Gaussians.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#outcomes-11",
+    "href": "chapters/study-guide.html#outcomes-11",
+    "title": "Study Guide",
+    "section": "Outcomes",
+    "text": "Outcomes\n\nA basic understanding of the Bayes decision rule and Bayes risk\n\nA basic understanding of zero-one loss and Bayes error\n\nA basic understanding of the curse of dimensionality\n\nA basic understanding of the No Free Lunch Theorem\n\nA basic understanding of the Ugly Duckling Theorem",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-10",
+    "href": "chapters/study-guide.html#to-check-your-understanding-you-should-be-able-to-10",
+    "title": "Study Guide",
+    "section": "To check your understanding, you should be able to…",
+    "text": "To check your understanding, you should be able to…\n\nDefine the Bayes decision rule and Bayes risk.\nExplain how Bayes risk informs our expectation of classifier performance.\nExplain how Bayes risk relates to Bayes error (including when and why they might differ).\nExplain how zero-one loss relates to Bayes error, and when you might prefer to use zero-one loss.\nIllustrate reducible error, Bayes error and residual variance visually.\nExplain the “loophole” that allows us to reduce the Bayes error and the residual variance: each is irreducible only given the inputs.\nExplain the consequences of the curse of dimensionality, and how it affects machine learning.\nExplain what the No Free Lunch Theorem means for machine learning.\nExplain what the Ugly Duckling Theorem means for machine learning.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Study Guide"
+    ]
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m0-prerequisites",
+    "href": "chapters/study-guide-slides.html#m0-prerequisites",
+    "title": "Study Guide",
+    "section": "M0: Prerequisites",
+    "text": "M0: Prerequisites"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m1-course-overview",
+    "href": "chapters/study-guide-slides.html#m1-course-overview",
+    "title": "Study Guide",
+    "section": "M1: Course Overview",
+    "text": "M1: Course Overview"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m2-linear-regression",
+    "href": "chapters/study-guide-slides.html#m2-linear-regression",
+    "title": "Study Guide",
+    "section": "M2: Linear Regression",
+    "text": "M2: Linear Regression"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m3-ml-fundamentals",
+    "href": "chapters/study-guide-slides.html#m3-ml-fundamentals",
+    "title": "Study Guide",
+    "section": "M3: ML Fundamentals",
+    "text": "M3: ML Fundamentals"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m4-classification-and-logistic-regression",
+    "href": "chapters/study-guide-slides.html#m4-classification-and-logistic-regression",
+    "title": "Study Guide",
+    "section": "M4: Classification and Logistic Regression",
+    "text": "M4: Classification and Logistic Regression"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m5-performance-metrics",
+    "href": "chapters/study-guide-slides.html#m5-performance-metrics",
+    "title": "Study Guide",
+    "section": "M5: Performance Metrics",
+    "text": "M5: Performance Metrics"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m6-regularization-and-model-selection",
+    "href": "chapters/study-guide-slides.html#m6-regularization-and-model-selection",
+    "title": "Study Guide",
+    "section": "M6: Regularization and Model Selection",
+    "text": "M6: Regularization and Model Selection"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m7-support-vector-machines-and-kernel-methods",
+    "href": "chapters/study-guide-slides.html#m7-support-vector-machines-and-kernel-methods",
+    "title": "Study Guide",
+    "section": "M7: Support Vector Machines and Kernel Methods",
+    "text": "M7: Support Vector Machines and Kernel Methods"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m8-neural-networks-and-backpropagation",
+    "href": "chapters/study-guide-slides.html#m8-neural-networks-and-backpropagation",
+    "title": "Study Guide",
+    "section": "M8: Neural Networks and Backpropagation",
+    "text": "M8: Neural Networks and Backpropagation"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m9-ml-experimentation",
+    "href": "chapters/study-guide-slides.html#m9-ml-experimentation",
+    "title": "Study Guide",
+    "section": "M9: ML Experimentation",
+    "text": "M9: ML Experimentation"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m10-clustering",
+    "href": "chapters/study-guide-slides.html#m10-clustering",
+    "title": "Study Guide",
+    "section": "M10: Clustering",
+    "text": "M10: Clustering"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#m11-ethics",
+    "href": "chapters/study-guide-slides.html#m11-ethics",
+    "title": "Study Guide",
+    "section": "M11: Ethics",
+    "text": "M11: Ethics"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#optional-reading",
+    "href": "chapters/study-guide-slides.html#optional-reading",
+    "title": "Study Guide",
+    "section": "Optional reading",
+    "text": "Optional reading"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#o1-machine-learning-theory",
+    "href": "chapters/study-guide-slides.html#o1-machine-learning-theory",
+    "title": "Study Guide",
+    "section": "O1: Machine Learning Theory",
+    "text": "O1: Machine Learning Theory"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#o2-non-parametric-models-and-ensembles",
+    "href": "chapters/study-guide-slides.html#o2-non-parametric-models-and-ensembles",
+    "title": "Study Guide",
+    "section": "O2: Non-Parametric Models and Ensembles",
+    "text": "O2: Non-Parametric Models and Ensembles"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#o3-further-methods",
+    "href": "chapters/study-guide-slides.html#o3-further-methods",
+    "title": "Study Guide",
+    "section": "O3: Further Methods",
+    "text": "O3: Further Methods"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#project-ideas",
+    "href": "chapters/study-guide-slides.html#project-ideas",
+    "title": "Study Guide",
+    "section": "Project ideas",
+    "text": "Project ideas"
+  },
+  {
+    "objectID": "chapters/study-guide-slides.html#references",
+    "href": "chapters/study-guide-slides.html#references",
+    "title": "Study Guide",
+    "section": "",
+    "text": "Any technique from the notes can be tried on a real data set. Each data set below has a copy on the lecture notes site that you can download, and a prediction question to start from.\n\n\n\n\nData\nSource\nRows\nColumns\nQuestion to start from\n\n\n\nAuto\nUCI Auto MPG (Quinlan 1993), from the StatLib library; this copy is the one in the ISLP and ISLR2 packages (James et al. 2023)\n\n392\n9\nPredict a car’s fuel economy (mpg) from its engine and weight.\n\n\nBoston\nHarrison and Rubinfeld’s study of housing values in Boston suburbs (Harrison and Rubinfeld 1978); the copy in ISLP and ISLR2 (James et al. 2023)\n\n506\n13\nPredict a suburb’s median home value (medv) and ask which predictors matter.\n\n\nCarseats\nA simulated data set of child car seat sales, from the ISLR2 package (James et al. 2023)\n\n400\n11\nPredict sales (Sales) at each store.\n\n\nHitters\nMajor League Baseball statistics from the 1986 and 1987 seasons, from the ISLR2 package (James et al. 2023)\n\n322\n20\nPredict a player’s salary (Salary) from many correlated statistics.\n\n\nSmarket\nDaily returns of the S&P 500 stock index, from the ISLR2 package (James et al. 2023)\n\n1250\n10\nPredict whether the market goes up or down (Direction) from the previous days’ returns.\n\n\nSpambase\nUCI Spambase (Hopkins et al. 1999)\n\n4601\n58\nClassify an email as spam or not from word and character frequencies (Class).\n\n\nWCGS\nThe Western Collaborative Group Study of coronary heart disease (Rosenman et al. 1975)\n\n3154\n5\nPredict coronary heart disease (chd) from age, body mass index, blood pressure and behavior pattern.\n\n\nOptdigits\nUCI Optical Recognition of Handwritten Digits (Alpaydin and Kaynak 1998); this file is its test set\n1797\n65\nClassify a handwritten digit from an 8 by 8 grid of pixel counts.\n\n\n\n\n\nThe Auto file has fewer rows than the UCI original, which also lists the cars with a missing horsepower; the ISLP copy drops them. The Optdigits file is the UCI test set, with the digit label in its last column.\nTo find data sets beyond these ones, search the official repositories of data sets:\n\n\nKaggle Datasets hosts data sets from many fields, with competitions on some.\nThe UCI Machine Learning Repository holds classic benchmark data sets, each with its own citation.\n\nOpenML lists data sets with standard train and test splits for comparing methods.\n\nHugging Face Datasets holds text, image and audio data sets.\n\nFor a larger project, try the Vesuvius Challenge, an open prize competition to read papyrus scrolls that the eruption of Mount Vesuvius carbonized in 79 AD. One of its tasks is ink detection: labeling each pixel of a papyrus surface, extracted from a 3D X-ray scan of a scroll, as ink or not ink. The Challenge’s ink-labels data set pairs scanned surfaces with ink masks, images that mark each pixel as ink or not ink. A second mask marks the pixels whose labels are trustworthy, so train and test only on those pixels. The ink masks start as hand-drawn strokes. People then add the strokes that they can clearly see in an earlier model’s predictions, so an ink mask can still carry that model’s mistakes. The Challenge’s ink detection tutorial trains a first model, and following it takes an NVIDIA GPU and about 25 GB of data for one scanned surface. The model trains on small square patches of a surface. Hold out a whole region of a surface for the test set, not random pixels, because neighboring pixels are strongly correlated, and keep the patches used for training from overlapping that region. Read the data license before you start. Without the Challenge’s written consent, the license lets you share hidden text that you reveal, including ink images and related code, only on the Challenge’s Discord server, and it forbids redistributing the data.\nBefore you pick a data set, read where it came from, and cite it the way its page asks.\n\n\n\n\nAlpaydin, E., and C. Kaynak. 1998. Optical Recognition of Handwritten Digits. UCI Machine Learning Repository. https://doi.org/10.24432/C50P49.\n\n\nHarrison, David, and Daniel L. Rubinfeld. 1978. “Hedonic Housing Prices and the Demand for Clean Air.” Journal of Environmental Economics and Management 5 (1): 81–102. https://doi.org/10.1016/0095-0696(78)90006-2.\n\n\nHopkins, Mark, Erik Reeber, George Forman, and Jaap Suermondt. 1999. Spambase. UCI Machine Learning Repository. https://doi.org/10.24432/C53G6X.\n\n\nJames, Gareth, Daniela Witten, Trevor Hastie, Robert Tibshirani, and Jonathan Taylor. 2023. An Introduction to Statistical Learning: With Applications in Python. Springer. https://doi.org/10.1007/978-3-031-38747-0.\n\n\nQuinlan, R. 1993. Auto MPG. UCI Machine Learning Repository. https://doi.org/10.24432/C5859H.\n\n\nRosenman, Ray H, Richard J Brand, C David Jenkins, Meyer Friedman, Reuben Straus, and Moses Wurm. 1975. “Coronary Heart Disease in the Western Collaborative Group Study: Final Follow-up Experience of 8 1/2 Years.” JAMA 233 (8): 872–77. https://doi.org/10.1001/jama.1975.03260080034016."
+  },
+  {
+    "objectID": "chapters/midterm2-note-sheet.html",
+    "href": "chapters/midterm2-note-sheet.html",
+    "title": "Midterm 2 note sheet",
+    "section": "",
+    "text": "Download the PDF\n\n\n\nTable 1: Performance metrics.\n\n\n\n\n\n\n\n\n\nConfusion matrix rows: the true class\n\\(Y\\)\n\n\nConfusion matrix columns: the predicted class\n\\(\\hat Y\\)\n\n\nTrue positives\n\\(T_p\\)\n\n\nFalse positives\n\\(F_p\\)\n\n\nFalse negatives\n\\(F_n\\)\n\n\nTrue negatives\n\\(T_n\\)\n\n\nTotal\n\\(N = T_p + F_p + F_n + T_n\\)\n\n\nAccuracy\n\\(\\widehat{\\mathrm{Acc}} = (T_p + T_n)/N\\)\n\n\nPrecision\n\\(\\hat{P} = \\frac{T_p}{T_p + F_p}\\)\n\n\nRecall\n\\(\\hat{R} = \\frac{T_p}{T_p + F_n}\\)\n\n\nSpecificity\n\\(\\widehat{\\mathrm{TNR}} = \\frac{T_n}{F_p + T_n}\\)\n\n\nFalse positive rate\n\\(\\widehat{\\mathrm{FPR}} = \\frac{F_p}{F_p + T_n}\\)\n\n\n\\(F_1\\) score\n\\(\\widehat{F_1} = \\frac{2 \\hat{P} \\hat{R}}{\\hat{P} + \\hat{R}}\\)\n\n\n\n\n\n\n\n\n\nTable 2: Logistic regression.\n\n\n\n\n\n\n\n\n\nLogistic function\n\\({\\operatorname{expit}\\mathopen{}\\left(z\\right)\\mathclose{}} = \\frac{1}{1 + \\text{e}^{-z}}\\)\n\n\nValue at zero\n\\({\\operatorname{expit}\\mathopen{}\\left(0\\right)\\mathclose{}} = \\frac{1}{2}\\)\n\n\nSymmetry\n\\({\\operatorname{expit}\\mathopen{}\\left(-z\\right)\\mathclose{}} = 1 - {\\operatorname{expit}\\mathopen{}\\left(z\\right)\\mathclose{}}\\)\n\n\nDerivative\n\\(\\operatorname{expit}'\\mathopen{}\\left(z\\right)\\mathclose{} = {\\operatorname{expit}\\mathopen{}\\left(z\\right)\\mathclose{}}\\mathopen{}\\left(1 - {\\operatorname{expit}\\mathopen{}\\left(z\\right)\\mathclose{}}\\right)\\mathclose{}\\)\n\n\nLogistic regression model\n\\({\\Pr\\mathopen{}\\left(Y= 1 \\mid\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}} = {\\operatorname{expit}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}}\\)\n\n\nOdds\n\\(\\omega= \\pi/ (1 - \\pi)\\)\n\n\nLog odds (logit)\n\\(\\eta= \\ln \\dfrac{\\pi}{1 - \\pi}\\)\n\n\nProbability to log odds\n\\(\\pi\\underset{\\xleftarrow[\\omega/ (1 + \\omega)]{}}{\\xrightarrow{\\pi/ (1 - \\pi)}} \\omega\\underset{\\xleftarrow[\\text{e}^{\\eta}]{}}{\\xrightarrow{\\ln \\omega}} \\eta\\)\n\n\nLogistic regression model, log-odds form\n\\(\\eta= \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\)\n\n\nOdds multiplier of \\(\\beta_{j}\\)\n\\(\\text{e}^{\\beta_{j}}\\)\n\n\nThreshold rule\n\\({m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}} = {\\mathbb{1}\\mathopen{}\\left({\\Pr\\mathopen{}\\left(Y= 1 \\mid\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}} &gt; \\theta\\right)\\mathclose{}}\\)\n\n\nDecision boundary at a threshold\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}} = \\ln \\frac{\\theta}{1 - \\theta}\\)\n\n\nProbability of one Bernoulli outcome\n\\({\\Pr\\mathopen{}\\left(Y= y \\mid\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}} = \\pi^{y} \\mathopen{}\\left(1 - \\pi\\right)\\mathclose{}^{1 - y}\\)\n\n\nLog loss\n\\({L\\mathopen{}\\left(y, \\pi\\right)\\mathclose{}} = -y \\ln \\pi- (1 - y) \\ln (1 - \\pi)\\)\n\n\nTotal log loss\n\\(C(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}) = \\sum_{i=1}^n{L\\mathopen{}\\left(y_i, \\pi_i\\right)\\mathclose{}}\\)\n\n\nGradient of the total log loss\n\\(\\nabla C(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}) = \\sum_{i=1}^n(\\pi_i - y_i)\\, \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i\\)\n\n\nHessian of the total log loss\n\\(\\nabla^2 C(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}) = \\sum_{i=1}^n\\pi_i (1 - \\pi_i)\\, \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i {\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i}^{\\top}\\)\n\n\nNewton update\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}_{t} = \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}_{t-1} - {\\mathopen{}\\left(\\nabla^2 C(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}_{t-1})\\right)\\mathclose{}}^{-1} \\nabla C(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}_{t-1})\\)\n\n\n\n\n\n\n\n\n\nTable 3: Gradient descent.\n\n\n\n\n\n\n\n\n\nPower rule\n\\(\\frac{d w^k}{d w} = k w^{k-1}\\)\n\n\nGradient\n\\(\\nabla C(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}) = {\\mathopen{}\\left[\\frac{\\partial C}{\\partial \\beta_{1}}, \\ldots, \\frac{\\partial C}{\\partial \\beta_{p}}\\right]\\mathclose{}}^{\\top}\\)\n\n\nStep size\n\\(h &gt; 0\\)\n\n\nGradient descent update\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}_{t} = \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}_{t-1} - h \\nabla C(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}_{t-1})\\)\n\n\n\n\n\n\n\n\n\nTable 4: Logarithms and exponentials.\n\n\n\n\n\n\n\n\n\nArguments of the logarithm\n\\(a, b &gt; 0\\)\n\n\nLog of one\n\\(\\ln 1 = 0\\)\n\n\nExponential of zero\n\\(\\text{e}^{0} = 1\\)\n\n\nLog of an exponential\n\\({\\ln\\mathopen{}\\left(\\text{e}^{s}\\right)\\mathclose{}} = s\\)\n\n\nExponential of a log\n\\(\\text{e}^{\\ln a} = a\\)\n\n\nLog of a reciprocal\n\\({\\ln\\mathopen{}\\left(1 / a\\right)\\mathclose{}} = -\\ln a\\)\n\n\nExponential of a negative\n\\(\\text{e}^{-s} = 1 / \\text{e}^{s}\\)\n\n\nLog of a product\n\\({\\ln\\mathopen{}\\left(a b\\right)\\mathclose{}} = \\ln a + \\ln b\\)\n\n\nLog of a quotient\n\\({\\ln\\mathopen{}\\left(a / b\\right)\\mathclose{}} = \\ln a - \\ln b\\)\n\n\nLog of a power\n\\({\\ln\\mathopen{}\\left(a^k\\right)\\mathclose{}} = k \\ln a\\)\n\n\nExponential of a sum\n\\(\\text{e}^{s + t} = \\text{e}^{s} \\text{e}^{t}\\)\n\n\nExponential of a difference\n\\(\\text{e}^{s - t} = \\text{e}^{s} / \\text{e}^{t}\\)\n\n\nPower of an exponential\n\\(\\mathopen{}\\left(\\text{e}^{s}\\right)\\mathclose{}^k = \\text{e}^{k s}\\)\n\n\n\n\n\n\n\n\n\nTable 5: Decimal values of exponentials and logarithms.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\(\\text{e}\\)\n\\(\\text{e}^{-1}\\)\n\\(\\ln 2\\)\n\\(\\ln 3\\)\n\\(\\ln 4\\)\n\\(\\ln 5\\)\n\\(\\ln 10\\)\n\n\n\n\nValue\n\\(2.718\\)\n\\(0.368\\)\n\\(0.693\\)\n\\(1.099\\)\n\\(1.386\\)\n\\(1.609\\)\n\\(2.303\\)\n\n\n\n\n\n\n\n\n\nTable 6: Generalization.\n\n\n\n\n\n\n\n\n\nOutcome\n\\(Y= {\\mu\\mathopen{}\\left(x\\right)\\mathclose{}} + \\varepsilon\\)\n\n\nNoise variance\n\\({\\operatorname{Var}\\mathopen{}\\left(\\varepsilon\\right)\\mathclose{}} = \\sigma^2\\)\n\n\nPrediction error\n\\({{\\mathbb{e}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}}= {\\mathopen{}\\left(\\hat{y} - Y\\right)\\mathclose{}}\\)\n\n\nBias\n\\({\\operatorname{Bias}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}} = {\\mathbb{E}\\mathopen{}\\left[{{\\mathbb{e}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}}\\right]\\mathclose{}}\\)\n\n\nDeviation of the prediction\n\\({\\mathbb{d}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}} = \\hat{y}- {{\\mathbb{E}_{\\mathcal{T}}\\mathopen{}\\left[\\hat{y}\\right]\\mathclose{}}}\\)\n\n\nVariance\n\\({\\operatorname{Var}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}} = {\\mathbb{E}\\mathopen{}\\left[{\\mathopen{}\\left({\\mathbb{d}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}\\right)\\mathclose{}}^{2}\\right]\\mathclose{}}\\)\n\n\nExpected squared error\n\\({\\operatorname{ESE}\\mathopen{}\\left(x\\right)\\mathclose{}} = {\\mathbb{E}\\mathopen{}\\left[{\\mathopen{}\\left({{\\mathbb{e}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}}\\right)\\mathclose{}}^{2}\\right]\\mathclose{}}\\)\n\n\nExpected squared error decomposition\n\\({\\operatorname{ESE}\\mathopen{}\\left(x\\right)\\mathclose{}} = {\\mathopen{}\\left({\\operatorname{Bias}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}\\right)\\mathclose{}}^{2} + {\\operatorname{Var}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}} + \\sigma^2\\)\n\n\nEmpirical risk\n\\({\\hat{R}\\mathopen{}\\left(m; \\mathcal{D}\\right)\\mathclose{}} = \\frac{1}{n}\\sum_{i=1}^n{L\\mathopen{}\\left(y_i, {m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i\\right)\\mathclose{}}\\right)\\mathclose{}}\\)\n\n\nTraining error\n\\({\\hat{R}\\mathopen{}\\left(m; \\mathcal{T}\\right)\\mathclose{}}\\)\n\n\nTest error\n\\({\\hat{R}\\mathopen{}\\left(m; \\mathcal{D}_{\\text{test}}\\right)\\mathclose{}}\\)\n\n\nCross-validation estimate, equal-size-fold case\n\\(\\hat{R}_{k\\text{-fold}} = \\frac{1}{k} \\sum_{j=1}^{k} \\operatorname{MSE}_j\\)\n\n\n\n\n\n\n\n\n\nTable 7: Linear regression.\n\n\n\n\n\n\n\n\n\nRisk\n\\(R(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}) = {\\mathbb{E}\\mathopen{}\\left[(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}) - y)^2\\right]\\mathclose{}}\\)\n\n\nSample MSE\n\\({\\operatorname{sMSE}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right)\\mathclose{}} = \\frac{1}{n} \\sum_{i=1}^n(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i) - y_i)^2\\)\n\n\nSample MSE, matrix form\n\\({\\operatorname{sMSE}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right)\\mathclose{}} = \\frac{1}{n} \\mathopen{}\\left\\lVert\\mathbf{D}\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}- \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\right\\rVert\\mathclose{}_2^2\\)\n\n\nGradient of the sample MSE\n\\(\\nabla{\\operatorname{sMSE}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right)\\mathclose{}} = \\frac{2}{n} {\\mathbf{D}}^{\\top} (\\mathbf{D}\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}- \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}})\\)\n\n\nNormal equations\n\\({\\mathbf{D}}^{\\top} \\mathbf{D} \\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}}= {\\mathbf{D}}^{\\top} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\)\n\n\nUnique solution condition\n\\({\\det\\mathopen{}\\left({\\mathbf{D}}^{\\top} \\mathbf{D}\\right)\\mathclose{}} \\neq 0\\)\n\n\nSolution\n\\(\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}}= ({\\mathbf{D}}^{\\top} \\mathbf{D})^{-1} {\\mathbf{D}}^{\\top} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\)\n\n\nFitted values\n\\(\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}} = \\mathbf{D}\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}}\\)\n\n\nResidual vector\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\hat{\\varepsilon}}}\\vphantom{\\hat{\\varepsilon}}}= \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}- \\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}}\\)\n\n\n\n\n\n\n\n\n\nTable 8: Design matrix.\n\n\n\n\n\n\n\n\n\nIntercept-term trick\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}) = {\\mathopen{}\\left[1, x_1, \\ldots, x_{p}\\right]\\mathclose{}}^{\\top}\\)\n\n\nPredictor matrix\n\\(\\mathbf{x}= {\\mathopen{}\\left[\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_1, \\ldots, \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_n\\right]\\mathclose{}}^{\\top} \\in \\mathbb{R}^{n \\times p}\\)\n\n\nDesign function\n\\(\\mathbf{D}(\\mathbf{x}) = {\\mathopen{}\\left[\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_1), \\ldots, \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_n)\\right]\\mathclose{}}^{\\top}\\)\n\n\nDesign matrix\n\\(\\mathbf{D}= \\mathbf{D}(\\mathbf{x})\\)\n\n\nDesign matrix shape\n\\(\\mathbf{D}\\in \\mathbb{R}^{n \\times p^*}\\)\n\n\nCoefficient vector shape\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\in \\mathbb{R}^{p^*}\\)\n\n\nPredictions\n\\(\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}} = \\mathbf{D}\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\n\n\n\n\n\n\n\n\nTable 9: Feature expansion.\n\n\n\n\n\n\n\n\n\nFeature map\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}: \\mathbb{R}^{p} \\to \\mathbb{R}^{p^*}\\)\n\n\nLinear model in the features\n\\({m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}} = \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}})\\)\n\n\nMonomial\n\\(m(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}) = \\prod_{j=1}^{p} x_j^{a_j}\\)\n\n\nMonomial degree bound\n\\(\\sum_{j=1}^{p} a_j \\le d\\)\n\n\n\n\n\n\n\n\n\nTable 10: Vector calculus.\n\n\n\n\n\n\n\n\n\nLinear form\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{c}}\\vphantom{c}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} = \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{c}}\\vphantom{c}}\\)\n\n\nSquared norm\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} = 2 \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\n\nMatrix-vector product, constant \\(\\mathbf{A}\\)\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} (\\mathbf{A} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{v}}\\vphantom{v}}) = (\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{v}}\\vphantom{v}}) {\\mathbf{A}}^{\\top}\\)\n\n\nSpecial case \\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{v}}\\vphantom{v}}= \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} (\\mathbf{A} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}) = {\\mathbf{A}}^{\\top}\\)\n\n\nNext rule needs \\(\\mathbf{S}\\) symmetric\n\\(\\mathbf{S} = {\\mathbf{S}}^{\\top}\\)\n\n\nQuadratic form\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} {\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}}^{\\top} \\mathbf{S} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} = 2 \\mathbf{S} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\n\n\n\n\n\n\n\n\nTable 11: Shapes and calculus.\n\n\n\n\n\n\n\n\n\nMatrix product shape\n\\((a \\times b)(b \\times c) \\to a \\times c\\)\n\n\nTranspose shape\n\\(a \\times b \\to b \\times a\\)\n\n\nDot product\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}} = \\sum_{i=1}^nx_i y_i\\)\n\n\nSample mean\n\\({\\bar{y}} = \\frac{1}{n} \\sum_{i=1}^ny_i\\)\n\n\nSum rule\n\\(\\frac{d }{d w} \\sum_{i=1}^nu_i = \\sum_{i=1}^n\\frac{d u_i}{d w}\\)\n\n\nChain rule\n\\(\\frac{d h(u)}{d w} = \\frac{d h(u)}{d u} \\, \\frac{d u}{d w}\\)\n\n\nMinimum: first derivative is zero\n\\(\\frac{\\partial \\hat{R}}{\\partial w} = 0\\)\n\n\nMinimum: second derivative is positive\n\\(\\frac{\\partial^2 \\hat{R}}{\\partial w^2} &gt; 0\\)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Note Sheets",
+      "Midterm 2 note sheet"
+    ]
+  },
+  {
+    "objectID": "chapters/calendar.html",
+    "href": "chapters/calendar.html",
+    "title": "Calendar",
+    "section": "",
+    "text": "NoteNotes on the dates\n\n\n\n\n\nLecture topics and dates may change.\nFall quarter runs from Wednesday, September 23 to Friday, December 11, 2026. Class meets on Mondays, Tuesdays, Wednesdays and Fridays.\nHomework is due on Canvas at 11:59 pm on its due date. Each self-grade is due one week after that homework’s solutions are posted; the self-grade dates below assume the solutions go up at the deadline. Homework 1 and Homework 2 are each due on a Thursday and stay open with no penalty until 11:59 pm on Friday, so their solutions go up after Friday’s deadline and each self-grade is due one week later. Homework 3 is due on Thursday, November 5, at 11:59 pm, and stays open with no penalty until 11:59 pm on Friday, November 6. Its solutions go up on Saturday, November 7, six days before Midterm 2, and its self-grade is due Friday, November 13, six days later, on the day of Midterm 2. There is no class on Thursdays; the table’s Thursday column shows only deadlines and holidays. Homework 4 is due on Monday, November 23, at 11:59 pm, and stays open with no penalty until 11:59 pm on Tuesday, November 24. Its self-grade is due Tuesday, December 1, the day before Midterm 3. Homework 5 is canceled: every student receives full credit for Homework 5 and for its self-grade, with nothing to submit. Homework 1 to 5 are the course’s five homework assignments. Homework 3 was first announced as Homework 2.5.\nThe final exam is optional. It is on Friday, December 11, 8–10am. WWU’s finals schedule sets each exam’s slot from the class’s start time and meeting days; this class starts at noon and meets MTWF, which WWU lists among classes that include a Tuesday or Thursday meeting.\nMidterms 1, 2 and 3 are in class on Friday, October 30, Friday, November 13 and Wednesday, December 2. Each midterm has an in-class review session. Midterm 1’s is on Wednesday, October 28. Midterm 2’s is on Tuesday, November 10. Midterm 3’s is on Monday, November 30. The final’s review session will be held during finals week, at a time TBD.\nMidterm 1 covers linear regression and generalization. Midterm 2 covers gradient descent, logistic regression and performance metrics. Neither covers regularization or model selection. Midterm 3 covers discriminant analysis, model selection and regularization. It includes the discriminant analysis lectures of November 20 and 23 and the multivariate Gaussian distribution. The optional final covers only the material of Midterms 1 to 3.\nSplines, generalized additive models, neural networks and ethics are not on any exam. That includes the lectures on them given before Midterm 3. Class on Tuesday, November 24 was canceled, so splines and generalized additive models end with the lecture of November 18. The rest of those two pages is optional reading. The neural network lectures after the introduction on Tuesday, December 1 are optional reading. So are the regularization lab and the ML experimentation lecture.\n\n\n\n\n1 Schedule\n\n\n\nTable 1: The class, assignment and exam dates for each week of the term.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMonday\nTuesday\nWednesday\nThursday\nFriday\n\n\n\n\nWeek 0\nSep 20 – Sep 26\n\n\nSyllabus\n\nCourse overview (begun)\n\n\nWeek 1\nSep 27 – Oct 3\nCourse overview\nCourse overview\nCourse overview\nLinear regression (begun)\n\nLinear regression\n\n\nWeek 2\nOct 4 – Oct 10\nMath refreshers (begun)\nMath refreshers\nLinear regression\n\nLinear regression lab\n\n\nWeek 3\nOct 11 – Oct 17\nThe anatomy of a learning system, A first model, end to end\nGeneralization: risk, held-out estimates, cross-validation\nGeneralization: bias, variance and residual variance\nHomework 1 due 11:59 pm\n(no penalty until Fri, Oct 16, 11:59 pm)\nGeneralization: bias, variance and residual variance\n\n\nWeek 4\nOct 18 – Oct 24\nClassification overview\nLoss functions for classification\nMaximum likelihood estimation\nThe Bernoulli MLE\nHomework 2 due 11:59 pm\n(no penalty until Fri, Oct 23, 11:59 pm)\nLogistic regression: the logistic and logit functions\nHomework 1 self-grade due\n\n\nWeek 5\nOct 25 – Oct 31\nLogistic regression: cross-entropy, its gradient, why there is no formula for the fit\nLogistic regression: Newton’s method\nMidterm 1 review\n\nMidterm 1\nNote sheet\nHomework 2 self-grade due\n\n\nWeek 6\nNov 1 – Nov 7\nGradient descent\nLogistic regression: fitting on real data\nLogistic regression: when the coefficients diverge\nLogistic regression: what the coefficients mean, where the boundary is\nPerformance metrics\nClassification lab\nProgramming primer: R\nHomework 3 due 11:59 pm (no penalty until Fri, Nov 6, 11:59 pm)\nClassification lab (continued)\n\n\nWeek 7\nNov 8 – Nov 14\nDiscriminant analysis\nMidterm 2 review\nNo class: Veterans Day\nNo office hours\n\nMidterm 2\nNote sheet\nHomework 3 self-grade due\n\n\nWeek 8\nNov 15 – Nov 21\nModel selection: tuning a hyperparameter by cross-validation\nRegularization: ridge regression, the lasso\nSplines and generalized additive models (begun)\n\nDiscriminant analysis (continued)\n\n\nWeek 9\nNov 22 – Nov 28\nThe multivariate Gaussian distribution\nDiscriminant analysis (continued)\nHomework 4 due 11:59 pm (no penalty until Tue, Nov 24, 11:59 pm)\nNo class: canceled\nNo class: Thanksgiving\nNo office hours\nThanksgiving\nNo office hours\nNo class: Thanksgiving\n\n\nWeek 10\nNov 29 – Dec 5\nMidterm 3 review\nIntroduction to neural networks: nonlinear prediction, learned features\nLayers, and the representational power of neural networks\nHomework 4 self-grade due\nMidterm 3\nNote sheet\nHomework 5 canceled: full credit for Homework 5 and its self-grade\nEthics and fairness\nCourse evaluations\n\n\nFinals week\nDec 7 – Dec 11\nOptional final exam\nFriday, Dec 11, 8–10am, per the WWU finals schedule\nReview session: during finals week, time TBD\n\n\n\n\n\n\n\n\n2 Optional reading\nLectures this term skip these parts of the notes. They stay in the notes as optional reading, and the study guide’s outcomes about them are optional too.\n\nLogistic regression: more than two classes. The softmax is the exception: neural networks use it as their output layer, so work the softmax exercise before the neural network lecture on Tuesday, December 1.\nDeep neural networks, backpropagation and minibatched backpropagation, and the gradient descent sections on stochastic gradient descent, learning rate schedules and momentum and adaptive step sizes, which the lectures dropped when splines and discriminant analysis took their days.\nML experimentation and the Regularization Lab page.\nThe parts of the Splines page and the Generalized Additive Models page that the lecture of November 18 did not reach, since the class of November 24 was canceled.\nLogistic regression: beyond the logit link, the probit and complementary log-log models and generalized linear models.\nThe whole Support Vector Machines chapter and the Support Vector Machine Lab page. This term’s lectures, homework and exams skip them.\nML theory: the No Free Lunch theorem and the Ugly Duckling theorem.\nUnsupervised learning, including the clustering overview and k-means clustering. No lecture covers them, because the optional final covers only the material of Midterms 1 to 3.\nEnsemble methods and Non-parametric models, which this term’s lectures skip.\nML theory: Bayesian decision theory and the curse of dimensionality. Reinforcement learning, simulated annealing and genetic algorithms are not lectured either.\nRegularization: regularizing without a penalty, on data augmentation.\nSemi-supervised learning, which no lecture covers. Attention and transformers moved to the CSCI 481 notes.\n\n\n\n\n\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "Calendar"
+    ]
+  },
+  {
+    "objectID": "chapters/midterm1-note-sheet.html",
+    "href": "chapters/midterm1-note-sheet.html",
+    "title": "Midterm 1 note sheet",
+    "section": "",
+    "text": "Download the PDF\n\n\n\nTable 1: Generalization.\n\n\n\n\n\n\n\n\n\nOutcome\n\\(Y= {\\mu\\mathopen{}\\left(x\\right)\\mathclose{}} + \\varepsilon\\)\n\n\nNoise variance\n\\({\\operatorname{Var}\\mathopen{}\\left(\\varepsilon\\right)\\mathclose{}} = \\sigma^2\\)\n\n\nPrediction error\n\\({{\\mathbb{e}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}}= {\\mathopen{}\\left(\\hat{y} - Y\\right)\\mathclose{}}\\)\n\n\nBias\n\\({\\operatorname{Bias}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}} = {\\mathbb{E}\\mathopen{}\\left[{{\\mathbb{e}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}}\\right]\\mathclose{}}\\)\n\n\nDeviation of the prediction\n\\({\\mathbb{d}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}} = \\hat{y}- {{\\mathbb{E}_{\\mathcal{T}}\\mathopen{}\\left[\\hat{y}\\right]\\mathclose{}}}\\)\n\n\nVariance\n\\({\\operatorname{Var}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}} = {\\mathbb{E}\\mathopen{}\\left[{\\mathopen{}\\left({\\mathbb{d}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}\\right)\\mathclose{}}^{2}\\right]\\mathclose{}}\\)\n\n\nExpected squared error\n\\({\\operatorname{ESE}\\mathopen{}\\left(x\\right)\\mathclose{}} = {\\mathbb{E}\\mathopen{}\\left[{\\mathopen{}\\left({{\\mathbb{e}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}}\\right)\\mathclose{}}^{2}\\right]\\mathclose{}}\\)\n\n\nExpected squared error decomposition\n\\({\\operatorname{ESE}\\mathopen{}\\left(x\\right)\\mathclose{}} = {\\mathopen{}\\left({\\operatorname{Bias}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}}\\right)\\mathclose{}}^{2} + {\\operatorname{Var}\\mathopen{}\\left(\\hat{y}\\right)\\mathclose{}} + \\sigma^2\\)\n\n\nEmpirical risk\n\\({\\hat{R}\\mathopen{}\\left(m; \\mathcal{D}\\right)\\mathclose{}} = \\frac{1}{n}\\sum_{i=1}^n{L\\mathopen{}\\left(y_i, {m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i\\right)\\mathclose{}}\\right)\\mathclose{}}\\)\n\n\nTraining error\n\\({\\hat{R}\\mathopen{}\\left(m; \\mathcal{T}\\right)\\mathclose{}}\\)\n\n\nTest error\n\\({\\hat{R}\\mathopen{}\\left(m; \\mathcal{D}_{\\text{test}}\\right)\\mathclose{}}\\)\n\n\nCross-validation estimate, equal-size-fold case\n\\(\\hat{R}_{k\\text{-fold}} = \\frac{1}{k} \\sum_{j=1}^{k} \\operatorname{MSE}_j\\)\n\n\n\n\n\n\n\n\n\nTable 2: Linear regression.\n\n\n\n\n\n\n\n\n\nRisk\n\\(R(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}) = {\\mathbb{E}\\mathopen{}\\left[(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}) - y)^2\\right]\\mathclose{}}\\)\n\n\nSample MSE\n\\({\\operatorname{sMSE}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right)\\mathclose{}} = \\frac{1}{n} \\sum_{i=1}^n(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i) - y_i)^2\\)\n\n\nSample MSE, matrix form\n\\({\\operatorname{sMSE}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right)\\mathclose{}} = \\frac{1}{n} \\mathopen{}\\left\\lVert\\mathbf{D}\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}- \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\right\\rVert\\mathclose{}_2^2\\)\n\n\nGradient of the sample MSE\n\\(\\nabla{\\operatorname{sMSE}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right)\\mathclose{}} = \\frac{2}{n} {\\mathbf{D}}^{\\top} (\\mathbf{D}\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}- \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}})\\)\n\n\nNormal equations\n\\({\\mathbf{D}}^{\\top} \\mathbf{D} \\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}}= {\\mathbf{D}}^{\\top} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\)\n\n\nUnique solution condition\n\\({\\det\\mathopen{}\\left({\\mathbf{D}}^{\\top} \\mathbf{D}\\right)\\mathclose{}} \\neq 0\\)\n\n\nSolution\n\\(\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}}= ({\\mathbf{D}}^{\\top} \\mathbf{D})^{-1} {\\mathbf{D}}^{\\top} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\)\n\n\nFitted values\n\\(\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}} = \\mathbf{D}\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}}\\)\n\n\nResidual vector\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\hat{\\varepsilon}}}\\vphantom{\\hat{\\varepsilon}}}= \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}- \\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}}\\)\n\n\n\n\n\n\n\n\n\nTable 3: Design matrix.\n\n\n\n\n\n\n\n\n\nIntercept-term trick\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}) = {\\mathopen{}\\left[1, x_1, \\ldots, x_{p}\\right]\\mathclose{}}^{\\top}\\)\n\n\nPredictor matrix\n\\(\\mathbf{x}= {\\mathopen{}\\left[\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_1, \\ldots, \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_n\\right]\\mathclose{}}^{\\top} \\in \\mathbb{R}^{n \\times p}\\)\n\n\nDesign function\n\\(\\mathbf{D}(\\mathbf{x}) = {\\mathopen{}\\left[\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_1), \\ldots, \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_n)\\right]\\mathclose{}}^{\\top}\\)\n\n\nDesign matrix\n\\(\\mathbf{D}= \\mathbf{D}(\\mathbf{x})\\)\n\n\nDesign matrix shape\n\\(\\mathbf{D}\\in \\mathbb{R}^{n \\times p^*}\\)\n\n\nCoefficient vector shape\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\in \\mathbb{R}^{p^*}\\)\n\n\nPredictions\n\\(\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}} = \\mathbf{D}\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\n\n\n\n\n\n\n\n\nTable 4: Feature expansion.\n\n\n\n\n\n\n\n\n\nFeature map\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}: \\mathbb{R}^{p} \\to \\mathbb{R}^{p^*}\\)\n\n\nLinear model in the features\n\\({m\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}} = \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{D}}\\vphantom{D}}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}})\\)\n\n\nMonomial\n\\(m(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}) = \\prod_{j=1}^{p} x_j^{a_j}\\)\n\n\nMonomial degree bound\n\\(\\sum_{j=1}^{p} a_j \\le d\\)\n\n\n\n\n\n\n\n\n\nTable 5: Vector calculus.\n\n\n\n\n\n\n\n\n\nLinear form\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{c}}\\vphantom{c}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} = \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{c}}\\vphantom{c}}\\)\n\n\nSquared norm\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} = 2 \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\n\nMatrix-vector product, constant \\(\\mathbf{A}\\)\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} (\\mathbf{A} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{v}}\\vphantom{v}}) = (\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{v}}\\vphantom{v}}) {\\mathbf{A}}^{\\top}\\)\n\n\nSpecial case \\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{v}}\\vphantom{v}}= \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} (\\mathbf{A} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}) = {\\mathbf{A}}^{\\top}\\)\n\n\nNext rule needs \\(\\mathbf{S}\\) symmetric\n\\(\\mathbf{S} = {\\mathbf{S}}^{\\top}\\)\n\n\nQuadratic form\n\\(\\frac{\\partial}{\\partial \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}} {\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}}^{\\top} \\mathbf{S} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} = 2 \\mathbf{S} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\n\n\n\n\n\n\n\n\nTable 6: Shapes and calculus.\n\n\n\n\n\n\n\n\n\nMatrix product shape\n\\((a \\times b)(b \\times c) \\to a \\times c\\)\n\n\nTranspose shape\n\\(a \\times b \\to b \\times a\\)\n\n\nDot product\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}} = \\sum_{i=1}^nx_i y_i\\)\n\n\nSample mean\n\\({\\bar{y}} = \\frac{1}{n} \\sum_{i=1}^ny_i\\)\n\n\nSum rule\n\\(\\frac{d }{d w} \\sum_{i=1}^nu_i = \\sum_{i=1}^n\\frac{d u_i}{d w}\\)\n\n\nChain rule\n\\(\\frac{d h(u)}{d w} = \\frac{d h(u)}{d u} \\, \\frac{d u}{d w}\\)\n\n\nMinimum: first derivative is zero\n\\(\\frac{\\partial \\hat{R}}{\\partial w} = 0\\)\n\n\nMinimum: second derivative is positive\n\\(\\frac{\\partial^2 \\hat{R}}{\\partial w^2} &gt; 0\\)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Note Sheets",
+      "Midterm 1 note sheet"
+    ]
+  },
+  {
+    "objectID": "chapters/midterm3-note-sheet.html",
+    "href": "chapters/midterm3-note-sheet.html",
+    "title": "Midterm 3 note sheet",
+    "section": "",
+    "text": "Download the PDF\n\n\n\nTable 1: Discriminant analysis.\n\n\n\n\n\n\n\n\n\nGenerative classifier prediction\n\\(\\arg \\max_k \\pi_k f_k(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}})\\)\n\n\nClass prior\n\\(\\pi_k\\)\n\n\nClass density\n\\(f_k(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}})\\)\n\n\nClass posterior\n\\({\\Pr\\mathopen{}\\left(Y= k \\mid\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}} = \\frac{\\pi_k f_k(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}})}{\\sum_{l=1}^{K} \\pi_l f_l(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}})}\\)\n\n\nNormal density of one feature\n\\(f(x) = \\frac{1}{\\sqrt{2 \\pi \\sigma^2}} {\\operatorname{exp}\\mathopen{}\\left\\{-\\frac{(x - \\mu)^2}{2 \\sigma^2}\\right\\}\\mathclose{}}\\)\n\n\nLDA model\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\mid Y= k \\sim {\\operatorname{N}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_k, \\Sigma\\right)\\mathclose{}}\\)\n\n\nLinear discriminant function\n\\(\\delta_k(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}) = {\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}}^{\\top} {\\mathopen{}\\left(\\Sigma\\right)\\mathclose{}}^{-1} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_k - \\frac12 {\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_k}^{\\top} {\\mathopen{}\\left(\\Sigma\\right)\\mathclose{}}^{-1} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_k + \\ln \\pi_k\\)\n\n\nQDA model\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\mid Y= k \\sim {\\operatorname{N}\\mathopen{}\\left(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_k, \\Sigma_k\\right)\\mathclose{}}\\)\n\n\nQuadratic discriminant function\n\\(\\delta_k(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}) = -\\frac12 \\ln \\mathopen{}\\left|\\Sigma_k\\right|\\mathclose{} - \\frac12 {(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}- \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_k)}^{\\top} {\\mathopen{}\\left(\\Sigma_k\\right)\\mathclose{}}^{-1} (\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}- \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_k) + \\ln \\pi_k\\)\n\n\nDiscriminant prediction\n\\(\\arg \\max_k \\delta_k(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}})\\)\n\n\nTwo-class LDA posterior\n\\({\\Pr\\mathopen{}\\left(Y= 1 \\mid\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}} = {\\operatorname{expit}\\mathopen{}\\left(\\beta_{0} + \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}} \\cdot \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}\\right)\\mathclose{}}\\)\n\n\nIts slope vector\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}= {\\mathopen{}\\left(\\Sigma\\right)\\mathclose{}}^{-1}(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_1 - \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_0)\\)\n\n\nIts intercept term\n\\(\\beta_{0} = \\ln \\frac{\\pi_1}{\\pi_0} - \\frac12 {(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_1 + \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}_0)}^{\\top} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\)\n\n\nLogistic function\n\\({\\operatorname{expit}\\mathopen{}\\left(z\\right)\\mathclose{}} = \\frac{1}{1 + \\text{e}^{-z}}\\)\n\n\nProbability to log odds\n\\(\\pi\\underset{\\xleftarrow[\\omega/ (1 + \\omega)]{}}{\\xrightarrow{\\pi/ (1 - \\pi)}} \\omega\\underset{\\xleftarrow[\\text{e}^{\\eta}]{}}{\\xrightarrow{\\ln \\omega}} \\eta\\)\n\n\nEstimated prior\n\\(\\hat\\pi_k = n_k / n\\)\n\n\nEstimated class mean\n\\(\\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}}_k = \\frac{1}{n_k} \\sum_{i : y_i = k} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i\\)\n\n\nEstimated shared covariance\n\\(\\hat \\Sigma= \\frac{1}{n - K} \\sum_{k=1}^{K}\\sum_{i : y_i = k} (\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i - \\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}}_k) {(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{x}}\\vphantom{x}}_i - \\hat{\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\mu}}\\vphantom{\\mu}}}_k)}^{\\top}\\)\n\n\n\n\n\n\n\n\n\nTable 2: Model selection.\n\n\n\n\n\n\n\n\n\nMean squared error\n\\(\\frac1n \\sum_{i=1}^n(y_i - \\hat y_i)^2\\)\n\n\n\\(K\\)-fold cross-validation estimate\n\\(\\frac1K \\sum_{k=1}^{K} \\text{error}_k\\)\n\n\nError of one fit\n\\(\\text{error}_k = \\text{error on fold } k \\text{ of the fit to the other } K - 1 \\text{ folds}\\)\n\n\nTraining points per fit\n\\(\\frac{K - 1}{K} n\\)\n\n\nLeave-one-out cross-validation\n\\(K = n\\)\n\n\n\n\n\n\n\n\n\nTable 3: Regularization.\n\n\n\n\n\n\n\n\n\nRidge regression objective\n\\(\\mathopen{}\\left\\lVert\\mathbf{D}\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}- \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\right\\rVert\\mathclose{}^2 + \\lambda\\mathopen{}\\left\\lVert\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right\\rVert\\mathclose{}^2\\)\n\n\nRidge minimizer\n\\(\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}_{\\text{ridge}} = {\\mathopen{}\\left({\\mathbf{D}}^{\\top} \\mathbf{D} + \\lambda\\mathbb{I}\\right)\\mathclose{}}^{-1} {\\mathbf{D}}^{\\top} \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\)\n\n\nLasso objective\n\\(\\mathopen{}\\left\\lVert\\mathbf{D}\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}- \\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{y}}\\vphantom{y}}\\right\\rVert\\mathclose{}^2 + \\lambda\\mathopen{}\\left\\lVert\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right\\rVert\\mathclose{}_1\\)\n\n\nLasso penalty norm\n\\(\\mathopen{}\\left\\lVert\\mathord{\\smash[b]{\\underset{\\raise.3ex\\hbox{$\\scriptstyle\\sim$}}{\\beta}}\\vphantom{\\beta}}\\right\\rVert\\mathclose{}_1 = \\sum_j \\mathopen{}\\left|\\beta_{j}\\right|\\mathclose{}\\)\n\n\nSoft-thresholding operator\n\\(S_\\tau(z) = \\operatorname{sign}(z) {\\max\\mathopen{}\\left(\\mathopen{}\\left|z\\right|\\mathclose{} - \\tau, 0\\right)\\mathclose{}}\\)\n\n\nInverse of a 2-by-2 matrix\n\\({\\mathopen{}\\left(\\begin{bmatrix}a & b \\\\ c & d\\end{bmatrix}\\right)\\mathclose{}}^{-1} = \\frac{1}{a d - b c} \\begin{bmatrix}d & -b \\\\ -c & a\\end{bmatrix}\\)\n\n\n\n\n\n\n\n\n\n\n\n\n\nTable 4: Logarithms and exponentials.\n\n\n\n\n\n\n\n\n\nArguments of the logarithm\n\\(a, b &gt; 0\\)\n\n\nLog of one\n\\(\\ln 1 = 0\\)\n\n\nExponential of zero\n\\(\\text{e}^{0} = 1\\)\n\n\nLog of an exponential\n\\({\\ln\\mathopen{}\\left(\\text{e}^{s}\\right)\\mathclose{}} = s\\)\n\n\nExponential of a log\n\\(\\text{e}^{\\ln a} = a\\)\n\n\nLog of a reciprocal\n\\({\\ln\\mathopen{}\\left(1 / a\\right)\\mathclose{}} = -\\ln a\\)\n\n\nExponential of a negative\n\\(\\text{e}^{-s} = 1 / \\text{e}^{s}\\)\n\n\nLog of a product\n\\({\\ln\\mathopen{}\\left(a b\\right)\\mathclose{}} = \\ln a + \\ln b\\)\n\n\nLog of a quotient\n\\({\\ln\\mathopen{}\\left(a / b\\right)\\mathclose{}} = \\ln a - \\ln b\\)\n\n\nLog of a power\n\\({\\ln\\mathopen{}\\left(a^k\\right)\\mathclose{}} = k \\ln a\\)\n\n\nExponential of a sum\n\\(\\text{e}^{s + t} = \\text{e}^{s} \\text{e}^{t}\\)\n\n\nExponential of a difference\n\\(\\text{e}^{s - t} = \\text{e}^{s} / \\text{e}^{t}\\)\n\n\nPower of an exponential\n\\(\\mathopen{}\\left(\\text{e}^{s}\\right)\\mathclose{}^k = \\text{e}^{k s}\\)\n\n\n\n\n\n\n\n\n\nTable 5: Decimal values of exponentials and logarithms.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\(\\text{e}\\)\n\\(\\text{e}^{-1}\\)\n\\(\\text{e}^{-2}\\)\n\\(\\ln 2\\)\n\\(\\ln 3\\)\n\\(\\ln 4\\)\n\\(\\ln 5\\)\n\\(\\ln 10\\)\n\n\n\n\nValue\n\\(2.718\\)\n\\(0.368\\)\n\\(0.135\\)\n\\(0.693\\)\n\\(1.099\\)\n\\(1.386\\)\n\\(1.609\\)\n\\(2.303\\)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Note Sheets",
+      "Midterm 3 note sheet"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#course-information",
+    "href": "chapters/syllabus-slides.html#course-information",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Course Information",
+    "text": "Course Information"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#contact-information",
+    "href": "chapters/syllabus-slides.html#contact-information",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Contact Information",
+    "text": "Contact Information"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#course-description",
+    "href": "chapters/syllabus-slides.html#course-description",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Course Description",
+    "text": "Course Description"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#learning-the-vocabulary",
+    "href": "chapters/syllabus-slides.html#learning-the-vocabulary",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Learning the Vocabulary",
+    "text": "Learning the Vocabulary"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#course-outcomes",
+    "href": "chapters/syllabus-slides.html#course-outcomes",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Course Outcomes",
+    "text": "Course Outcomes"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#textbooks-and-readings",
+    "href": "chapters/syllabus-slides.html#textbooks-and-readings",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Textbooks and readings",
+    "text": "Textbooks and readings"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#similar-courses",
+    "href": "chapters/syllabus-slides.html#similar-courses",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Similar Courses",
+    "text": "Similar Courses"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#materials",
+    "href": "chapters/syllabus-slides.html#materials",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Materials",
+    "text": "Materials"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#software",
+    "href": "chapters/syllabus-slides.html#software",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Software",
+    "text": "Software"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#computer-labs",
+    "href": "chapters/syllabus-slides.html#computer-labs",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Computer Labs",
+    "text": "Computer Labs"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#student-access-to-ai-and-cloud-computing",
+    "href": "chapters/syllabus-slides.html#student-access-to-ai-and-cloud-computing",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Student Access to AI and Cloud Computing",
+    "text": "Student Access to AI and Cloud Computing"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#library-writing-resources",
+    "href": "chapters/syllabus-slides.html#library-writing-resources",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Library Writing Resources",
+    "text": "Library Writing Resources"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#course-agenda",
+    "href": "chapters/syllabus-slides.html#course-agenda",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Course Agenda",
+    "text": "Course Agenda"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#communication",
+    "href": "chapters/syllabus-slides.html#communication",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Communication",
+    "text": "Communication"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#questions-and-corrections",
+    "href": "chapters/syllabus-slides.html#questions-and-corrections",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Questions and Corrections",
+    "text": "Questions and Corrections"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#student-centered-teaching",
+    "href": "chapters/syllabus-slides.html#student-centered-teaching",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Student-Centered Teaching",
+    "text": "Student-Centered Teaching"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#health-precautions",
+    "href": "chapters/syllabus-slides.html#health-precautions",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Health Precautions",
+    "text": "Health Precautions"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#writing-to-think",
+    "href": "chapters/syllabus-slides.html#writing-to-think",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Writing to Think",
+    "text": "Writing to Think"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#start-of-quarter-survey",
+    "href": "chapters/syllabus-slides.html#start-of-quarter-survey",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Start-of-Quarter Survey",
+    "text": "Start-of-Quarter Survey"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#anonymous-feedback",
+    "href": "chapters/syllabus-slides.html#anonymous-feedback",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Anonymous Feedback",
+    "text": "Anonymous Feedback"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#grading",
+    "href": "chapters/syllabus-slides.html#grading",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Grading",
+    "text": "Grading"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#deadlines-and-late-work-policy",
+    "href": "chapters/syllabus-slides.html#deadlines-and-late-work-policy",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Deadlines and Late Work Policy",
+    "text": "Deadlines and Late Work Policy"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#submitting-your-work",
+    "href": "chapters/syllabus-slides.html#submitting-your-work",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Submitting Your Work",
+    "text": "Submitting Your Work"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#program-guidelines",
+    "href": "chapters/syllabus-slides.html#program-guidelines",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Program Guidelines",
+    "text": "Program Guidelines"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#academic-honesty",
+    "href": "chapters/syllabus-slides.html#academic-honesty",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Academic Honesty",
+    "text": "Academic Honesty"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#ai-policy",
+    "href": "chapters/syllabus-slides.html#ai-policy",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Collaboration and AI Tools",
+    "text": "Collaboration and AI Tools"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#student-conduct",
+    "href": "chapters/syllabus-slides.html#student-conduct",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Student Conduct",
+    "text": "Student Conduct"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#disabilities",
+    "href": "chapters/syllabus-slides.html#disabilities",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Disabilities",
+    "text": "Disabilities"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#student-services",
+    "href": "chapters/syllabus-slides.html#student-services",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Student Services",
+    "text": "Student Services"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#career-advising",
+    "href": "chapters/syllabus-slides.html#career-advising",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Career Advising",
+    "text": "Career Advising"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#other-policies",
+    "href": "chapters/syllabus-slides.html#other-policies",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Other Policies",
+    "text": "Other Policies"
+  },
+  {
+    "objectID": "chapters/syllabus-slides.html#references",
+    "href": "chapters/syllabus-slides.html#references",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "",
+    "text": "Brown, Peter C., Henry L. Roediger III, and Mark A. McDaniel. 2014. Make It Stick: The Science of Successful Learning. Belknap Press of Harvard University Press.\n\n\nCanning, Elizabeth A., Katherine Muenks, Dorainne J. Green, and Mary C. Murphy. 2019. “STEM Faculty Who Believe Ability Is Fixed Have Larger Racial Achievement Gaps and Inspire Less Student Motivation in Their Classes.” Science Advances 5 (2): eaau4734. https://doi.org/10.1126/sciadv.aau4734.\n\n\nFeynman, Richard P. 1969. “What Is Science?” The Physics Teacher 7 (6): 313–20. https://doi.org/10.1119/1.2351388.\n\n\nHutchinson, Brian. 2024. DATA 471/571: Machine Learning. Western Washington University.\n\n\nHutchinson, Brian. n.d. DATA 471/571 (Machine Learning) and CSCI 481/581 (Deep Learning) Video Lectures. Western Washington University. Accessed September 28, 2026. https://facultyweb.cs.wwu.edu/~hutchib2/video_lectures/data371/.\n\n\nLamport, Leslie. 2019. Think and Write, with Leslie Lamport. Interview by Edaena Salinas, 5 Minute Mentor podcast (Mentors.fm). https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/.\n\n\nLe Guin, Ursula K. 1971. The Tombs of Atuan. Atheneum.\n\n\nPoh, Ming-Zher, Nicholas C. Swenson, and Rosalind W. Picard. 2010. “A Wearable Sensor for Unobtrusive, Long-Term Assessment of Electrodermal Activity.” IEEE Transactions on Biomedical Engineering 57 (5): 1243–52. https://doi.org/10.1109/TBME.2009.2038487."
+  },
+  {
+    "objectID": "chapters/syllabus.html",
+    "href": "chapters/syllabus.html",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "",
+    "text": "Note\n\n\n\nYou are reading the Fall 2026 syllabus. Items marked TBD (to be determined) have not been set yet. The syllabus is subject to change; I will announce in class any change made after the first day of class.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#course-information",
+    "href": "chapters/syllabus.html#course-information",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Course Information",
+    "text": "Course Information\nTable 1 lists the course’s basic facts.\n\n\n\nTable 1: Course information\n\n\n\n\n\nNumber\nDATA 571\n\n\nName\nMachine Learning \n\n\nWebsite\nMachine Learning for Data Science (lds)\n\n\nTerm\nFall 2026\n\n\nCredits\n4\n\n\nTime\nMonday, Tuesday, Wednesday, and Friday, 12–1pm\n\n\nPlace\nKaiser Borsari Hall 311\n\n\nOffice hours\nMonday, Wednesday, and Thursday, 4–5pm, in my office (CF 463) unless otherwise noted\n\n\nPrerequisites\n\nRequired: graduate status; MATH 204 (Elementary Linear Algebra); and MATH 341 (Probability and Statistical Inference) or an equivalent, such as EECE 346 (Probability and Statistics for Electrical and Computer Engineering); or instructor permission.\nRecommended:\n\nMATH 224 (Multivariable Calculus and Geometry I).\nExperience writing programs in R or Python, such as from CSCI 141 (Computer Programming I) or MATH 246 (Introduction to R software).\nDATA 311 (Fundamentals of Data Science), which taught the Python data tools NumPy and pandas in Fall 2025.\n\nRecent instructors’ syllabi show what each course covers:\n\nMATH 204 (Spring 2025)\nMATH 341 (Summer 2021)\nMATH 224 (Fall 2025)\n\nThe mathematics, probability, and statistics prerequisites are covered in  the lab’s open notes:\n\nMath for Data Science (mds)\nProbability for Data Science (pds)\nStatistics for Data Science (sds)\n\n\n\n\nCRNs (course reference numbers)\nTBD",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#contact-information",
+    "href": "chapters/syllabus.html#contact-information",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Contact Information",
+    "text": "Contact Information\n\n\n\nTable 2: Contact information\n\n\n\n\n\nName\nEzra Morrison\n\n\nOffice\nCF 463\n\n\nEmail\nezra.morrison@wwu.edu, for confidential matters only\n\n\n\n\n\n\nAll other course correspondence goes through Canvas; see the Communication section.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#course-description",
+    "href": "chapters/syllabus.html#course-description",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Course Description",
+    "text": "Course Description\nKey machine learning theory, algorithms and experimentation techniques. Generalization, bias and variance. Classification, regression, and clustering. Linear models and nonlinear models, including neural networks. Ethical issues in machine learning.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#learning-the-vocabulary",
+    "href": "chapters/syllabus.html#learning-the-vocabulary",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Learning the Vocabulary",
+    "text": "Learning the Vocabulary\n\nTo weave the magic of a thing, you see, one must find its true name out.  […] There are spells to learn, of course, ways to use the words; and one must know the consequences, too. But what a wizard spends his life at is finding out the names of things,  and finding out how to find out the names of things. \n— Ged, in The Tombs of Atuan by Le Guin (1971, chap. 9, “The Ring of Erreth-Akbe”)\n\nKnowing the vocabulary well is central to studying machine learning. Each technical term in this course has a precise definition, such as bias, variance, overfitting, or a loss function. A few words, such as “bias”, have several technical senses, each with its own definition. A reader who knows what a word names can anticipate how a method behaves. A reader who only recognizes the word cannot.\nEach lecture defines its vocabulary and then applies it in worked exercises. Learn each definition well enough to state it in your own words. Then use the vocabulary, in your writing and in your questions, to say exactly what you intend.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#course-outcomes",
+    "href": "chapters/syllabus.html#course-outcomes",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Course Outcomes",
+    "text": "Course Outcomes\nOn completion of DATA 571, students will demonstrate:\n\nA thorough understanding of classification, regression and clustering.\nAn understanding of machine learning theory affecting model generalization.\nAn understanding of key performance metrics.\nAn understanding of ethical issues in machine learning.\nThe ability to implement standard machine learning algorithms.\nThe ability to conduct machine learning experiments, including training and tuning models, as well as evaluating and comparing model performance.\nA thorough understanding of one advanced topic in machine learning.\nAn ability to write using the stylistic conventions of the machine learning subfield.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#textbooks-and-readings",
+    "href": "chapters/syllabus.html#textbooks-and-readings",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Textbooks and readings",
+    "text": "Textbooks and readings\nThe course does not require you to buy any textbook. The Textbooks and Readings page lists the recommended books and notes, most of them free to read online.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#similar-courses",
+    "href": "chapters/syllabus.html#similar-courses",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Similar Courses",
+    "text": "Similar Courses\nThe Similar Courses page lists courses at other universities that cover this material, many with free recorded lectures or notes.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#materials",
+    "href": "chapters/syllabus.html#materials",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Materials",
+    "text": "Materials\nI will distribute handouts, homework, and lab materials on Canvas. The slides version of each chapter leaves some content out, to keep the slides uncluttered; that content is in the slides’ speaker notes, which open in the speaker view when you press the S key (Quarto: speaker view). The lecture notes are on this site:\n\nThe Machine Learning for Data Science (lds) notes themselves, beginning at the page A First Model, End to End and listed in full under Notes in the menu bar.\nMathematical Prerequisites — links to the linear algebra, calculus, and matrix decompositions the notes assume.\nProbability — links to random variables, distributions, and expectations.\nStatistics — links to estimation, testing, and inference.\nThe lab’s open prerequisite and reference materials:\n\nMath for Data Science (mds)\nProbability for Data Science (pds)\nStatistics for Data Science (sds)\n\n\nThe instructor retains all rights to the course materials. Do not redistribute any content (including, but not limited to, lecture videos, assignments, and demos).",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#software",
+    "href": "chapters/syllabus.html#software",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Software",
+    "text": "Software\nYou may complete assignments in Python, R, Julia, or MATLAB/Octave. Ask me before using another language. One of the course outcomes is implementing standard algorithms yourself, so expect to write core methods from scratch before using libraries such as scikit-learn (Python). For any software that comes pre-installed in the department labs (e.g. Python), please use the default installed version.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#computer-labs",
+    "href": "chapters/syllabus.html#computer-labs",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Computer Labs",
+    "text": "Computer Labs\nThis class does not have a scheduled lab, but we may meet during our lecture hour in a lab on specific occasions for hands-on activities. Outside of those sessions, several computer labs are available to use. You should be able to use any of the department’s open labs. Most of these labs have the Linux operating system with Git installed. The psc notes’ Unix chapter covers the shell basics. In addition, a dedicated AI lab is coming soon to the department.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#student-access-to-ai-and-cloud-computing",
+    "href": "chapters/syllabus.html#student-access-to-ai-and-cloud-computing",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Student Access to AI and Cloud Computing",
+    "text": "Student Access to AI and Cloud Computing\nBeyond commercial paid services and the department’s upcoming AI lab, several free options are available to enrolled students:\n\nAzure for Students: Microsoft provides access to a collection of free cloud services and $100 in credit for paid services. This benefit is renewable every 12 months for students who remain actively enrolled.\nGoogle Gemini: Google offers a one-year free subscription to students, as long as they activate it while an active student.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#library-writing-resources",
+    "href": "chapters/syllabus.html#library-writing-resources",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Library Writing Resources",
+    "text": "Library Writing Resources\nThe Hacherl Research & Writing Studio supports almost anything that involves words: group projects, essays, posters, podcasts, lab reports, applications, grad theses and more. You can work with them just like an open art studio or lab space, where you get work done with feedback along the way. Drop into the Studio on the second level of Haggard Hall or use their online chat to:\n\nstay focused and finish your work;\ndiscuss ideas with someone;\nshare something you’re making;\nask for tips any time you have difficulty.\n\nSee https://library.wwu.edu/rws for details.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#course-agenda",
+    "href": "chapters/syllabus.html#course-agenda",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Course Agenda",
+    "text": "Course Agenda\nThe course calendar (TBD) gives the day-by-day agenda, including all deadlines.\nThe course topic map lists the modules and the chapters in each.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#communication",
+    "href": "chapters/syllabus.html#communication",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Communication",
+    "text": "Communication\nOutbound. I will send official class announcements through Canvas Announcements. Please set Canvas to notify you of them right away, so you do not miss important information:\n\nOpen this course’s notification settings in Canvas.\nIn the “Announcement” row, click the icon in the Email column and choose Notify immediately, shown as a bell. A bell with a line through it means that notification is off. A calendar icon means you get a daily or weekly summary instead.\nThe other rows, such as Due Date, work the same way, so turn on any others you want to hear about.\n\nIn this example, “Announcement” is set to Notify immediately:\n\n\n\nFigure 1: The Canvas notification settings for this course. Announcement notifies immediately.\n\n\n\n\n\n\nInbound. All course-related correspondence goes through Canvas. Nearly all questions or comments from you to me and/or the grader should be posted on the official class discussion forum, which is Canvas Discussions. Anything that should not be posted there, such as a grading question or objection, goes in a Canvas message to me and the grader.\nThe only class-related matters that should not go through Canvas at all are those containing confidential information (e.g., information about your health). Communications containing confidential information should be sent to my WWU email address, which is the one exception to using Canvas.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#questions-and-corrections",
+    "href": "chapters/syllabus.html#questions-and-corrections",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Questions and Corrections",
+    "text": "Questions and Corrections\nIf something in the course materials seems wrong, ask. The course materials include the notes, handouts, assignments, and anything I say or show in class, including my slides. I will make mistakes, and so will the other authors of the materials.\nDo not assume that you are the confused one when the material might be wrong. Richard Feynman told a room of science teachers that “science is the belief in the ignorance of experts” (Feynman 1969), and in this course I am (supposedly) one of the experts. Ask your question first, in class or outside it, and we can talk through your reasoning together. If you are right, we all learn something and I fix the material. If you are not, we can jointly find out where the confusion started.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#student-centered-teaching",
+    "href": "chapters/syllabus.html#student-centered-teaching",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Student-Centered Teaching",
+    "text": "Student-Centered Teaching\nStudent-centered teaching methodologies, which prioritize student learning outcomes over instructor output (“more doing, less listening”), have been shown to be vastly more effective than traditional lectures. As Brian Hutchinson highlights from wearable-sensor studies of electrodermal activity (Poh et al. 2010) and his lecture presentation (Hutchinson 2024), traditional passive lectures produce low sympathetic nervous system arousal and attention—comparable to watching television and sleeping. Active problem-solving, formative assessment, and peer discussion raise engagement and learning.\nFurthermore, cognitive science shows that “the less effort it takes to learn something, the less durable that learning is” (Brown et al. 2014). This course is intentionally challenging for the right reasons, backed by a growth mindset: talent and mathematical ability can be developed through focused effort, challenges expand your abilities, and mistakes are essential opportunities to grow. Research confirms that an instructor’s growth-mindset beliefs predict student achievement and motivation even after accounting for other faculty characteristics (Canning et al. 2019).\nI incorporate several student-centered techniques into class sessions, with the goal of you learning more durably and effectively, including ABCD cards, collaborative pop quizzes, and “flipped” video lectures.\n\nABCD Cards\nOn the first day of class, I will give each student an ABCD card, which you will use to vote on answers to questions in class. They work like electronic clickers, but they are free and need no batteries. I use them because they allow both you and me to quickly assess how well you understand the material, so that I can adjust what I emphasize in class and you can adjust what you study out of class to improve learning outcomes. Please bring this card to class each day. If you lose your card at any point during the quarter, you need to print a new color copy, sideways on the page (PDF: TBD). There are also apps for this purpose you can download; make sure to use one with the same color scheme as our physical cards.\n\n\nVideo Lectures\nSome of the lectures in this class will be “flipped”, in particular during the first few weeks. In a flipped lecture, I pre-record the lecture presentation and make it available to you as an online video lecture, which you must watch before coming to class. During class there will be individual and small-group exercises, to give you an opportunity to refine your understanding of the topic and to immediately exercise the knowledge you obtained. There will not be any “re-lecture” of the content; class will proceed with the assumption that everyone has already watched the lecture. The video lectures are posted on Brian Hutchinson’s video lecture site (Hutchinson, n.d.). The site requires a login, which enrolled students find in the course’s Canvas site.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#health-precautions",
+    "href": "chapters/syllabus.html#health-precautions",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Health Precautions",
+    "text": "Health Precautions\nThe health and safety of everyone in the class is a top priority. In short: if you are sick with something that could be communicable, let me know ahead of time and I will try to arrange a remote participation option, so you can stay home and not expose others needlessly. Please contact me if you have questions, concerns or suggestions.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#writing-to-think",
+    "href": "chapters/syllabus.html#writing-to-think",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Writing to Think",
+    "text": "Writing to Think\nWhen you are stuck in this course, try putting your question into words in writing. Write it in full sentences, with the numbers or code you used and what you have already tried.\nWriting the question down helps in two ways. A written question can be posted on the class discussion forum (or Stack Exchange, etc.), so I and others can help. Writing your thoughts down also helps clarify your question, and that sometimes answers it. In an interview on the 5 Minute Mentor podcast, Leslie Lamport says:\n\nAs someone said, “Writing is nature’s way of showing you how fuzzy your thinking is.” If you think you understand something, and don’t write down your ideas, you only think you’re thinking.\n— Lamport (2019)",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#start-of-quarter-survey",
+    "href": "chapters/syllabus.html#start-of-quarter-survey",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Start-of-Quarter Survey",
+    "text": "Start-of-Quarter Survey\nPlease fill out the anonymous start-of-quarter survey before class on Friday, September 25. Every question is optional, and it should take 15 to 20 minutes. Its last page asks a few more optional questions, which need your name and so go in a Canvas message to me instead.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#anonymous-feedback",
+    "href": "chapters/syllabus.html#anonymous-feedback",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Anonymous Feedback",
+    "text": "Anonymous Feedback\nUnlike the start-of-quarter survey, the anonymous feedback form stays open all quarter, so you can use it at any time. Tell me what is working, what is not, and how I could improve the course. I read every response.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#grading",
+    "href": "chapters/syllabus.html#grading",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Grading",
+    "text": "Grading\nCourse grades are letter grades, based on:\n\n\n\nTable 3: The weight of each category in the course grade.\n\n\n\n\n\n\n\n\n\nCategory\nWeight\n\n\n\n\nFive homework assignments (5% each)\n25%\n\n\nFive homework self-grades (1% each)\n5%\n\n\nThree midterm exams (10%, 30%, 30%)\n70%\n\n\nFinal exam, if you choose to take it\nreplaces the midterm average, if higher\n\n\n\n\n\n\nI will assign final letter grades based on the weighted average of assignment scores, by the standard scale:\n\n\n\nTable 4: The letter grade for each cumulative score.\n\n\n\n\n\nCumulative score\nLetter grade\n\n\n\n\n\\(90\\% \\le x\\)\nA range\n\n\n\\(x \\in [80\\%, 90\\%)\\)\nB range\n\n\n\\(x \\in [70\\%, 80\\%)\\)\nC range\n\n\n\\(x \\in [60\\%, 70\\%)\\)\nD range\n\n\n\\(x &lt; 60\\%\\)\nF\n\n\n\n\n\n\n\nHomework\nThe course has five graded homework assignments, as well as additional ungraded exercises and readings. Each homework assignment is worth 5% of your final grade (25% cumulative). Due dates are on the course calendar. Homework 5 is canceled: every student receives full credit for Homework 5 and for its self-grade.\n\n\nHomework Grading\nI will post solutions after each homework submission deadline. You are encouraged to self-grade your homework assignments using the posted solutions. Accurately self-grading each homework is 1% of your grade (5% cumulative). The grader and I will spot-check your self-grading, and you are encouraged to ask for help with self-grading during office hours.\nSubmit your self-graded homework solutions on Canvas one week after I post the solutions. Self-grading should include specific, detailed annotations on each sub-problem, marking:\n\nwhere you made mistakes;\nwhat your mistake was;\nwhat a correct answer would have been.\n\nIn other words, give yourself the feedback that you think an ideal grader would give. Handwritten self-grading annotations are acceptable.\nSelf-grading serves multiple purposes:\n\nit enables the grader and me to spend more time on office hours and course preparation;\nit motivates you to learn from your mistakes.\n\nYou are also welcome to opt out of self-grading, in whole or in part. If you do not complete your self-grading for an assignment by the corresponding deadline, we will assume that you want us to grade it for you, but we would be grateful for explicit notification when you decide not to self-grade, which might enable us to provide feedback sooner.\nAll questions and objections to grading must be submitted in writing, as a private Canvas message to both me and the grader (see the Communication section).\n\n\nExams\nThe course has three in-class midterm exams, tentatively scheduled for Friday, October 30, Friday, November 13 and Wednesday, December 2 (see the course calendar). The midterms cover these topics:\n\nMidterm 1 covers linear regression and generalization.\nMidterm 2 covers gradient descent, logistic regression and performance metrics.\nMidterm 3 covers discriminant analysis, model selection and regularization.\n\nThere is also an in-person final exam during finals week, on Friday, December 11, 8–10am. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.\n\nEach midterm is given on paper, in class. \nEach midterm lasts 50 minutes. Midterms 1 and 2 have 50 raw points each,  and Midterm 3 has 36. Your midterm grade is your raw score as a percentage of 50 for Midterms 1 and 2, or of 36 for Midterm 3, and the weights below apply to those percentages. \nI will provide a standardized note sheet for each exam.\nA scientific or graphing calculator is required for the exams. A calculator allowed for the SAT is allowed only if it is one of those two kinds. If you do not have one, tell me beforehand and I will lend you one for the exam.\nMidterms 1, 2 and 3 are worth 10%, 30% and 30% of the course grade.\nI hold a review session before each exam: in class on Wednesday, October 28 before Midterm 1, in class on Tuesday, November 10 before Midterm 2, in class on Monday, November 30 before Midterm 3, and during finals week for the final.\n\nThe final exam is entirely optional. If your grade on the final is higher than the average of your three midterm grades, weighted 10 to 30 to 30, I will use your final grade to replace all three of your midterm grades. I intend the final exam as an extra chance to demonstrate your mastery of the course material, and it can only improve your grade. If you are satisfied with your grade prior to the final, you are welcome to skip it entirely; doing so will not affect your course grade.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#deadlines-and-late-work-policy",
+    "href": "chapters/syllabus.html#deadlines-and-late-work-policy",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Deadlines and Late Work Policy",
+    "text": "Deadlines and Late Work Policy\nThe course calendar always has the current deadlines. I accept no late work, except where the calendar gives a no-penalty window, as it does for Homework 1. If you miss a deadline or exam due to a medical emergency, please contact me as soon as possible to discuss arrangements. If you already know that you cannot attend an exam at its scheduled time, tell me at least one week beforehand. We may be able to move your exam to an earlier day and time.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#submitting-your-work",
+    "href": "chapters/syllabus.html#submitting-your-work",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Submitting Your Work",
+    "text": "Submitting Your Work\nYou will develop and store homework code in Git version control repositories, which you can access in Linux using the command-line client. Specifically, we will use private GitHub repositories under a course GitHub organization (TBD). If you do not yet have a GitHub account, please create one. Develop your programs from start to finish under version control. Be sure to push your final version before the assignment deadline: I will pull the current default branch of the repository at the due time. For an introduction to Git and GitHub, see the Git and GitHub chapter of the Principles of Scientific Computing (psc) notes. You should also push your code before coming to office hours if you would like to receive feedback on it.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#program-guidelines",
+    "href": "chapters/syllabus.html#program-guidelines",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Program Guidelines",
+    "text": "Program Guidelines\nThe grader and I will grade your programs on three criteria, in this order:\n\ncorrectness;\nclarity;\nefficiency.\n\nCorrectness. A correct program always produces the correct output for a given input. Also, a correct program does not produce unintended side effects. The most effective way to ensure that your program is correct is to test, test, test. Test each component as you introduce it. Once you are confident that a component works, you can use it in other routines. Try to break your program in testing, and if you succeed, locate the bug and fix it. The better you test your program, the more likely it is to be correct, and the more likely it is to be correct, the more likely you’ll earn a good score. Most of your grade will depend on the correctness of your code.\nClarity. Code that reads clearly and is simple to maintain makes bugs simpler to locate and remove. Your program should be:\n\nwell organized;\nappropriately commented;\nmaintainable.\n\nTo have a well-organized program, design your program thoughtfully and modularly. Think before you code: writing code without a plan leads to hard-to-read code. If you write code without a plan and it works but is hard to read, check it into your version control repository and try to make it easier to read. If your cleaning introduces bugs, you can always revert to the original version. If you have two separate code blocks doing essentially the same computation, try to create one subroutine and call it from both places (copying and pasting code is a sign of a problem). The psc notes’ R Code Style chapter gives the lab’s conventions for R, and many of its principles apply in any language. The less code you have to maintain, the fewer chances to introduce bugs (and the less code to change when you find a bug). As for comments, please follow these simple guidelines proposed by Emeritus Professor Osborne:\n\nA comment at the top of the program states the program’s purpose, the author, and date.\nEach subprocedure is accompanied by a comment that states its purpose, describes pre- and post-conditions, and mentions any exceptions raised.\nWithin a procedure, precede code sections by a comment that says what the section does. Such a comment is usually one line long.\nOccasionally in tricky pieces of code, a comment to the right explains what the code does.\nFor each major variable, a comment explains its purpose.\nDon’t over-comment. Brief is best, but not so brief as to be cryptic.\n\nEfficiency. Your programs should be asymptotically efficient. In practice, you would use highly optimized machine learning or linear algebra libraries, but our goal here is educational: I want you to understand the individual operations in our machine learning algorithms. Your code will probably have a higher constant than it could have, and a higher constant is okay.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#academic-honesty",
+    "href": "chapters/syllabus.html#academic-honesty",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Academic Honesty",
+    "text": "Academic Honesty\nAs a future professional, your integrity matters. It is your responsibility to read and be familiar with the university’s academic dishonesty policy, found in Appendix D of the Western Washington University Course Catalog. The rules for collaboration and AI tools on homework and exams are in the Collaboration and AI Tools section.\nCheating on an exam will result in failing the course (grade of F), and I will file documentation of the incident with the university. All cases of academic dishonesty will be reported. When in doubt, ask the instructor.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#ai-policy",
+    "href": "chapters/syllabus.html#ai-policy",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Collaboration and AI Tools",
+    "text": "Collaboration and AI Tools\n\nHomework: you may collaborate freely with your classmates, and you may use AI tools, such as ChatGPT or GitHub Copilot.\nExams: in-class exams are solo. Work alone, without help from anyone else and without AI tools or other devices; the only aids allowed are the provided note sheet and a calculator, as described in the Exams section.\n\nYou are responsible for the correctness of any work you submit, including any part an AI tool helped you write.\nI write these notes with help from AI tools, mainly Claude and GitHub Copilot, and I review and edit what they produce before it goes on this site. AI tools can still introduce mistakes that I miss. If something in the notes looks wrong, please tell me, as the Questions and Corrections section describes.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#student-conduct",
+    "href": "chapters/syllabus.html#student-conduct",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Student Conduct",
+    "text": "Student Conduct\nI am committed to maintaining an inclusive, supportive, and professional environment in all academic settings, including lectures, labs, and course-related online spaces. I expect students to live up to the Association for Computing Machinery (ACM) Code of Ethics and Professional Conduct, the ethical code adopted by nearly every software professional. A pattern of failing to follow the ACM Code of Ethics and Professional Conduct can negatively affect course grades, up to and including a failing grade for the course.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#disabilities",
+    "href": "chapters/syllabus.html#disabilities",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Disabilities",
+    "text": "Disabilities\nReasonable accommodation for persons with documented disabilities should be established within the first week of class and arranged through the Disability Access Center: telephone 360-650-3083; email drs@wwu.edu; and on the web at Disability Access Center.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#student-services",
+    "href": "chapters/syllabus.html#student-services",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Student Services",
+    "text": "Student Services\nWestern encourages students to seek assistance and support at the onset of an illness, difficulty, or crisis.\n\nIn the case of a medical concern or question, please contact the Health Center: 360-650-3400, or visit Student Health.\nIn the case of an emotional or psychological concern or question, please contact the Counseling and Wellness Center: 360-650-3164, or visit Counseling and Wellness Center. After hours, call the same number and press 1 for crisis support.\nIn a mental health crisis, you can also call or text 988, the national Suicide and Crisis Lifeline, at any time.\nIf you are having trouble affording food, housing or other basic needs, please contact the Basic Needs Hub, which also runs the WHOLE Pantry.\nFor support with executive function skills, any WWU student can use Brain Studio, a free service of the Department of Speech, Language, and Hearing Sciences. It requires no diagnosis or documentation, and it offers:\n\nweekly small groups;\nshort one-on-one drop-in sessions with a peer leader;\na monthly peer group.\n\nIn the case of a health and safety concern, please contact the University Police. In an emergency, call 911. Otherwise, call the non-emergency line, 360-676-6911, or visit University Police.\nIn the case of a family or personal crisis or emergency, please contact the Dean of Students.\nTo seek confidential support related to sexual violence, please contact CASAS (360-650-3700), the Student Health Center, and/or the Counseling Center. To report sexual violence, please contact University Police, Bellingham Police, and/or the Title IX Coordinator in Western’s Civil Rights and Title IX Compliance office (360-650-3307). Faculty are responsible employees who are required to report sex discrimination, including sexual violence that they learn about, to the Title IX Coordinator.\n\nPerfectionism can make learning harder:  mistakes are how we learn. If you hold yourself to impossible standards, I recommend Perfectionism Might Be Hurting You, a short article from Harvard Summer School on changing your relationship to achievement.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#career-advising",
+    "href": "chapters/syllabus.html#career-advising",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Career Advising",
+    "text": "Career Advising\nI am glad to meet with you to discuss your short-, medium-, and long-term career goals. Academic Advising & Career Readiness is also available for help with academic planning or your career, such as finding jobs and internships or getting feedback on your resume.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#other-policies",
+    "href": "chapters/syllabus.html#other-policies",
+    "title": "WWU DATA 571 (Machine Learning) Syllabus",
+    "section": "Other Policies",
+    "text": "Other Policies\nPlease read Syllabi@WWU for additional, important policies.",
+    "crumbs": [
+      "Home",
+      "Course Logistics",
+      "WWU DATA 571 (Machine Learning) Syllabus"
+    ]
+  }
+]

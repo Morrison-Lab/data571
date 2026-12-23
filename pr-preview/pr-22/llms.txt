@@ -1,0 +1,13 @@
+# DATA 571 Course Logistics
+
+> Course logistics for DATA 571, Machine Learning, at Western Washington University
+
+## Pages
+
+- [DATA 571 Course Logistics](https://morrison-lab.github.io/data571/index.llms.md)
+- [Study Guide](https://morrison-lab.github.io/data571/chapters/study-guide.llms.md)
+- [Midterm 2 note sheet](https://morrison-lab.github.io/data571/chapters/midterm2-note-sheet.llms.md)
+- [Calendar](https://morrison-lab.github.io/data571/chapters/calendar.llms.md)
+- [Midterm 1 note sheet](https://morrison-lab.github.io/data571/chapters/midterm1-note-sheet.llms.md)
+- [Midterm 3 note sheet](https://morrison-lab.github.io/data571/chapters/midterm3-note-sheet.llms.md)
+- [WWU DATA 571 (Machine Learning) Syllabus](https://morrison-lab.github.io/data571/chapters/syllabus.llms.md)
