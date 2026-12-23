@@ -562,16 +562,19 @@ an open prize competition to read papyrus scrolls that the eruption of Mount Ves
 One of its tasks is ink detection:
 labeling each pixel of a papyrus surface, extracted from a 3D X-ray scan of a scroll, as ink or not ink.
 The Challenge's [ink-labels data set](https://scrollprize.org/data_datasets#ink-labels-2026-07) pairs scanned surfaces with ink masks,
-images that mark each pixel as ink or not ink.
+images that mark the ink pixels.
+<!-- removed-content-ok: two sentences reworded in place, not removed: the mask sentence no longer repeats the one before it, and the patch sentence now says the surface is a stack of slices -->
 A second mask marks the pixels whose labels are reliable,
 so train and test only on those pixels.
 The ink masks start as hand-drawn strokes.
 People then add the strokes that they can clearly see in an earlier model's predictions,
-so an ink mask can still carry that model's mistakes.
+so an ink mask can still carry that model's mistakes,
+in the [test set](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-test-set) as well as the [training set](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-training-set).
 The Challenge's [ink detection tutorial](https://scrollprize.org/tutorial5) trains a first model,
 and following it takes an NVIDIA GPU and about 25 GB of data for one scanned surface.
-The model trains on small square patches of a surface.
-Hold out a whole region of a surface for the [test set](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-test-set), not random pixels,
+Each scanned surface comes as a surface volume, a stack of X-ray slices sampled around the papyrus surface,
+and the model trains on small 3D patches of that volume.
+Hold out a whole region of a surface for the test set, not random pixels,
 because neighboring pixels are strongly correlated,
 and keep the patches used for [training](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-training) from overlapping that region.
 Read the [data license](https://dl.ash2txt.org/LICENSE.txt) before you start.
