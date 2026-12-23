@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-22 14:50:21 (PST)
+Last modified: 2026-12-23 10:50:34 (PST)
 
 Below are specific criteria you can use to focus your studying. They cover many of the major points, but they *are not guaranteed to be exhaustive*.
 
@@ -345,6 +345,8 @@ To find data sets beyond these ones, search the official repositories of data se
 - The [UCI Machine Learning Repository](https://archive.ics.uci.edu/) holds classic benchmark data sets, each with its own citation.
 - [OpenML](https://www.openml.org/) lists data sets with standard train and test splits for comparing methods.
 - [Hugging Face Datasets](https://huggingface.co/datasets) holds text, image and audio data sets.
+
+For a larger project, try the [Vesuvius Challenge](https://scrollprize.org/get_started), an open prize competition to read papyrus scrolls that the eruption of Mount Vesuvius carbonized in 79 AD. One of its tasks is ink detection: labeling each pixel of a papyrus surface, extracted from a 3D X-ray scan of a scroll, as ink or not ink. The Challenge’s [ink-labels data set](https://scrollprize.org/data_datasets#ink-labels-2026-07) pairs scanned surfaces with ink masks, images that mark each pixel as ink or not ink. A second mask marks the pixels whose labels are reliable, so train and test only on those pixels. The ink masks start as hand-drawn strokes. People then add the strokes that they can clearly see in an earlier model’s predictions, so an ink mask can still carry that model’s mistakes. The Challenge’s [ink detection tutorial](https://scrollprize.org/tutorial5) trains a first model, and following it takes an NVIDIA GPU and about 25 GB of data for one scanned surface. The model trains on small square patches of a surface. Hold out a whole region of a surface for the [test set](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-test-set), not random pixels, because neighboring pixels are strongly correlated, and keep the patches used for [training](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-training) from overlapping that region. Read the [data license](https://dl.ash2txt.org/LICENSE.txt) before you start. Without the Challenge’s written consent, the license lets you share hidden text that you reveal, including ink images and related code, only on the Challenge’s Discord server, and it forbids redistributing the data.
 
 Before you pick a data set, read where it came from, and cite it the way its page asks.
 
