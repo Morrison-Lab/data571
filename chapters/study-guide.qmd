@@ -572,7 +572,7 @@ The Challenge's [ink detection tutorial](https://scrollprize.org/tutorial5) trai
 and it needs an NVIDIA GPU and about 25 GB of data for one scanned surface.
 Hold out a whole region of a surface for the [test set](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-test-set), not random pixels,
 because neighboring pixels are strongly correlated,
-and keep training patches from overlapping that region.
+and keep the patches used for [training](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-training) from overlapping that region.
 Read the [data license](https://dl.ash2txt.org/LICENSE.txt) before you start,
 because it forbids publishing images of ink that your model finds
 outside the Challenge's Discord server without the Challenge's written consent.
