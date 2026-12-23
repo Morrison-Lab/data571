@@ -563,7 +563,7 @@ One of its tasks is ink detection:
 labeling each pixel of a papyrus surface, extracted from a 3D X-ray scan of a scroll, as ink or not ink.
 The Challenge's [ink-labels data set](https://scrollprize.org/data_datasets#ink-labels-2026-07) pairs scanned surfaces with ink masks,
 images that mark each pixel as ink or not ink.
-A second mask marks the pixels whose labels are trustworthy,
+A second mask marks the pixels whose labels are reliable,
 so train and test only on those pixels.
 The ink masks start as hand-drawn strokes.
 People then add the strokes that they can clearly see in an earlier model's predictions,
