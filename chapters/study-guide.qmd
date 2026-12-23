@@ -557,5 +557,16 @@ To find data sets beyond these ones, search the official repositories of data se
 - [OpenML](https://www.openml.org/) lists data sets with standard train and test splits for comparing methods.
 - [Hugging Face Datasets](https://huggingface.co/datasets) holds text, image and audio data sets.
 
+For a larger project, try the [Vesuvius Challenge](https://scrollprize.org/get_started),
+an open prize competition to read papyrus scrolls that the eruption of Mount Vesuvius carbonized in 79 AD.
+One of its tasks, ink detection, is to label each pixel of an X-ray scan of a papyrus surface as ink or not ink.
+Its [ink-labels data set](https://scrollprize.org/data_datasets) pairs scanned surfaces with binary ink masks,
+and its [ink detection tutorial](https://scrollprize.org/tutorial5) trains a first model.
+The masks start as hand-drawn ink strokes,
+and earlier models' predictions then extend them,
+so a new model can learn those models' mistakes.
+Hold out a whole region of a surface for the test set, not random pixels,
+because neighboring pixels look nearly the same.
+
 Before you pick a data set, read where it came from,
 and cite it the way its page asks.
