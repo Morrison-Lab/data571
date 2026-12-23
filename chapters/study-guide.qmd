@@ -560,22 +560,25 @@ To find data sets beyond these ones, search the official repositories of data se
 For a larger project, try the [Vesuvius Challenge](https://scrollprize.org/get_started),
 an open prize competition to read papyrus scrolls that the eruption of Mount Vesuvius carbonized in 79 AD.
 One of its tasks is ink detection:
-labeling each pixel of an X-ray scan of a papyrus surface as ink or not ink.
+labeling each pixel of a papyrus surface, extracted from a 3D X-ray scan of a scroll, as ink or not ink.
 The Challenge's [ink-labels data set](https://scrollprize.org/data_datasets#ink-labels-2026-07) pairs scanned surfaces with ink masks,
 images that mark each pixel as ink or not ink.
 A second mask marks the pixels whose labels are trustworthy,
 so train and test only on those pixels.
-The masks start as hand-drawn ink strokes.
+The ink masks start as hand-drawn strokes.
 People then add the strokes that they can clearly see in an earlier model's predictions,
-so a mask can still carry that model's mistakes.
+so an ink mask can still carry that model's mistakes.
 The Challenge's [ink detection tutorial](https://scrollprize.org/tutorial5) trains a first model,
-and it needs an NVIDIA GPU and about 25 GB of data for one scanned surface.
+and following it takes an NVIDIA GPU and about 25 GB of data for one scanned surface.
+The model trains on small square patches of a surface.
 Hold out a whole region of a surface for the [test set](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-test-set), not random pixels,
 because neighboring pixels are strongly correlated,
 and keep the patches used for [training](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-training) from overlapping that region.
-Read the [data license](https://dl.ash2txt.org/LICENSE.txt) before you start,
-because it forbids publishing images of ink that your model finds
-outside the Challenge's Discord server without the Challenge's written consent.
+Read the [data license](https://dl.ash2txt.org/LICENSE.txt) before you start.
+Without the Challenge's written consent,
+the license lets you share hidden text that you reveal, including ink images and related code,
+only on the Challenge's Discord server,
+and it forbids redistributing the data.
 
 Before you pick a data set, read where it came from,
 and cite it the way its page asks.
