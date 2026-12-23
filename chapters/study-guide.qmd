@@ -573,7 +573,7 @@ in the [test set](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def
 The Challenge's [ink detection tutorial](https://scrollprize.org/tutorial5) trains a first model,
 and following it takes an NVIDIA GPU and about 25 GB of data for one scanned surface.
 Each scanned surface comes as a surface volume, a stack of X-ray slices sampled around the papyrus surface,
-and the model trains on small patches of that volume.
+and the model trains on small 3D patches of that volume.
 Hold out a whole region of a surface for the test set, not random pixels,
 because neighboring pixels are strongly correlated,
 and keep the patches used for [training](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-training) from overlapping that region.
