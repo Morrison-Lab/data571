@@ -35,6 +35,17 @@ jobs:
       contents: read
     uses: Morrison-Lab/gha/.github/workflows/preview.yml@v3
     with:
+      # While the repository is private and `CI_RUNNER` is set, render on a WWU CS
+      # cluster node in the lds-ci.sif image, as lds does. gha refuses to render
+      # on the self-hosted runners themselves (Morrison-Lab/gha#2108). A public
+      # repository, or an unset `CI_RUNNER`, renders on a GitHub-hosted runner.
+      # Keep these values in step with publish.yml.
+      runs-on: ${{ github.event.repository.private && vars.CI_RUNNER != '' && 'cluster-submit' || 'ubuntu-latest' }}
+      preinstalled-toolchain: ${{ github.event.repository.private && vars.CI_RUNNER != '' }}
+      cluster-render: ${{ github.event.repository.private && vars.CI_RUNNER != '' }}
+      cluster-head: cse-head.cluster.cs.wwu.edu csci-head.cluster.cs.wwu.edu csci-lab-head.cs.wwu.edu:922
+      cluster-image: /cluster/home/morri313/ci/image/lds-ci.sif
+      cluster-image-file: /home/morri313/ci/image/lds-ci.sif
       # Non-renv repo: install the packages the pages' chunks load.
       use-renv: false
       # downlit and xml2 are for `code-link: true`; without them every page warns.
@@ -94,7 +105,7 @@ jobs:
   page-banners:
     needs: build
     if: github.event.action != 'closed' && needs.build.result == 'success'
-    runs-on: ubuntu-latest
+    runs-on: ${{ (github.event.repository.private && vars.CI_RUNNER) || 'ubuntu-latest' }}
     permissions:
       contents: read
     steps:

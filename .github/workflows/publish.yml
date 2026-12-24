@@ -22,6 +22,17 @@ jobs:
       contents: write
     uses: Morrison-Lab/gha/.github/workflows/quarto-publish.yml@v3
     with:
+      # While the repository is private and `CI_RUNNER` is set, render on a WWU CS
+      # cluster node in the lds-ci.sif image, as lds does. gha refuses to render
+      # on the self-hosted runners themselves (Morrison-Lab/gha#2108). A public
+      # repository, or an unset `CI_RUNNER`, renders on a GitHub-hosted runner.
+      # Keep these values in step with preview.yml.
+      runs-on: ${{ github.event.repository.private && vars.CI_RUNNER != '' && 'fast-disk' || 'ubuntu-latest' }}
+      preinstalled-toolchain: ${{ github.event.repository.private && vars.CI_RUNNER != '' }}
+      cluster-render: ${{ github.event.repository.private && vars.CI_RUNNER != '' }}
+      cluster-head: cse-head.cluster.cs.wwu.edu csci-head.cluster.cs.wwu.edu csci-lab-head.cs.wwu.edu:922
+      cluster-image: /cluster/home/morri313/ci/image/lds-ci.sif
+      cluster-image-file: /home/morri313/ci/image/lds-ci.sif
       setup-r: true
       # downlit and xml2 are for `code-link: true`; without them every page warns.
       # dplyr and readr build the study guide's data table.
