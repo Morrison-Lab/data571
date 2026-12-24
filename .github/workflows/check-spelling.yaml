@@ -9,19 +9,12 @@ on:
     branches:
       - main
 
+permissions: {}
+
 jobs:
   check:
-    runs-on: ubuntu-latest
-    name: Spellcheck
     permissions:
       contents: read
-    container:
-      image: rocker/verse:latest  # zizmor: ignore[unpinned-images] -- tracks the current R toolchain on purpose
-    steps:
-      - name: Checkout repo
-        uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-
-      - name: Run Spelling Check test
-        uses: insightsengineering/r-spellcheck-action@v3.0.3
+    # gha's workflow needs no container, so it also runs on a self-hosted runner
+    # (the CI_RUNNER variable), unlike the rocker/verse job it replaced.
+    uses: Morrison-Lab/gha/.github/workflows/spellcheck.yml@v3

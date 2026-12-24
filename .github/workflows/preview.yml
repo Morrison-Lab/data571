@@ -94,7 +94,7 @@ jobs:
   page-banners:
     needs: build
     if: github.event.action != 'closed' && needs.build.result == 'success'
-    runs-on: ubuntu-latest
+    runs-on: ${{ (github.event.repository.private && vars.CI_RUNNER) || 'ubuntu-latest' }}
     permissions:
       contents: read
     steps:
