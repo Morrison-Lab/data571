@@ -28,7 +28,8 @@ Authoritative style guides:
   `.github/workflows/check-canvas-calendar.yml` runs it and its self-test on any PR or push that touches either file (moved from lds with the calendar, data571#8).
   Change both files together
 - `tools/install-extensions.py` --- `pre-render` step that fetches `coatless-quarto/custom-callout` at a pinned commit into `_extensions/`;
-  that extension publishes no license, so it is not vendored, and the formats list its filters by path
+  that extension publishes no license, so it is not vendored, and the formats list its filters by path.
+  The script itself is `Morrison-Lab/qwt`'s, kept current by `sync-site-scaffolding.yml`
 - `latex-macros/` --- git submodule for shortcode/macro definitions (see `.gitmodules`)
 - `R/`, `man/`, `DESCRIPTION`, `NAMESPACE` --- the project is also a small R package
 - `references.bib` --- BibTeX bibliography
@@ -56,6 +57,10 @@ Authoritative style guides:
 - `tabset-code-in-tabs.html` --- HTML and revealjs include (`include-after-body`) that moves each folded code cell into the language tab it belongs to, since Quarto hoists a cross-referenced figure's code fold out of its tabset (the same file as in `Morrison-Lab/mds`)
 - `styles.css` --- website styling; `styles-reveal.scss`, `qwt-reveal-toggle.html` (the same four-theme dropdown for slides), and the `revealjs-*.lua` filters drive the reveal.js slide output
 - `assets/`, `images/` --- static image and asset files (site pages, docs, CI/PR screenshots)
+- `.github/workflows/sync-site-scaffolding.yml` --- weekly job that opens a pull request when a file this site shares with the lab's other sites changes at its original,
+  such as `theme-picker.html`, `anchor-index.py`, and the cross-reference filters.
+  The workflow lists the files, and `.github/site-scaffolding.json`, which it writes, records where each one came from.
+  Do not edit those files here: edit them in `Morrison-Lab/qwt` or `Morrison-Lab/qwx`, which own them
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows
 - `.github/instructions/` --- path-scoped Copilot rules that attach by file glob (see `.github/copilot-instructions.md`)

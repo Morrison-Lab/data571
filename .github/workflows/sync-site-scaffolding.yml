@@ -1,0 +1,45 @@
+# Keep the files this site shares with the lab's other sites the same as their
+# originals in Morrison-Lab/qwt and Morrison-Lab/qwx.
+# The weekly run (or a manual dispatch) vendors each file at its pinned
+# upstream commit, records the commits and sha256 hashes in the manifest,
+# and opens a PR only when something changed.
+# Do not hand-edit these files here; edit them in the repository that owns them.
+#
+# `bundles` names a list kept in gha (vendor-shared-files/bundles/), so a file
+# added to the list arrives here with no edit to this workflow (gha#3009).
+# `dest-files` holds the files this site uses that are not on the list.
+name: Sync site scaffolding
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 7 * * 1'  # Weekly on Monday at 07:00 UTC
+
+jobs:
+  sync:
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: Morrison-Lab/gha/.github/workflows/sync-shared-fragments.yml@v3
+    with:
+      bundles: |
+        notes-site
+      source-repo: Morrison-Lab/qwt
+      dest-files: |
+        .gitattributes=.gitattributes
+        topic-neighborhoods.lua=topic-neighborhoods.lua
+        .github/ISSUE_TEMPLATE/report-an-error.yml=.github/ISSUE_TEMPLATE/report-an-error.yml
+        .github/ISSUE_TEMPLATE/request-a-change.yml=.github/ISSUE_TEMPLATE/request-a-change.yml
+        tools/install-extensions.py=tools/install-extensions.py
+        tools/install_extensions/__init__.py=tools/install_extensions/__init__.py
+        tools/install_extensions/config.py=tools/install_extensions/config.py
+        tools/install_extensions/fix_font_path.py=tools/install_extensions/fix_font_path.py
+        tools/install_extensions/install.py=tools/install_extensions/install.py
+        tools/install_extensions/run.py=tools/install_extensions/run.py
+        Morrison-Lab/qwx:_extensions/qwx/cross-site-xrefs.lua=cross-site-xrefs.lua
+        Morrison-Lab/qwx:_extensions/qwx/cross-page-refs.lua=cross-page-refs.lua
+        Morrison-Lab/qwx:_extensions/qwx/label-first.lua=label-first.lua
+      manifest-path: .github/site-scaffolding.json
+      pr-branch: automated/sync-site-scaffolding
+    secrets:
+      WORKFLOW_TOKEN: ${{ secrets.WORKFLOW_TOKEN }}
