@@ -1,0 +1,175 @@
+{
+  "files": [
+    {
+      "path": "offwhite.scss",
+      "source_path": "offwhite.scss",
+      "commit": "9d62fb7791437017ddf5ede01c329ca45dfaa86a",
+      "sha256": "2b11f359a6760a2e16ee9e5defaa9c51b752a969a6db35725132642f86b9e2df",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/9d62fb7791437017ddf5ede01c329ca45dfaa86a/offwhite.scss",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "theme-picker.html",
+      "source_path": "theme-picker.html",
+      "commit": "fdb49ba5d1f72f972449d408ac81f2599af7a17f",
+      "sha256": "64ae8da54eedf856baafd4fd10fca109f3cf58dd29d4bc43061032fa0b49da52",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/fdb49ba5d1f72f972449d408ac81f2599af7a17f/theme-picker.html",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "anchor-landing.html",
+      "source_path": "anchor-landing.html",
+      "commit": "4520162927a78dca41527432ab9559afb75bf2e8",
+      "sha256": "feea770a4864ff3bf477eb88200a0c95b318e841a817e6c9f94f3b944318a443",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/4520162927a78dca41527432ab9559afb75bf2e8/anchor-landing.html",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "anchor-index.py",
+      "source_path": "anchor-index.py",
+      "commit": "08f834e456eaa9504122ab5c3c7361380cc7e4b0",
+      "sha256": "d6e0d61a60718036d0bfe41c41b604455686200eaea21e15ec8da8d57805b6f1",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/08f834e456eaa9504122ab5c3c7361380cc7e4b0/anchor-index.py",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "revealjs-html-links.lua",
+      "source_path": "revealjs-html-links.lua",
+      "commit": "b52135cd2c44399e93821b123fe2e12822665602",
+      "sha256": "12be3647edfd54462a3be734472ca8fca8e778d302890b5d1531c24b90540088",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/b52135cd2c44399e93821b123fe2e12822665602/revealjs-html-links.lua",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "qwt-reveal-toggle.html",
+      "source_path": "qwt-reveal-toggle.html",
+      "commit": "fdb49ba5d1f72f972449d408ac81f2599af7a17f",
+      "sha256": "80c7f352f62c2bc10507151b1b66e384e1a0747ed01bcbe6ade585766cc36401",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/fdb49ba5d1f72f972449d408ac81f2599af7a17f/qwt-reveal-toggle.html",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": ".gitattributes",
+      "source_path": ".gitattributes",
+      "commit": "cb0204e2f810812cd34b921094e72a307b368311",
+      "sha256": "44c46cdb021f181c990f8ed56279e2a81b2328f1c9be3664b10327fc44c7871e",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/cb0204e2f810812cd34b921094e72a307b368311/.gitattributes",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "topic-neighborhoods.lua",
+      "source_path": "topic-neighborhoods.lua",
+      "commit": "c8abe5ba80ca52ecaa1ec6018307e22b33ec2744",
+      "sha256": "1a2b2e75b330fb12e865f86fc959656b289503472bfe2d22e6b8912b4db599e7",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/c8abe5ba80ca52ecaa1ec6018307e22b33ec2744/topic-neighborhoods.lua",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
+      "source_path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
+      "commit": "0cfef5de551ce2671434ce083c3d26030ea98dcb",
+      "sha256": "0de80920517311f92feec6d8025f12bf1f91b4da81e460b26ebe69930679a0c4",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/0cfef5de551ce2671434ce083c3d26030ea98dcb/.github/ISSUE_TEMPLATE/report-an-error.yml",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/request-a-change.yml",
+      "source_path": ".github/ISSUE_TEMPLATE/request-a-change.yml",
+      "commit": "0cfef5de551ce2671434ce083c3d26030ea98dcb",
+      "sha256": "409945e1a7b01f4852fee0ecac80c2f39d01a222ff06ed9c498e6ef90172aa75",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/0cfef5de551ce2671434ce083c3d26030ea98dcb/.github/ISSUE_TEMPLATE/request-a-change.yml",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "tools/install-extensions.py",
+      "source_path": "tools/install-extensions.py",
+      "commit": "7b7106093026dfd59f633640342328639f01ee6f",
+      "sha256": "ed2f208e4adbfe04f107c96e1b118c21085cb6f9f801859e844cc9e8dbeceef6",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/7b7106093026dfd59f633640342328639f01ee6f/tools/install-extensions.py",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "tools/install_extensions/__init__.py",
+      "source_path": "tools/install_extensions/__init__.py",
+      "commit": "7b7106093026dfd59f633640342328639f01ee6f",
+      "sha256": "a7456e528798d6250bdaefd5d87856561146086429ab1206174d8e76c5221f14",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/7b7106093026dfd59f633640342328639f01ee6f/tools/install_extensions/__init__.py",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "tools/install_extensions/config.py",
+      "source_path": "tools/install_extensions/config.py",
+      "commit": "7b7106093026dfd59f633640342328639f01ee6f",
+      "sha256": "f6344eda4a8c4194857e6f72d83d7e951965a308378e0b509bdd3ea4a911ce61",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/7b7106093026dfd59f633640342328639f01ee6f/tools/install_extensions/config.py",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "tools/install_extensions/fix_font_path.py",
+      "source_path": "tools/install_extensions/fix_font_path.py",
+      "commit": "7b7106093026dfd59f633640342328639f01ee6f",
+      "sha256": "88b313aea289f61211d9fe847012bcd024bd9ecd158e00a73b0d41a092188c3e",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/7b7106093026dfd59f633640342328639f01ee6f/tools/install_extensions/fix_font_path.py",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "tools/install_extensions/install.py",
+      "source_path": "tools/install_extensions/install.py",
+      "commit": "7b7106093026dfd59f633640342328639f01ee6f",
+      "sha256": "0a909480c05502e6c7c86fa8830b4ea0f78551e66396b843fa9e59a1058a01c1",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/7b7106093026dfd59f633640342328639f01ee6f/tools/install_extensions/install.py",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "tools/install_extensions/run.py",
+      "source_path": "tools/install_extensions/run.py",
+      "commit": "7b7106093026dfd59f633640342328639f01ee6f",
+      "sha256": "d8e8d926e7417ecbcb3407f311845dff9e24ff5d011dca14e667445af467ace9",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/7b7106093026dfd59f633640342328639f01ee6f/tools/install_extensions/run.py",
+      "source_repo": "Morrison-Lab/qwt",
+      "source_ref": "main"
+    },
+    {
+      "path": "cross-site-xrefs.lua",
+      "source_path": "_extensions/qwx/cross-site-xrefs.lua",
+      "commit": "6f4e170aec2f4541fe506abf996e9d79eb23de2e",
+      "sha256": "d16133913f00a001d2e33257d95d3f9101c6cc2d5a5486b3116caec502c475a4",
+      "source_url": "https://github.com/Morrison-Lab/qwx/blob/6f4e170aec2f4541fe506abf996e9d79eb23de2e/_extensions/qwx/cross-site-xrefs.lua",
+      "source_repo": "Morrison-Lab/qwx",
+      "source_ref": "main"
+    },
+    {
+      "path": "cross-page-refs.lua",
+      "source_path": "_extensions/qwx/cross-page-refs.lua",
+      "commit": "8bb9c57c8657f4217461275d52df2897131302e7",
+      "sha256": "4ccb0ca10197e34809e580947422fd43e469bf5de8401d01b286cf71e9316f99",
+      "source_url": "https://github.com/Morrison-Lab/qwx/blob/8bb9c57c8657f4217461275d52df2897131302e7/_extensions/qwx/cross-page-refs.lua",
+      "source_repo": "Morrison-Lab/qwx",
+      "source_ref": "main"
+    },
+    {
+      "path": "label-first.lua",
+      "source_path": "_extensions/qwx/label-first.lua",
+      "commit": "c1b7b415fa3633ffaf17834d2a2343b60eb3667d",
+      "sha256": "e847e28a69f36ca6c4e0355361c5386411366b832bfbc939a39e75d27267f0be",
+      "source_url": "https://github.com/Morrison-Lab/qwx/blob/c1b7b415fa3633ffaf17834d2a2343b60eb3667d/_extensions/qwx/label-first.lua",
+      "source_repo": "Morrison-Lab/qwx",
+      "source_ref": "main"
+    }
+  ]
+}
