@@ -156,9 +156,9 @@
     {
       "path": "cross-page-refs.lua",
       "source_path": "_extensions/qwx/cross-page-refs.lua",
-      "commit": "8bb9c57c8657f4217461275d52df2897131302e7",
-      "sha256": "4ccb0ca10197e34809e580947422fd43e469bf5de8401d01b286cf71e9316f99",
-      "source_url": "https://github.com/Morrison-Lab/qwx/blob/8bb9c57c8657f4217461275d52df2897131302e7/_extensions/qwx/cross-page-refs.lua",
+      "commit": "f992ad0e313ee5e0a777229e91e799ae2e6e29af",
+      "sha256": "442a338a566ada27406358b863865b5c1d480cc56a211542e04ac286fb43b4fe",
+      "source_url": "https://github.com/Morrison-Lab/qwx/blob/f992ad0e313ee5e0a777229e91e799ae2e6e29af/_extensions/qwx/cross-page-refs.lua",
       "source_repo": "Morrison-Lab/qwx",
       "source_ref": "main"
     },
@@ -169,6 +169,42 @@
       "sha256": "e847e28a69f36ca6c4e0355361c5386411366b832bfbc939a39e75d27267f0be",
       "source_url": "https://github.com/Morrison-Lab/qwx/blob/c1b7b415fa3633ffaf17834d2a2343b60eb3667d/_extensions/qwx/label-first.lua",
       "source_repo": "Morrison-Lab/qwx",
+      "source_ref": "main"
+    },
+    {
+      "path": "_extensions/code-language-labels/LICENSE",
+      "source_path": "_extensions/code-language-labels/LICENSE",
+      "commit": "1bdeb7fe184bac9c3917471a34bcaa1e081a7a3a",
+      "sha256": "e2f042829522eea4ab1cdbd90a9c8d981e89a57af8d59013feaecccfe1574c2b",
+      "source_url": "https://github.com/d-morrison/code-language-labels/blob/1bdeb7fe184bac9c3917471a34bcaa1e081a7a3a/_extensions/code-language-labels/LICENSE",
+      "source_repo": "d-morrison/code-language-labels",
+      "source_ref": "main"
+    },
+    {
+      "path": "_extensions/code-language-labels/_extension.yml",
+      "source_path": "_extensions/code-language-labels/_extension.yml",
+      "commit": "3affb1c0b9d79d37748fe63cc28e59416b810848",
+      "sha256": "bf12eaa61858645eec318259c465098d8b4cc4ff670adbfeb007ff8fa1727a02",
+      "source_url": "https://github.com/d-morrison/code-language-labels/blob/3affb1c0b9d79d37748fe63cc28e59416b810848/_extensions/code-language-labels/_extension.yml",
+      "source_repo": "d-morrison/code-language-labels",
+      "source_ref": "main"
+    },
+    {
+      "path": "_extensions/code-language-labels/code-language-labels.css",
+      "source_path": "_extensions/code-language-labels/code-language-labels.css",
+      "commit": "3affb1c0b9d79d37748fe63cc28e59416b810848",
+      "sha256": "8f0374d110d195f8b4050d0fefbeead256c34f0128891c825188e9afa655c52f",
+      "source_url": "https://github.com/d-morrison/code-language-labels/blob/3affb1c0b9d79d37748fe63cc28e59416b810848/_extensions/code-language-labels/code-language-labels.css",
+      "source_repo": "d-morrison/code-language-labels",
+      "source_ref": "main"
+    },
+    {
+      "path": "_extensions/code-language-labels/code-language-labels.lua",
+      "source_path": "_extensions/code-language-labels/code-language-labels.lua",
+      "commit": "3affb1c0b9d79d37748fe63cc28e59416b810848",
+      "sha256": "455366ffe0199c76c4ad766aaa111c66ea4989457d30e5c42c2e6e95cc3f6207",
+      "source_url": "https://github.com/d-morrison/code-language-labels/blob/3affb1c0b9d79d37748fe63cc28e59416b810848/_extensions/code-language-labels/code-language-labels.lua",
+      "source_repo": "d-morrison/code-language-labels",
       "source_ref": "main"
     }
   ]
