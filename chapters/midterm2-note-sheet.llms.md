@@ -111,19 +111,19 @@ Table 7: Linear regression.
 
 |  |  |
 |----|----|
-| [Intercept-term trick](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#thm-augmented-vector-affine) | $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}) = {\mathopen{}\left[1, x_1, \ldots, x_{p}\right]\mathclose{}}^{\top}$ |
-| Predictor matrix | $\mathbf{x}= {\mathopen{}\left[\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_1, \ldots, \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_n\right]\mathclose{}}^{\top} \in \mathbb{R}^{n \times p}$ |
-| Design function | $\mathbf{D}(\mathbf{x}) = {\mathopen{}\left[\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_1), \ldots, \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_n)\right]\mathclose{}}^{\top}$ |
+| [Intercept-term trick](https://morrison-lab.github.io/lads/linear-algebra-affine-maps.html#thm-augmented-vector-affine) | $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}) = {\mathopen{}\left[1, x_1, \ldots, x_{p}\right]\mathclose{}}^{\top}$ |
+| Predictor matrix | $\mathbf{x}= {\mathopen{}\left[\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_1, \ldots, \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_{n}\right]\mathclose{}}^{\top} \in \mathbb{R}^{n\times p}$ |
+| Design function | $\mathbf{D}(\mathbf{x}) = {\mathopen{}\left[\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_1), \ldots, \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}_{n})\right]\mathclose{}}^{\top}$ |
 | [Design matrix](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-design-matrix) | $\mathbf{D}= \mathbf{D}(\mathbf{x})$ |
-| Design matrix shape | $\mathbf{D}\in \mathbb{R}^{n \times p^*}$ |
-| Coefficient vector shape | $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}}\in \mathbb{R}^{p^*}$ |
+| Design matrix shape | $\mathbf{D}\in \mathbb{R}^{n\times p^{*}}$ |
+| Coefficient vector shape | $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}}\in \mathbb{R}^{p^{*}}$ |
 | Predictions | $\hat{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{y}}\vphantom{y}}} = \mathbf{D}\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}}$ |
 
 Table 8: Design matrix.
 
 |  |  |
 |----|----|
-| [Feature map](https://morrison-lab.github.io/lds/chapters/feature-expansion.html#def-feature-expansion) | $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}: \mathbb{R}^{p} \to \mathbb{R}^{p^*}$ |
+| [Feature map](https://morrison-lab.github.io/lds/chapters/feature-expansion.html#def-feature-expansion) | $\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}: \mathbb{R}^{p} \to \mathbb{R}^{p^{*}}$ |
 | [Linear model in the features](https://morrison-lab.github.io/lds/chapters/linear-functions.html#def-linear-model) | ${m\mathopen{}\left(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}\right)\mathclose{}} = \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{\beta}}\vphantom{\beta}} \cdot \mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{D}}\vphantom{D}}(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}})$ |
 | Monomial | $m(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}) = \prod_{j=1}^{p} x_j^{a_j}$ |
 | Monomial degree bound | $\sum_{j=1}^{p} a_j \le d$ |
