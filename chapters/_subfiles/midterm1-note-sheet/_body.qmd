@@ -1,3 +1,5 @@
+<!-- check-literal-math-letters: ignore-file: the monomial rows need an exponent and an index of a predictor, which have no macro, and a comment inside a table row counts as prose -->
+
 | | |
 | --- | --- |
 | Outcome | $\Outvar = \truemeanf{x} + \noise$ |
@@ -39,12 +41,12 @@
 
 | | |
 | --- | --- |
-| [Intercept-term trick](https://morrison-lab.github.io/mds/linear-algebra-linear-maps.html#thm-augmented-vector-affine) | $\vfeatmap(\vx) = \tp{\sb{1, x_1, \ldots, x_{\inputdim}}}$ |
-| Predictor matrix | $\mx = \tp{\sb{\vx_1, \ldots, \vx_n}} \in \reals^{n \times \inputdim}$ |
-| Design function | $\design(\mx) = \tp{\sb{\vfeatmap(\vx_1), \ldots, \vfeatmap(\vx_n)}}$ |
+| [Intercept-term trick](@lads:thm-augmented-vector-affine) | $\vfeatmap(\vx) = \tp{\sb{1, \predvar_1, \ldots, \predvar_{\ninputvars}}}$ |
+| Predictor matrix | $\mx = \tp{\sb{\vx_1, \ldots, \vx_{\nobs}}} \in \reals^{\nobs \times \ninputvars}$ |
+| Design function | $\design(\mx) = \tp{\sb{\vfeatmap(\vx_1), \ldots, \vfeatmap(\vx_{\nobs})}}$ |
 | [Design matrix](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-design-matrix) | $\design = \design(\mx)$ |
-| Design matrix shape | $\design \in \reals^{n \times p^*}$ |
-| Coefficient vector shape | $\vcoef \in \reals^{p^*}$ |
+| Design matrix shape | $\design \in \reals^{\nobs \times \nparams}$ |
+| Coefficient vector shape | $\vcoef \in \reals^{\nparams}$ |
 | Predictions | $\est{\vy} = \design \vcoef$ |
 
 : Design matrix. {#tbl-m1-design-matrix tbl-colwidths="[42,58]"}
@@ -55,10 +57,10 @@
 
 | | |
 | --- | --- |
-| [Feature map](https://morrison-lab.github.io/lds/chapters/feature-expansion.html#def-feature-expansion) | $\vfeatmap : \reals^{\inputdim} \to \reals^{p^*}$ |
+| [Feature map](@lds:def-feature-expansion) | $\vfeatmap : \reals^{\ninputvars} \to \reals^{\nparams}$ |
 | [Linear model in the features](https://morrison-lab.github.io/lds/chapters/linear-functions.html#def-linear-model) | $\modmemf{\vx} = \dprod{\vcoef}{\vfeatmap(\vx)}$ |
-| Monomial | $m(\vx) = \prod_{j=1}^{\inputdim} x_j^{a_j}$ |
-| Monomial degree bound | $\sum_{j=1}^{\inputdim} a_j \le d$ |
+| Monomial | $m(\vx) = \prodto{j}{\ninputvars} \predvar_j^{a_j}$ |
+| Monomial degree bound | $\sumto{j}{\ninputvars} a_j \le \polydeg$ |
 
 : Feature expansion. {#tbl-m1-feature-expansion tbl-colwidths="[42,58]"}
 
